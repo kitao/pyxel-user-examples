@@ -1,5 +1,10 @@
 version: 1
 apps:
+- id: 226
+  status: unresolved
+  attempts:
+  - url: https://amix-design.com/tl/tool-g-quiet/
+    result: The author prohibits redistribution of the game; use the original hosted player.
 - id: 225
   method: embedded-pyxapp
   source_url: https://html-classic.itch.zone/html/19534484/index.html?v=1791012600
