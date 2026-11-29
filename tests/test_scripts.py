@@ -1,5 +1,8 @@
 """Regression checks for catalog errors and safe, reproducible gallery builds."""
 
+import hashlib
+import json
+import re
 import runpy
 import shutil
 import sys
@@ -16,6 +19,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
+from archive_apps import package_files, save_manifest
 from catalog import load_entries, read_preview_size
 
 BUILD = runpy.run_path(str(ROOT / "scripts" / "build_pages"))
@@ -82,6 +86,169 @@ class BuildTests(unittest.TestCase):
             )
             for path in (self.target / SITE).rglob("index.html")
         }
+
+    def make_play_source(self, controls="touch", runtime="3.0.5", packages=None):
+        name = "1"
+        entry = dict(self.entries[0], play=f"https://kitao.dev/{SITE}/play/?app=1")
+        self.write_catalog([entry])
+        (self.root / "apps").mkdir()
+        shutil.copy(ROOT / "player.js", self.root / "player.js")
+        data = package_files({"main.py": b"pass\n"}, "main.py", "game")
+        (self.root / f"apps/{name}.pyxapp").write_bytes(data)
+        checksum = hashlib.sha256(data).hexdigest()
+        record = {
+            "id": 1,
+            "status": "stored",
+            "controls": controls,
+            "controls_reviewed": True,
+            "sha256": checksum,
+            "bytes": len(data),
+            "browser": {
+                "status": "started",
+                "sha256": checksum,
+                "runtime": runtime,
+                "packages": packages or [],
+            },
+        }
+        save_manifest(self.root, {1: record})
+        return entry, record, name
+
+    def test_player_is_shared_and_only_referenced_apps_are_published(self):
+        _, _, name = self.make_play_source("gamepad", "2.9.9", ["numpy"])
+        (self.root / "apps/2.pyxapp").write_bytes(b"not selected")
+        (self.root / "apps/README.md").write_text("private archive notes")
+        pages = self.build()
+        self.assertEqual(set(pages), {"index.html", "play/index.html"})
+        config = json.loads(
+            re.search(
+                r'<script id="apps" type="application/json">(.*?)</script>',
+                pages["play/index.html"],
+                re.DOTALL,
+            )[1]
+        )
+        self.assertEqual(
+            config,
+            {
+                "1": {
+                    "controls": "gamepad",
+                    "title": "Example 1",
+                    "runtime": "2.9.9",
+                    "packages": ["numpy"],
+                }
+            },
+        )
+        self.assertTrue((self.target / SITE / f"apps/{name}.pyxapp").is_file())
+        self.assertTrue((self.target / SITE / "player.js").is_file())
+        self.assertFalse((self.target / SITE / "apps/manifest.yml").exists())
+        self.assertFalse((self.target / SITE / "apps/README.md").exists())
+        self.assertFalse((self.target / SITE / "apps/2.pyxapp").exists())
+
+    def test_player_configuration_escapes_titles_without_changing_them(self):
+        entry, _, _ = self.make_play_source()
+        entry["title"] = '</script><script>alert("test")</script>'
+        self.write_catalog([entry])
+        html = self.build()["play/index.html"]
+        self.assertNotIn(entry["title"], html)
+        config = json.loads(
+            re.search(
+                r'<script id="apps" type="application/json">(.*?)</script>',
+                html,
+                re.DOTALL,
+            )[1]
+        )
+        self.assertEqual(config["1"]["title"], entry["title"])
+
+    def test_player_rejects_invalid_metadata_before_replacing_output(self):
+        _, record, _ = self.make_play_source()
+        self.build()
+        before = (self.target / SITE / "play/index.html").read_bytes()
+        cases = [
+            dict(record, controls_reviewed=False),
+            dict(record, status="unresolved"),
+            dict(record, controls="unknown"),
+            dict(record, browser=dict(record["browser"], status="failed")),
+            dict(record, browser=dict(record["browser"], sha256="changed")),
+            dict(record, browser=dict(record["browser"], runtime="../other")),
+            dict(
+                record,
+                browser=dict(
+                    record["browser"], packages=["https://example.org/other.whl"]
+                ),
+            ),
+            dict(record, bytes=record["bytes"] + 1),
+        ]
+        for bad_record in cases:
+            with self.subTest(record=bad_record):
+                save_manifest(self.root, {1: bad_record})
+                with self.assertRaises(ValueError):
+                    self.build()
+                self.assertEqual(
+                    (self.target / SITE / "play/index.html").read_bytes(), before
+                )
+
+    def test_local_play_url_uses_id_and_attributes_have_one_owner(self):
+        entry, _, _ = self.make_play_source()
+        prefix = f"https://kitao.dev/{SITE}/play/"
+        for url in [
+            prefix,
+            prefix + "?app=2",
+            prefix + "?app=1mg",
+            prefix + "?app=1&app=1",
+            prefix + "?app=1&gamepad=enabled",
+            prefix + "?app=1#start",
+            prefix + "other?app=1",
+        ]:
+            with self.subTest(url=url):
+                self.write_catalog([dict(entry, play=url)])
+                with self.assertRaises(ValueError):
+                    self.build()
+        self.write_catalog([dict(entry, mobile=False)])
+        with self.assertRaisesRegex(ValueError, "Mobile attributes"):
+            self.build()
+
+    def test_mobile_display_is_derived_from_the_manifest(self):
+        _, _, _ = self.make_play_source("gamepad")
+        self.assertIn(">Play📱</a>", self.build()["index.html"])
+        entry = dict(self.entries[0], play="https://author.example/game")
+        self.write_catalog([entry])
+        save_manifest(
+            self.root, {1: {"id": 1, "status": "unresolved", "external_mobile": True}}
+        )
+        self.assertIn(">Play📱</a>", self.build()["index.html"])
+
+    def test_player_rejects_symlinked_archive_inputs(self):
+        _, _, name = self.make_play_source()
+        for filename in [
+            "apps/manifest.yml",
+            f"apps/{name}.pyxapp",
+            "templates/play.html",
+            "player.js",
+        ]:
+            with self.subTest(filename=filename):
+                source = self.root / filename
+                moved = self.temp / (source.name + ".outside")
+                source.rename(moved)
+                source.symlink_to(moved)
+                with self.assertRaisesRegex(ValueError, "symlinks"):
+                    self.build()
+                source.unlink()
+                moved.rename(source)
+
+    def test_player_accepts_the_asset_limit_and_rejects_larger_files(self):
+        _, record, name = self.make_play_source("desktop")
+        # The hosting boundary is independent of the archive's internal format.
+        for size in [25 * 1024 * 1024, 25 * 1024 * 1024 + 1]:
+            data = b"x" * size
+            checksum = hashlib.sha256(data).hexdigest()
+            (self.root / f"apps/{name}.pyxapp").write_bytes(data)
+            record.update(bytes=size, sha256=checksum)
+            record["browser"]["sha256"] = checksum
+            save_manifest(self.root, {1: record})
+            if size == 25 * 1024 * 1024:
+                self.build()
+            else:
+                with self.assertRaisesRegex(ValueError, "25 MiB"):
+                    self.build()
 
     def test_rejects_bad_catalogs_before_writing(self):
         entry = self.entries[0]
@@ -332,8 +499,14 @@ class BuildTests(unittest.TestCase):
             ({}, []),
             ({"site": site}, [("Site", site)]),
             ({"play": play}, [("Play", play)]),
-            ({"play": play, "mobile": False, "site": site}, [("Site", site), ("Play", play)]),
-            ({"play": play, "mobile": True, "site": play}, [("Site", play), ("Play📱", play)]),
+            (
+                {"play": play, "mobile": False, "site": site},
+                [("Site", site), ("Play", play)],
+            ),
+            (
+                {"play": play, "mobile": True, "site": play},
+                [("Site", play), ("Play📱", play)],
+            ),
         ]:
             with self.subTest(fields=fields):
                 self.write_catalog([dict(self.entries[0], **fields)])
@@ -351,6 +524,7 @@ class BuildTests(unittest.TestCase):
         documents = [
             self.target / SITE / name
             for name in sorted(pages, key=lambda name: (len(name), name))
+            if name != "play/index.html"
         ]
         previews = []
         for document in documents:

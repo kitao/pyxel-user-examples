@@ -1,0 +1,5371 @@
+version: 1
+apps:
+- id: 225
+  method: embedded-pyxapp
+  source_url: https://html-classic.itch.zone/html/19534484/index.html?v=1791012600
+  source_sha256: a9d6b96b28ebf1df5c0814cdead154f28aa8269f11a9d1fe0a72d738472ba295
+  entry_url: https://paz9.itch.io/thee-boundary-guardian
+  checked_at: '2026-11-29T06:36:46+00:00'
+  status: stored
+  sha256: 21fbad9a7a8ca067152c8e1d610b6d700ed16ab65d849e7dccc8efe0b4201baa
+  bytes: 2002396
+  startup: main.py
+  members: 125
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - inputs.py:8
+    - inputs.py:9
+    - inputs.py:10
+    - inputs.py:11
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 21fbad9a7a8ca067152c8e1d610b6d700ed16ab65d849e7dccc8efe0b4201baa
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 224
+  method: public-player-pyxapp
+  source_url: https://codeandmagic.samurai-apps.com/works/spell-court-magic-dojo-83477
+  source_packages:
+  - numpy
+  entry_url: https://codeandmagic.samurai-apps.com/works/spell-court-magic-dojo-83477
+  checked_at: '2026-11-29T06:40:27+00:00'
+  status: stored
+  sha256: 60db5df0a1ba163b1c21c180a8aef4c3c7677c12116becd205c21c90f50f889e
+  bytes: 2448985
+  startup: main.py
+  members: 5
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - main.py:32
+    - main.py:33
+    - main.py:34
+    - main.py:35
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages:
+    - numpy
+    sha256: 60db5df0a1ba163b1c21c180a8aef4c3c7677c12116becd205c21c90f50f889e
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 13
+- id: 223
+  method: inline-source
+  source_url: https://amix-design.com/tl/tool-g-musou/
+  source_sha256: 438fda4609608f5bb5f8421186a0f8bc607914bd8af708db1fc5a338d88b8c3e
+  entry_url: https://amix-design.com/tl/tool-g-musou/
+  checked_at: '2026-11-29T06:33:22+00:00'
+  status: stored
+  sha256: fc348357e7054f8f5e96817605a78c26e8b3b8199e4cfae799a53c2dce54f2f3
+  bytes: 33982
+  startup: __archive_start__.py
+  members: 3
+  source_startup: main.py
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: Touch movement and fire read M_AX/M_AY/M_FIRE from the author page; the standalone archive has keyboard controls only.
+    evidence:
+    - main.py:247
+    - main.py:408
+    - main.py:410
+    - main.py:412
+  browser:
+    status: page-dependent
+    runtime: 3.0.5
+    packages: []
+    sha256: fc348357e7054f8f5e96817605a78c26e8b3b8199e4cfae799a53c2dce54f2f3
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+    note: Touch movement and fire read M_AX/M_AY/M_FIRE from the author page; the standalone archive has keyboard controls only.
+  external_mobile: true
+- id: 222
+  method: download
+  source_url: https://raw.githubusercontent.com/RusKRusK/dotan/main/dotan.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=RusKRusK/dotan/main/dotan&gamepad=enabled
+  checked_at: '2026-11-29T06:33:22+00:00'
+  status: stored
+  sha256: 450e6475f1d65d1fa168addd2d7a44310692d0d2056e328259b4a744a6918223
+  bytes: 429141
+  startup: main.py
+  members: 28
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include BACKSPACE, DOWN, ESCAPE, F1, LEFT, R, RETURN, RIGHT, SHIFT, SPACE. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - scenes.py:70
+    - scenes.py:72
+    - ui.py:396
+    - ui.py:397
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 450e6475f1d65d1fa168addd2d7a44310692d0d2056e328259b4a744a6918223
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 221
+  method: public-player-pyxapp
+  source_url: https://codeandmagic.samurai-apps.com/works/one-glb-earth-globe-39001
+  source_packages: []
+  entry_url: https://codeandmagic.samurai-apps.com/works/one-glb-earth-globe-39001
+  checked_at: '2026-11-29T06:41:00+00:00'
+  status: stored
+  sha256: e9c723abe20e79ccf913f4194dce8c6d381ca03eb73744b75d2555596699fa13
+  bytes: 5421
+  startup: main.py
+  members: 3
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - main.py:199
+    - main.py:200
+    - main.py:201
+    - main.py:202
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: e9c723abe20e79ccf913f4194dce8c6d381ca03eb73744b75d2555596699fa13
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 220
+  method: embedded-pyxapp
+  source_url: https://html-classic.itch.zone/html/19515800/index.html?v=1790925259
+  source_sha256: b7e8f055ad7a30ecf75732d8bd8ca77014dea889f899f87bd3281959035e9926
+  entry_url: https://chet-laboratory-fun.itch.io/fanteatral
+  checked_at: '2026-11-29T06:37:04+00:00'
+  status: stored
+  sha256: 8c511d22c0d21a9fd889781ce1daa7ca16bd3a4e9c2fef66c987beafa4ccff32
+  bytes: 25088017
+  startup: main.py
+  members: 989
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include C, DOWN, F1, LEFT, P, RETURN, RIGHT, UP, X, Z. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - main.py:57
+    - src/scenes/main_menu.py:45
+    - src/scenes/main_menu.py:49
+    - src/scenes/main_menu.py:53
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 8c511d22c0d21a9fd889781ce1daa7ca16bd3a4e9c2fef66c987beafa4ccff32
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 219
+  status: unresolved
+  attempts:
+  - url: https://sailorman-studio.booth.pm/items/8922141
+    result: no downloadable app or unambiguous source found
+  checked_at: '2026-11-29T06:46:53+00:00'
+- id: 218
+  method: public-player-pyxapp
+  source_url: https://codeandmagic.samurai-apps.com/works/tokyo-afterlight-train-journey-62893
+  source_packages:
+  - numpy
+  entry_url: https://codeandmagic.samurai-apps.com/works/tokyo-afterlight-train-journey-62893
+  checked_at: '2026-11-29T06:41:02+00:00'
+  status: stored
+  sha256: 3384dfab5cde5da6135f729f20659e6de7681330da589a67cc37df66af8e4c4b
+  bytes: 2098802
+  startup: main.py
+  members: 2
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: Back and camera-orbit actions retain keyboard-only bindings.
+    evidence:
+    - main.py:29160
+    - main.py:29167
+    - main.py:29171
+    - main.py:29179
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages:
+    - numpy
+    sha256: 3384dfab5cde5da6135f729f20659e6de7681330da589a67cc37df66af8e4c4b
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 12
+- id: 217
+  status: unresolved
+  attempts:
+  - url: https://jirodasu.github.io/lancers-rankers-demo/
+    result: no downloadable app or unambiguous source found
+  - url: https://github.com/jirodasu/lancers-rankers-demo
+    result: no downloadable app or unambiguous source found
+  - url: https://jirodasu.github.io/lancers-rankers-demo/
+    result: no Pyxel Python startup found
+  - url: https://github.com/jirodasu/lancers-rankers-demo
+    result: no Pyxel Python startup found
+  checked_at: '2026-11-29T06:46:55+00:00'
+  external_mobile: true
+- id: 216
+  source_url: https://codeload.github.com/okapping/SH-RUNNER/zip/HEAD
+  source_sha256: ea8124ca5a044b60b3b4d093953773afc52c2b32ca5ac3e30d2f937051db9761
+  source_commit: ef8b6154bf2dccde4077f5c1ca5fe16fdbc809df
+  method: repository-pyxapp
+  member: docs/SH-RUNNER.pyxapp
+  entry_url: https://github.com/okapping/SH-RUNNER
+  checked_at: '2026-11-29T06:36:59+00:00'
+  status: stored
+  sha256: 860bbb7199dcfa63571cae86a7f1446c240bfbb6fd6194a2c06258a039352eb8
+  bytes: 124161
+  startup: main.py
+  members: 4
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include BACKSPACE, CTRL, DOWN, LEFT, RIGHT, TAB, UP. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - main.py:377
+    - main.py:381
+    - main.py:473
+    - main.py:475
+  browser:
+    status: failed
+    runtime: 3.0.5
+    packages: []
+    sha256: 860bbb7199dcfa63571cae86a7f1446c240bfbb6fd6194a2c06258a039352eb8
+    checked_at: '2026-11-29T07:27:31+00:00'
+    note: 'ModuleNotFoundError: No module named ''pyperclip'''
+- id: 215
+  method: download
+  source_url: https://raw.githubusercontent.com/kitao/pyconjp2026-keynote/main/trailer/trailer.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=kitao/pyconjp2026-keynote/main/trailer/trailer
+  checked_at: '2026-11-29T06:33:22+00:00'
+  status: stored
+  sha256: 3ee63b52d372c02caf616c09c265c3a88e91a1af48a418aef445af16fff1f0de
+  bytes: 330142
+  startup: trailer.py
+  members: 7
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: The work runs automatically after the browser start prompt; no keyboard input is needed to view it.
+    evidence:
+    - trailer.py:1
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 3ee63b52d372c02caf616c09c265c3a88e91a1af48a418aef445af16fff1f0de
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 214
+  method: embedded-pyxapp
+  source_url: https://mit-mit-randomprojectlab.github.io/pyweek41/moon_legend.html
+  source_sha256: 2f6ed39353eabf740a6701c8bafb67c7f1eed9a521a685140e4c50f48366a20c
+  entry_url: https://mit-mit-randomprojectlab.github.io/pyweek41/moon_legend.html
+  checked_at: '2026-11-29T06:33:23+00:00'
+  status: stored
+  sha256: da6c3477411eadfba63fbbf714113fe89ac5a4a4543f9f04d171f96a28a176ce
+  bytes: 2386249
+  startup: run_game.py
+  members: 13
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: Camera-left/right use shoulder buttons, which the virtual controller does not expose.
+    evidence:
+    - src/main.py:397
+    - src/main.py:408
+    - src/main.py:421
+    - src/main.py:450
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages:
+    - numpy
+    sha256: da6c3477411eadfba63fbbf714113fe89ac5a4a4543f9f04d171f96a28a176ce
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 213
+  method: embedded-pyxapp
+  source_url: https://mit-mit-randomprojectlab.github.io/pyweek39/scuffy.html
+  source_sha256: afd3a18a9503655e77905bf9903944ca5b1abd6e283c678a15ca09d0169920b7
+  entry_url: https://mit-mit-randomprojectlab.github.io/pyweek39/scuffy.html
+  checked_at: '2026-11-29T06:37:04+00:00'
+  status: stored
+  sha256: e6781d5aca5a1961f4254343c14e2598ce6667ae1d7e4bb49f3a4726c4b8aa6d
+  bytes: 5840754
+  startup: run_game.py
+  members: 14
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include DOWN, LEFT, P, RETURN, RIGHT, S, UP. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - src/main.py:57
+    - src/main.py:140
+    - src/main.py:365
+    - src/main.py:385
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages:
+    - numpy
+    sha256: e6781d5aca5a1961f4254343c14e2598ce6667ae1d7e4bb49f3a4726c4b8aa6d
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 212
+  method: embedded-pyxapp
+  source_url: https://mit-mit-randomprojectlab.github.io/pyweek37/electron_pyweek37.html
+  source_sha256: f9416b778090b82e133f4a2fb54fd9e4d0ed0a10128fcff58ac38039b5142d16
+  entry_url: https://mit-mit-randomprojectlab.github.io/pyweek37/electron_pyweek37.html
+  checked_at: '2026-11-29T06:36:59+00:00'
+  status: stored
+  sha256: 7eaf258a51b29a1f399921651d26fdc4ea15b5fd98fc1de145356d52bc8ade9c
+  bytes: 18550
+  startup: run_game.py
+  members: 11
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include A, D, DOWN, LEFT, N, Q, RETURN, RIGHT, S, SPACE. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - src/main.py:76
+    - src/main.py:86
+    - src/main.py:127
+    - src/main.py:132
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 7eaf258a51b29a1f399921651d26fdc4ea15b5fd98fc1de145356d52bc8ade9c
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 211
+  method: embedded-pyxapp
+  source_url: https://yukikingyoo.github.io/VSGIGI/
+  source_sha256: 3b5a159db1fc2539beb777cb52f1dab9a5696202a8f73d94c6d17921276a12e9
+  entry_url: https://yukikingyoo.github.io/VSGIGI/
+  checked_at: '2026-11-29T06:36:59+00:00'
+  status: stored
+  sha256: 10a40fcb4aae0fbe9b8002dfe067f92352593aa84390229954080a9cb6087b2c
+  bytes: 17011
+  startup: main.py
+  members: 3
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - main.py:64
+    - main.py:65
+    - main.py:66
+    - main.py:67
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 10a40fcb4aae0fbe9b8002dfe067f92352593aa84390229954080a9cb6087b2c
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 15
+- id: 210
+  method: embedded-pyxapp
+  source_url: https://koidemizu.github.io/game/command/command.html
+  source_sha256: 1d2792e2e5d1097fc60a6d69dad08683ea09b7035dfd6b43251c14aade6694b4
+  entry_url: https://koidemizu.github.io/game/command/command.html
+  checked_at: '2026-11-29T06:36:59+00:00'
+  status: stored
+  sha256: d6cd9c9ac8a1e099c86e856a747b2732ae363a0f3c95db5482dcb6499383e67f
+  bytes: 407152
+  startup: main.py
+  members: 28
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - main.py:135
+    - main.py:864
+    - main.py:866
+    - main.py:867
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: d6cd9c9ac8a1e099c86e856a747b2732ae363a0f3c95db5482dcb6499383e67f
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 209
+  source_url: https://codeload.github.com/game-de-it/pixel-flight-simulator/zip/main
+  source_sha256: d734158d2315647a50411575018439e698d8f9a7a056cc54ac0508dc8c29a040
+  source_commit: 59ae47fee75960f976e2a213a23fbb0d1517e640
+  method: source-package
+  source_startup: main.py
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?run=game-de-it/pixel-flight-simulator/main/main
+  checked_at: '2026-11-29T06:33:27+00:00'
+  status: stored
+  sha256: 23fe8592b322c8dc905d3029d25f93978aedfdd859c231b8691ea9ee4c880abd
+  bytes: 25724539
+  startup: __archive_start__.py
+  members: 135
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include A, B, DOWN, E, ESCAPE, F, LEFT, LEFTBRACKET, Q, RETURN. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - input_map.py:65
+    - input_map.py:66
+    - input_map.py:67
+    - input_map.py:68
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 23fe8592b322c8dc905d3029d25f93978aedfdd859c231b8691ea9ee4c880abd
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 208
+  method: standalone-source
+  source_url: https://raw.githubusercontent.com/sdkfz181tiger/Zenn/a4ce8d12cc565e5cf915f6103d9d1375854c07b3/images/books/675e49a3e4d34b/pce/flappy/main.py
+  source_sha256: 92bf5057caa59908a458f7e9ec8e9145f5894546e53e66f86f74a51af29aa77c
+  resources:
+  - path: my_resource.pyxres
+    source_url: https://raw.githubusercontent.com/sdkfz181tiger/Zenn/a4ce8d12cc565e5cf915f6103d9d1375854c07b3/images/books/675e49a3e4d34b/pce/flappy/my_resource.pyxres
+    sha256: 5c1e52319802863667f89ca7cca1d27289cdcc44363c5a0842799faac863e3ff
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?run=sdkfz181tiger/Zenn/a4ce8d12cc565e5cf915f6103d9d1375854c07b3/images/books/675e49a3e4d34b/pce/flappy/main
+  checked_at: '2026-11-29T06:47:14+00:00'
+  status: stored
+  sha256: 3380b99915f58ee7db2130af1bd3bc1b4475840fedc73780857da1b6678bec4b
+  bytes: 3884
+  startup: __archive_start__.py
+  members: 5
+  source_startup: main.py
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  supplemental_sources:
+  - path: my_resource.pyxres
+    source_url: https://raw.githubusercontent.com/sdkfz181tiger/Zenn/a4ce8d12cc565e5cf915f6103d9d1375854c07b3/images/books/675e49a3e4d34b/pce/flappy/my_resource.pyxres
+    sha256: 5c1e52319802863667f89ca7cca1d27289cdcc44363c5a0842799faac863e3ff
+  - path: sprite.py
+    source_url: https://raw.githubusercontent.com/sdkfz181tiger/Zenn/a4ce8d12cc565e5cf915f6103d9d1375854c07b3/images/books/675e49a3e4d34b/pce/flappy/sprite.py
+    sha256: 391dcfd1796c2f824d3f8e010a395196352ce6f02795c0232118ac365caddf39
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include SPACE. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - main.py:117
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 3380b99915f58ee7db2130af1bd3bc1b4475840fedc73780857da1b6678bec4b
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 207
+  method: inline-source
+  source_url: https://amix-design.com/tl/tool-g-cliff/
+  source_sha256: 92b4ea8fea724c468d8f1d7bb25b56bccc464c4d4b4f79ce8537d85a8ba14a39
+  entry_url: https://amix-design.com/tl/tool-g-cliff/
+  checked_at: '2026-11-29T06:37:00+00:00'
+  status: stored
+  sha256: 669947b8b34285a223b29f13a812ecf8118fcbba574370ec24daded5a78a5ae9
+  bytes: 7847
+  startup: __archive_start__.py
+  members: 3
+  source_startup: main.py
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - main.py:27
+    - main.py:150
+    - main.py:151
+    - main.py:157
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 669947b8b34285a223b29f13a812ecf8118fcbba574370ec24daded5a78a5ae9
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 206
+  method: inline-source
+  source_url: https://amix-design.com/tl/tool-g-saurus/
+  source_sha256: 0402dcce5b475e80d7580d9f710f4ef2fb7b3c9d19a7afa0412a3e3dc21e253a
+  entry_url: https://amix-design.com/tl/tool-g-saurus/
+  checked_at: '2026-11-29T06:37:00+00:00'
+  status: stored
+  sha256: 4c18bbcae38d50fd4de67ed5edb2f5b0f3cbb257596bfa82874718e85fb3cb51
+  bytes: 16955
+  startup: __archive_start__.py
+  members: 3
+  source_startup: main.py
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: The raw-pointer fallback supports absolute aiming, release-to-fire, HUD reload/pause, title/stage selection and retry without the original relative-drag bridge.
+    evidence:
+    - main.py:284
+    - main.py:303
+    - main.py:657
+    - main.py:661
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 4c18bbcae38d50fd4de67ed5edb2f5b0f3cbb257596bfa82874718e85fb3cb51
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 205
+  method: public-player-pyxapp
+  source_url: https://codeandmagic.samurai-apps.com/works/portal-homage-83556
+  source_packages:
+  - numpy
+  entry_url: https://codeandmagic.samurai-apps.com/works/portal-homage-83556
+  checked_at: '2026-11-29T06:41:01+00:00'
+  status: stored
+  sha256: 64e947d0b070c13e9c9a28d271f68afd20b38275d8dd0396a08da7283568875b
+  bytes: 203328
+  startup: main.py
+  members: 5
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - main.py:117
+    - main.py:118
+    - main.py:119
+    - main.py:120
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages:
+    - numpy
+    sha256: 64e947d0b070c13e9c9a28d271f68afd20b38275d8dd0396a08da7283568875b
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 204
+  method: embedded-pyxapp
+  source_url: https://html-classic.itch.zone/html/18211506/index.html?v=1783221948
+  source_sha256: f361570385fa5dd30ede4950f4559f19aca52dd47343039cc3715e2609e823c6
+  entry_url: https://terrasima.itch.io/lumberjack-run
+  checked_at: '2026-11-29T06:37:01+00:00'
+  status: stored
+  sha256: e4d24b4b2b830bea25227cad62b719915a4c6b63a2d5cfc39520fc8fa9e8e0c7
+  bytes: 181879
+  startup: main.py
+  members: 38
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - main.py:28
+    - main.py:40
+    - main.py:41
+    - main.py:42
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: e4d24b4b2b830bea25227cad62b719915a4c6b63a2d5cfc39520fc8fa9e8e0c7
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 203
+  method: embedded-pyxapp
+  source_url: https://html-classic.itch.zone/html/18150791/index.html?v=1782816118
+  source_sha256: 5ea6790915073e5482d54e065acfd128e17026a3f67e7853d66f3516474e9bca
+  entry_url: https://5hh1.itch.io/laudive-with
+  checked_at: '2026-11-29T06:37:02+00:00'
+  status: stored
+  sha256: a603fa26753768352b8647b3c1974d422eff61468542015eb956c65686e63dcd
+  bytes: 235475
+  startup: app.py
+  members: 44
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - scenes/opening.py:105
+    - scenes/opening.py:110
+    - scenes/title.py:52
+    - scenes/title.py:53
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: a603fa26753768352b8647b3c1974d422eff61468542015eb956c65686e63dcd
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 202
+  status: unresolved
+  attempts:
+  - url: https://codeberg.org/son_link/WordFrikile
+    result: no downloadable app or unambiguous source found
+  checked_at: '2026-11-29T06:47:00+00:00'
+- id: 201
+  status: unresolved
+  attempts:
+  - url: https://store.steampowered.com/app/4238660
+    result: no downloadable app or unambiguous source found
+  checked_at: '2026-11-29T06:46:54+00:00'
+- id: 200
+  method: public-player-pyxapp
+  source_url: https://codeandmagic.samurai-apps.com/works/second-reality-pyxel-remake-42165
+  source_packages:
+  - numpy
+  entry_url: https://codeandmagic.samurai-apps.com/works/second-reality-pyxel-remake-42165
+  checked_at: '2026-11-29T06:41:03+00:00'
+  status: stored
+  sha256: 7f24fff02f641e46dd47b1736d979fe9e60dff720ee3612f5c558e0ab22add91
+  bytes: 16312
+  startup: main.py
+  members: 2
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: The work runs automatically after the browser start prompt; no keyboard input is needed to view it.
+    evidence:
+    - main.py:1
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages:
+    - numpy
+    sha256: 7f24fff02f641e46dd47b1736d979fe9e60dff720ee3612f5c558e0ab22add91
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 199
+  method: public-player-pyxapp
+  source_url: https://codeandmagic.samurai-apps.com/works/qr-snake-game-72877
+  source_packages: []
+  entry_url: https://codeandmagic.samurai-apps.com/works/qr-snake-game-72877
+  checked_at: '2026-11-29T06:41:04+00:00'
+  status: stored
+  sha256: 4c8da4ce3c3663495c2a45cd5af3f3d3667224241874e626845c7e1f4c714d78
+  bytes: 7582
+  startup: main.py
+  members: 2
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include 1, 2, 3, 4, A, BACKSPACE, D, DELETE, DOWN, ESCAPE. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - main.py:521
+    - main.py:525
+    - main.py:529
+    - main.py:534
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 4c8da4ce3c3663495c2a45cd5af3f3d3667224241874e626845c7e1f4c714d78
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 198
+  source_url: https://codeload.github.com/game-de-it/PAI/zip/HEAD
+  source_sha256: 5559c5bb667036ef41642c403b24e6784f9f68674dce1784766d6a5d5ac6e3bd
+  source_commit: be425897da089c2d9daaf2b0d219b4e1a30d5f8d
+  method: source-package
+  source_startup: app/main.py
+  startup_selection: reviewed
+  entry_url: https://github.com/game-de-it/PAI
+  checked_at: '2026-11-29T06:45:32+00:00'
+  status: stored
+  sha256: 0d78a04e87ee2bfa1af1fadaea08011859e1cc0c4195083615a3f11170346ffc
+  bytes: 231970
+  startup: __archive_start__.py
+  members: 85
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include ESCAPE. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - app/pai/app.py:931
+  browser:
+    status: unsupported
+    runtime: 3.0.5
+    packages: []
+    sha256: 0d78a04e87ee2bfa1af1fadaea08011859e1cc0c4195083615a3f11170346ffc
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+    note: The UI can draw, but normal use requires a native shell or external LLM backend. A startup frame is not proof of a usable browser app.
+- id: 197
+  method: public-player-pyxapp
+  source_url: https://codeandmagic.samurai-apps.com/works/cyber-globe-earth-96042
+  source_packages:
+  - numpy
+  entry_url: https://codeandmagic.samurai-apps.com/works/cyber-globe-earth-96042
+  checked_at: '2026-11-29T06:41:05+00:00'
+  status: stored
+  sha256: 387e9c0a5ea7cadaa584bdd33c20537a9cc5e7f3c6c1647fe19a9e572824e472
+  bytes: 15491
+  startup: main.py
+  members: 2
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include 1, 2, 3, 4, 5, 6, 7, 8, 9, DOWN. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - main.py:827
+    - main.py:830
+    - main.py:834
+    - main.py:836
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages:
+    - numpy
+    sha256: 387e9c0a5ea7cadaa584bdd33c20537a9cc5e7f3c6c1647fe19a9e572824e472
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 196
+  method: embedded-pyxapp
+  source_url: https://sejiseji.github.io/firework-observer/
+  source_sha256: f2c013a6dc745a68eb055d408256ddb17949588adb419ca0f460d1383efb07a7
+  entry_url: https://sejiseji.github.io/firework-observer/
+  checked_at: '2026-11-29T06:37:05+00:00'
+  status: stored
+  sha256: 626affe610d827038fd484df0a0ba128a8807a645133d6bc218987b225711809
+  bytes: 57383
+  startup: main.py
+  members: 62
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: The supplied app relies on desktop-oriented input or external/native integration.
+    evidence:
+    - main.py:1
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 626affe610d827038fd484df0a0ba128a8807a645133d6bc218987b225711809
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 195
+  method: download
+  source_url: https://raw.githubusercontent.com/okapping/GO_FROG/main/docs/GO_FROG.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=okapping/GO_FROG/main/docs/GO_FROG
+  checked_at: '2026-11-29T06:37:05+00:00'
+  status: stored
+  sha256: 3235360895e75f9fc93c14016b609ddcbfed5457b6e246070ea1e50b438d4284
+  bytes: 8277
+  startup: main.py
+  members: 4
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - main.py:124
+    - main.py:125
+    - main.py:127
+    - main.py:370
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 3235360895e75f9fc93c14016b609ddcbfed5457b6e246070ea1e50b438d4284
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 194
+  method: public-player-pyxapp
+  source_url: https://codeandmagic.samurai-apps.com/works/retro-megademo-scene-52693
+  source_packages: []
+  entry_url: https://codeandmagic.samurai-apps.com/works/retro-megademo-scene-52693
+  checked_at: '2026-11-29T06:41:05+00:00'
+  status: stored
+  sha256: abbec7f6e62be0cc009b32079ea228bbb9b7b80d0a032ed6c347ab7939a079e1
+  bytes: 2360
+  startup: wavy_letters_and_copper_bars.py
+  members: 2
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: The work runs automatically after the browser start prompt; no keyboard input is needed to view it.
+    evidence:
+    - wavy_letters_and_copper_bars.py:1
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: abbec7f6e62be0cc009b32079ea228bbb9b7b80d0a032ed6c347ab7939a079e1
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 193
+  source_url: https://codeload.github.com/game-de-it/GPD-Pocket-POS/zip/HEAD
+  source_sha256: eb4b1c7004f00cedbb3b9362e24c4fd5b702ffdae5ba9e8a7501c961cd0f0cd4
+  source_commit: 2e95d255f9c195521ee176f01a4befc755ab07e5
+  method: source-package
+  source_startup: pos_shell.py
+  startup_selection: reviewed
+  entry_url: https://github.com/game-de-it/GPD-Pocket-POS
+  checked_at: '2026-11-29T06:45:32+00:00'
+  status: stored
+  sha256: f85c69a01e50495201f3d4697ba5dc74f3d9de41eb2d40621469b953baf58cf0
+  bytes: 753552
+  startup: __archive_start__.py
+  members: 80
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include BACKSPACE, DOWN, ESCAPE, LEFT, Q, R, RETURN, RIGHT, SPACE, UP. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - pos_shell.py:1311
+    - pos_shell.py:1312
+    - pos_shell.py:1313
+    - pos_shell.py:1325
+  browser:
+    status: unsupported
+    runtime: 3.0.5
+    packages: []
+    sha256: f85c69a01e50495201f3d4697ba5dc74f3d9de41eb2d40621469b953baf58cf0
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+    note: The UI can draw, but normal use requires a native shell or external LLM backend. A startup frame is not proof of a usable browser app.
+- id: 192
+  method: embedded-pyxapp
+  source_url: https://ninja-cop.github.io/Hanafuda-Drop/
+  source_sha256: 1e24dbac5117287a9c78009daac94905d783b8bd44a83b7a8fe847311d5318e7
+  entry_url: https://ninja-cop.github.io/Hanafuda-Drop/
+  checked_at: '2026-11-29T06:37:05+00:00'
+  status: stored
+  sha256: c0e3547651f44240ca69de2cc395357e88d309a447ec096af6485fbcf9651282
+  bytes: 240687
+  startup: main.py
+  members: 9
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - main.py:317
+    - main.py:334
+    - main.py:413
+    - main.py:414
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: c0e3547651f44240ca69de2cc395357e88d309a447ec096af6485fbcf9651282
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 191
+  method: embedded-pyxapp
+  source_url: https://spsoft.server-on.net/webgames/games/AmericanDreams.html
+  source_sha256: 0c2f57662a1ee05ec84496ed7ffaeb92da5e99c3895a3fb4bea751dc4a8e6cf2
+  entry_url: https://spsoft.server-on.net/webgames/games/AmericanDreams.html
+  checked_at: '2026-11-29T06:37:05+00:00'
+  status: stored
+  sha256: 27f7fc7e0548b8fa5da5a7e7456930ca64b908d69d90b64e0f5e1e5f4d4ab53d
+  bytes: 31683
+  startup: game.py
+  members: 26
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - app/game.py:30
+    - app/game.py:31
+    - app/game.py:32
+    - app/game.py:33
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 27f7fc7e0548b8fa5da5a7e7456930ca64b908d69d90b64e0f5e1e5f4d4ab53d
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 190
+  method: public-player-pyxapp
+  source_url: https://codeandmagic.samurai-apps.com/works/megademo-plasma-scene-21664
+  source_packages:
+  - numpy
+  entry_url: https://codeandmagic.samurai-apps.com/works/megademo-plasma-scene-21664
+  checked_at: '2026-11-29T06:41:07+00:00'
+  status: stored
+  sha256: 1692ff88f3dca2b9da41bb735908b9a5067d29054aed965b4a06334543189751
+  bytes: 2035
+  startup: palette_prasma.py
+  members: 2
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: The work runs automatically after the browser start prompt; no keyboard input is needed to view it.
+    evidence:
+    - palette_prasma.py:1
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages:
+    - numpy
+    sha256: 1692ff88f3dca2b9da41bb735908b9a5067d29054aed965b4a06334543189751
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 189
+  method: embedded-pyxapp
+  source_url: https://ninja-cop.github.io/Tetris/
+  source_sha256: a6e72434232274586c11f5907bd42f375eece4531d2ebe5f94038a4e6b9e85f3
+  entry_url: https://ninja-cop.github.io/Tetris/
+  checked_at: '2026-11-29T06:37:06+00:00'
+  status: stored
+  sha256: ef0cb258628047e778fede6318bb09a47504f069e9792d1cd728f8bcc421b3b2
+  bytes: 8706
+  startup: main.py
+  members: 5
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - main.py:167
+    - main.py:168
+    - main.py:191
+    - main.py:193
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: ef0cb258628047e778fede6318bb09a47504f069e9792d1cd728f8bcc421b3b2
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 188
+  status: unresolved
+  attempts:
+  - url: https://github.com/game-de-it/pvnm
+    result: no downloadable app or unambiguous source found
+  - url: https://github.com/game-de-it/pvnm
+    result: ValueError
+  checked_at: '2026-11-29T06:47:16+00:00'
+- id: 187
+  status: unresolved
+  attempts:
+  - url: https://github.com/game-de-it/pfe
+    result: no downloadable app or unambiguous source found
+  - url: https://github.com/game-de-it/pfe
+    result: ValueError
+  checked_at: '2026-11-29T06:47:16+00:00'
+- id: 186
+  method: embedded-pyxapp
+  source_url: https://ninja-cop.github.io/Hanafuda-SpiderSolitaire/
+  source_sha256: 775fca9e71761ba502a29e7ebbd6d1930cfb08b64a6ea44c4f1bf6810fb895c8
+  entry_url: https://ninja-cop.github.io/Hanafuda-SpiderSolitaire/
+  checked_at: '2026-11-29T06:37:07+00:00'
+  status: stored
+  sha256: 1ae9d8abb75df5bad80fe8d5c0edad20f01a25875c7cf299d73fd70aaada047d
+  bytes: 325153
+  startup: main.py
+  members: 22
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - main.py:266
+    - main.py:267
+    - main.py:277
+    - main.py:284
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 1ae9d8abb75df5bad80fe8d5c0edad20f01a25875c7cf299d73fd70aaada047d
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 185
+  method: embedded-pyxapp
+  source_url: https://ninja-cop.github.io/Hanafuda-Freecell/
+  source_sha256: 8c7b593d49bc3b6c93d97a695b522fe208ba31a28cc2b44895ed5dbe0f9c484b
+  entry_url: https://ninja-cop.github.io/Hanafuda-Freecell/
+  checked_at: '2026-11-29T06:37:07+00:00'
+  status: stored
+  sha256: 2547c5b52d91432e8122be78b6e0aaf257ae2c83c53fddca574bbd7e95d67717
+  bytes: 84853
+  startup: main.py
+  members: 8
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - main.py:137
+    - main.py:146
+    - main.py:147
+    - main.py:154
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 2547c5b52d91432e8122be78b6e0aaf257ae2c83c53fddca574bbd7e95d67717
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 12
+- id: 184
+  status: unresolved
+  attempts:
+  - url: https://game-de-it.github.io/last-emulator-web/
+    result: no downloadable app or unambiguous source found
+  - url: https://game-de-it.github.io/last-emulator-web/
+    result: no Pyxel Python startup found
+  checked_at: '2026-11-29T06:47:02+00:00'
+- id: 183
+  status: unresolved
+  attempts:
+  - url: https://github.com/kitao/pyxel/discussions/698
+    result: no downloadable app or unambiguous source found
+  checked_at: '2026-11-29T06:47:03+00:00'
+- id: 182
+  method: download
+  source_url: https://raw.githubusercontent.com/yusei-games/AlphaRogueRoyal/main/alpha-rogue-royal.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=yusei-games/AlphaRogueRoyal/main/alpha-rogue-royal
+  checked_at: '2026-11-29T06:37:09+00:00'
+  status: stored
+  sha256: 45848da08b65260f2bf2afa545591c89b3799a77d64ddb497459fd9c6e686f0c
+  bytes: 123664
+  startup: alpha-rogue-royal.py
+  members: 3
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include DOWN, ESCAPE, I, J, K, M, N, Q, R, RETURN. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - alpha-rogue-royal.py:937
+    - alpha-rogue-royal.py:938
+    - alpha-rogue-royal.py:941
+    - alpha-rogue-royal.py:944
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 45848da08b65260f2bf2afa545591c89b3799a77d64ddb497459fd9c6e686f0c
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 181
+  method: embedded-pyxapp
+  source_url: https://ninja-cop.github.io/Knight-of-the-calculator/
+  source_sha256: 7915c2768e30790bbf2608d2a0a46850696cef528c42e1ebbbd6079709b0a2bf
+  entry_url: https://ninja-cop.github.io/Knight-of-the-calculator/
+  checked_at: '2026-11-29T06:37:09+00:00'
+  status: stored
+  sha256: ae81a1311d5d6d6364641790c0e7f214e3710f1529475980a237731c40bcffbd
+  bytes: 79969
+  startup: main.py
+  members: 11
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - main.py:123
+    - main.py:140
+    - main.py:230
+    - main.py:231
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: ae81a1311d5d6d6364641790c0e7f214e3710f1529475980a237731c40bcffbd
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 180
+  method: embedded-pyxapp
+  source_url: https://ninja-cop.github.io/Hanafuda-Montecarlo/
+  source_sha256: 73acde2b3dad79ae071bc66c4526974b619393007fdd8b734d508cd060430172
+  entry_url: https://ninja-cop.github.io/Hanafuda-Montecarlo/
+  checked_at: '2026-11-29T06:37:09+00:00'
+  status: stored
+  sha256: 8bddf3303614eaa1348041b9a2251cddb244619bb141195377e82cd52557650d
+  bytes: 57444
+  startup: hanafudaMontecarlo.py
+  members: 5
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - hanafudaMontecarlo.py:226
+    - hanafudaMontecarlo.py:232
+    - hanafudaMontecarlo.py:236
+    - hanafudaMontecarlo.py:237
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 8bddf3303614eaa1348041b9a2251cddb244619bb141195377e82cd52557650d
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 179
+  method: embedded-pyxapp
+  source_url: https://ninja-cop.github.io/Hanafuda-Koikoi/
+  source_sha256: 63644c496550f800fd337f405fdb8086210ffa5ead12c407eaef0f22be1f6443
+  entry_url: https://ninja-cop.github.io/Hanafuda-Koikoi/
+  checked_at: '2026-11-29T06:37:09+00:00'
+  status: stored
+  sha256: 145ae2d52cf1a9812bb1645032d25be6d4c18669feaad8798ab9baeaa54203b9
+  bytes: 23666
+  startup: hanafudaKoikoi.py
+  members: 4
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - hanafudaKoikoi.py:336
+    - hanafudaKoikoi.py:370
+    - hanafudaKoikoi.py:372
+    - hanafudaKoikoi.py:374
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 145ae2d52cf1a9812bb1645032d25be6d4c18669feaad8798ab9baeaa54203b9
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 178
+  method: embedded-pyxapp
+  source_url: https://ninja-cop.github.io/Hanafuda-Solitaire/
+  source_sha256: bc73125462176cd7212d3d290a39f3acbf5e20c4b422e5ed5a9d50cf9b765268
+  entry_url: https://ninja-cop.github.io/Hanafuda-Solitaire/
+  checked_at: '2026-11-29T06:37:09+00:00'
+  status: stored
+  sha256: f1228452087f9c58f3998dda72738da30d57a57cbe6bb7a5fb99ab046f500434
+  bytes: 31164
+  startup: hanafudaSolitaire_1_19.py
+  members: 4
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - hanafudaSolitaire_1_19.py:487
+    - hanafudaSolitaire_1_19.py:494
+    - hanafudaSolitaire_1_19.py:500
+    - hanafudaSolitaire_1_19.py:538
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: f1228452087f9c58f3998dda72738da30d57a57cbe6bb7a5fb99ab046f500434
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 177
+  method: download
+  source_url: https://html-classic.itch.zone/html/17002999/KudamonoMerge.pyxapp
+  entry_url: https://takeshic.itch.io/kudamono-merge
+  checked_at: '2026-11-29T06:37:10+00:00'
+  status: stored
+  sha256: 3ad5f6449cd18cbd2ca8fef6490aa35482389792fc6078f9dc7edb532347f2de
+  bytes: 47089
+  startup: main.py
+  members: 25
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - game.py:135
+    - scenes/title_scene.py:124
+    - scenes/autoplay_manager.py:53
+    - scenes/autoplay_manager.py:54
+  browser:
+    status: failed
+    runtime: 3.0.5
+    packages: []
+    sha256: 3ad5f6449cd18cbd2ca8fef6490aa35482389792fc6078f9dc7edb532347f2de
+    checked_at: '2026-11-29T07:27:31+00:00'
+    note: 'ModuleNotFoundError: No module named ''pymunk'''
+- id: 176
+  method: embedded-pyxapp
+  source_url: https://yukikingyoo.github.io/MANorBEAST/
+  source_sha256: ab664c1614f1653604d667ba0bbca5081e0bfaa236a375937166280280241d48
+  entry_url: https://yukikingyoo.github.io/MANorBEAST/
+  checked_at: '2026-11-29T06:37:11+00:00'
+  status: stored
+  sha256: 5dac570dfdaaa6748f12147d0d3681b92e4dcdbda95fd873697cea3854b53344
+  bytes: 14375
+  startup: main.py
+  members: 3
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - main.py:292
+    - main.py:293
+    - main.py:357
+    - main.py:363
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 5dac570dfdaaa6748f12147d0d3681b92e4dcdbda95fd873697cea3854b53344
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 175
+  method: embedded-pyxapp
+  source_url: https://alepoydes.github.io/alien-evolution-pyport/play/
+  source_sha256: 20484942b2114964b489449936cbcee3a9fd43a2669f9b09e42888d68c5b33b3
+  entry_url: https://alepoydes.github.io/alien-evolution-pyport/play/
+  checked_at: '2026-11-29T06:37:11+00:00'
+  status: stored
+  sha256: 7bd096e33615b3015c5e3d9cf40fcedce86a4e8983ff867dfd25fb8bf8e33348
+  bytes: 124103
+  startup: startup.py
+  members: 34
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: The title starts on ZX key 6; the virtual gamepad maps WASD/Space/Symbol Shift and cannot start the game.
+    evidence:
+    - src/alien_evolution/alienevolution/logic.py:1153
+    - src/alien_evolution/alienevolution/logic.py:1164
+    - src/alien_evolution/pyxel/input.py:299
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 7bd096e33615b3015c5e3d9cf40fcedce86a4e8983ff867dfd25fb8bf8e33348
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 174
+  method: embedded-pyxapp
+  source_url: https://html-classic.itch.zone/html/16729706/index.html?v=1782556071
+  source_sha256: 8fb5087ff43c0ef49fb81ac9fb56fdbbfab3fa21508a28d054cf0a94c535a367
+  entry_url: https://haruka-apps-games.itch.io/hover-racer
+  checked_at: '2026-11-29T06:37:11+00:00'
+  status: stored
+  sha256: de5776d98a7505febe56a48dfc2cc9f057e8db604a5c7b2d66699b8063db5b44
+  bytes: 36440
+  startup: main.py
+  members: 9
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: Pause uses KEY_P and its retry uses KEY_R; these are absent from the virtual controller.
+    evidence:
+    - main.py:285
+    - main.py:291
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: de5776d98a7505febe56a48dfc2cc9f057e8db604a5c7b2d66699b8063db5b44
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 173
+  method: embedded-pyxapp
+  source_url: https://sanbunnoichi1962.web.fc2.com/pyxel/tempest.html
+  source_sha256: 94c1369cb8aeef33a45795a00373dd1428952543663b397c2b965c8025a8afdb
+  entry_url: https://sanbunnoichi1962.web.fc2.com/pyxel/tempest.html
+  checked_at: '2026-11-29T06:47:03+00:00'
+  status: stored
+  sha256: c3fc5947f67f592c4e7a9c533a6e003441d7e3aaa6980f830a65cd4e023c84d4
+  bytes: 31104
+  startup: tp_0609.py
+  members: 3
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include DOWN, LEFT, RIGHT, UP, X, Y, Z. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - tp_0609.py:2100
+    - tp_0609.py:3874
+    - tp_0609.py:3880
+    - tp_0609.py:3886
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: c3fc5947f67f592c4e7a9c533a6e003441d7e3aaa6980f830a65cd4e023c84d4
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 172
+  method: embedded-pyxapp
+  source_url: https://fikus.cloudbuster.pl/mobile/
+  source_sha256: 808ec9dea6adf6e068e6de0ee8e8149b4856d4b663d4cf35ef0a4f8a1855f700
+  entry_url: https://fikus.cloudbuster.pl/mobile/
+  checked_at: '2026-11-29T06:37:13+00:00'
+  status: stored
+  sha256: 7246043aec898cbafcf15ca06cefadc23eab309a1b0c2a2b6951da1ba0fdea0a
+  bytes: 68177
+  startup: Fikus1_003.py
+  members: 5
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - engine001.py:55
+    - engine001.py:56
+    - engine001.py:59
+    - engine001.py:62
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 7246043aec898cbafcf15ca06cefadc23eab309a1b0c2a2b6951da1ba0fdea0a
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 171
+  status: unresolved
+  attempts:
+  - url: https://sanbunnoichi1962.web.fc2.com/pyxel/pyxelpac.html
+    result: no downloadable app or unambiguous source found
+  - url: https://github.com/kitao/pyxel/issues/639#issuecomment-3803121200
+    result: no downloadable app or unambiguous source found
+  checked_at: '2026-11-29T06:47:05+00:00'
+- id: 170
+  method: download
+  source_url: https://raw.githubusercontent.com/5h00T/FallingSand/main/app/main.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=5h00T/FallingSand/main/app/main
+  checked_at: '2026-11-29T06:37:14+00:00'
+  status: stored
+  sha256: 657c93cb20a60599240554cebb88390e7d115f6debd50934fc82de7331f8cbed
+  bytes: 68006
+  startup: main.py
+  members: 38
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include C, DOWN, ESCAPE, RETURN, SPACE, UP. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - game/states/menu_state.py:55
+    - game/states/menu_state.py:57
+    - game/states/menu_state.py:61
+    - game/states/ingame_state.py:112
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 657c93cb20a60599240554cebb88390e7d115f6debd50934fc82de7331f8cbed
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 169
+  method: download
+  source_url: https://raw.githubusercontent.com/python-yarouze/the-colors/main/the-colors-development.pyxapp
+  source_packages:
+  - pygame-ce
+  entry_url: https://kitao.dev/pyxel/launcher/?play=python-yarouze/the-colors/main/the-colors-development&packages=pygame-ce&gamepad=enabled
+  checked_at: '2026-11-29T06:37:23+00:00'
+  status: stored
+  sha256: 96ce68fa2cc9322eaef66c1764ced64c405732a4698ad231214747463db34196
+  bytes: 13466090
+  startup: main.py
+  members: 41
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - main.py:312
+    - src/config.py:124
+    - src/config.py:125
+    - src/config.py:126
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages:
+    - pygame-ce
+    sha256: 96ce68fa2cc9322eaef66c1764ced64c405732a4698ad231214747463db34196
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 168
+  method: download
+  source_url: https://raw.githubusercontent.com/kitao/pyxel/main/python/pyxel/examples/apps/cursed_caverns.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=kitao/pyxel/main/python/pyxel/examples/apps/cursed_caverns&gamepad=enabled
+  checked_at: '2026-11-29T06:37:14+00:00'
+  status: stored
+  sha256: 26509fdc6d01d0035f04a8b3b844cbf04ca4b988ee840d879f23e185941e7b1e
+  bytes: 19625
+  startup: main.py
+  members: 17
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - scenes/title_scene.py:32
+    - entities/player.py:22
+    - entities/player.py:28
+    - entities/player.py:78
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 26509fdc6d01d0035f04a8b3b844cbf04ca4b988ee840d879f23e185941e7b1e
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 167
+  method: download
+  source_url: https://raw.githubusercontent.com/kitao/pyxel/main/python/pyxel/examples/apps/mega_wing.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=kitao/pyxel/main/python/pyxel/examples/apps/mega_wing&gamepad=enabled
+  checked_at: '2026-11-29T06:37:14+00:00'
+  status: stored
+  sha256: cb6cae3b8df4526cae6b23100247296bd78e6c8d8ac49939648b28fc939f3324
+  bytes: 12035
+  startup: mega_wing.py
+  members: 3
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - mega_wing.py:84
+    - mega_wing.py:86
+    - mega_wing.py:88
+    - mega_wing.py:90
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: cb6cae3b8df4526cae6b23100247296bd78e6c8d8ac49939648b28fc939f3324
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 166
+  method: download
+  source_url: https://raw.githubusercontent.com/kitao/pyxel/main/python/pyxel/examples/apps/space_rescue.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=kitao/pyxel/main/python/pyxel/examples/apps/space_rescue&gamepad=enabled
+  checked_at: '2026-11-29T06:37:14+00:00'
+  status: stored
+  sha256: 250ababacc8f8b50a0e12c30e966b81e6aea1d8559e065a9a734baf59ba82be9
+  bytes: 4207
+  startup: space_rescue.py
+  members: 3
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - space_rescue.py:80
+    - space_rescue.py:93
+    - space_rescue.py:160
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 250ababacc8f8b50a0e12c30e966b81e6aea1d8559e065a9a734baf59ba82be9
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 165
+  method: download
+  source_url: https://raw.githubusercontent.com/aged99oow/metroid/main/MiniMetroid.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=aged99oow/metroid/main/MiniMetroid&gamepad=enabled
+  checked_at: '2026-11-29T06:37:14+00:00'
+  status: stored
+  sha256: 2954ddd1862e8ea6c676e06fe536abfad26ecce85f7d3d89f56d6b39517bc125
+  bytes: 41701
+  startup: MiniMetroid.py
+  members: 4
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - MiniMetroid.py:1414
+    - MiniMetroid.py:1416
+    - MiniMetroid.py:1418
+    - MiniMetroid.py:1420
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 2954ddd1862e8ea6c676e06fe536abfad26ecce85f7d3d89f56d6b39517bc125
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 164
+  method: download
+  source_url: https://raw.githubusercontent.com/aged99oow/lama/refs/heads/main/Lama.pyxapp
+  entry_url: https://github.com/aged99oow/lama
+  checked_at: '2026-11-29T06:37:18+00:00'
+  status: stored
+  sha256: f6e167b1829d118ad0507c854a159325b826bd98657e5fca505040aa96d09f29
+  bytes: 10201
+  startup: Lama.py
+  members: 3
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - Lama.py:89
+    - Lama.py:101
+    - Lama.py:106
+    - Lama.py:107
+  browser:
+    status: started
+    runtime: 2.9.9
+    packages: []
+    sha256: f6e167b1829d118ad0507c854a159325b826bd98657e5fca505040aa96d09f29
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 163
+  status: unresolved
+  attempts:
+  - url: https://kogakure-saizo.itch.io/moonlit-formation
+    result: no downloadable app or unambiguous source found
+  checked_at: '2026-11-29T06:47:06+00:00'
+- id: 162
+  method: download
+  source_url: https://raw.githubusercontent.com/ronegray/OldARPGlike/main/main.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=ronegray/OldARPGlike/main/main&gamepad=enabled
+  checked_at: '2026-11-29T06:37:18+00:00'
+  status: stored
+  sha256: 631964e9a5c7a074fa0b5aeed27526dc9ef3eb356f7d6f6c784d517d3a89d63f
+  bytes: 439043
+  startup: main.py
+  members: 75
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include A, BACKSPACE, C, D, DOWN, ESCAPE, LEFT, LSHIFT, RETURN, RIGHT. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - common_func.py:71
+    - common_func.py:72
+    - common_func.py:73
+    - common_func.py:74
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 631964e9a5c7a074fa0b5aeed27526dc9ef3eb356f7d6f6c784d517d3a89d63f
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 161
+  method: download
+  source_url: https://raw.githubusercontent.com/life-is-plastic/pyxel-fighter-jet-game/main/docs/game.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=life-is-plastic/pyxel-fighter-jet-game/main/docs/game
+  checked_at: '2026-11-29T06:37:18+00:00'
+  status: stored
+  sha256: f232d39beb0df4d083202e4e962cba9f0be8c976329a4dbeb4826a2a00e08468
+  bytes: 221353
+  startup: pyxel_main.py
+  members: 77
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include BACKQUOTE. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - fighterjet/systems/inputs.py:14
+    - fighterjet/scenes/main_game_scene.py:154
+    - fighterjet/scenes/_collision_sandbox_scene.py:75
+    - fighterjet/scenes/_building_painter_scene.py:48
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: f232d39beb0df4d083202e4e962cba9f0be8c976329a4dbeb4826a2a00e08468
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 160
+  method: download
+  source_url: https://raw.githubusercontent.com/kikutaro/Pyxel_RPG_Looking_For_Kiara-Chan/main/equal_maika.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=kikutaro/Pyxel_RPG_Looking_For_Kiara-Chan/main/equal_maika&gamepad=enabled
+  checked_at: '2026-11-29T06:37:19+00:00'
+  status: stored
+  sha256: cca4f0e144f4beeb4ffd1558a47c6cab6eab928173d8157d7ad01ab1d8bce031
+  bytes: 797515
+  startup: rpg.py
+  members: 47
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - story/gameclear.py:16
+    - story/ending.py:38
+    - story/ending.py:48
+    - model/message.py:34
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: cca4f0e144f4beeb4ffd1558a47c6cab6eab928173d8157d7ad01ab1d8bce031
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 159
+  method: download
+  source_url: https://raw.githubusercontent.com/LeoI52/game-of-pyxels/main/build/game-of-pyxels.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=LeoI52/game-of-pyxels/main/build/game-of-pyxels
+  checked_at: '2026-11-29T06:37:19+00:00'
+  status: stored
+  sha256: eb8d7d96c7bd4e858736e7163d8a735f2855be82edf36f42ef3ec652a4bee7ed
+  bytes: 8893
+  startup: main.py
+  members: 5
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include 0, 1, 2, 3, 4, 5, 6, 7, 8, 9. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - main.py:699
+    - main.py:709
+    - main.py:711
+    - main.py:713
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: eb8d7d96c7bd4e858736e7163d8a735f2855be82edf36f42ef3ec652a4bee7ed
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 158
+  status: unresolved
+  attempts:
+  - url: https://leo-imbert.itch.io/queue-it
+    result: no downloadable app or unambiguous source found
+  - url: https://github.com/LeoI52/queue-it
+    result: no downloadable app or unambiguous source found
+  - url: https://github.com/LeoI52/queue-it
+    result: ValueError
+  checked_at: '2026-11-29T06:47:22+00:00'
+- id: 157
+  method: download
+  source_url: https://raw.githubusercontent.com/5h00T/PyxelTD/main/app/pyxeltd.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=5h00T/PyxelTD/main/app/pyxeltd
+  checked_at: '2026-11-29T06:37:20+00:00'
+  status: stored
+  sha256: f9a97d748b69e6fbabedc6e5458f6cc5000b85bca6285b93102314ba452ed5fa
+  bytes: 367127
+  startup: main.py
+  members: 40
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: The supplied app relies on desktop-oriented input or external/native integration.
+    evidence:
+    - main.py:1
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: f9a97d748b69e6fbabedc6e5458f6cc5000b85bca6285b93102314ba452ed5fa
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 156
+  method: download
+  source_url: https://raw.githubusercontent.com/LeoI52/loop-shot/main/build/loop%20shot.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=LeoI52/loop-shot/main/build/loop%20shot
+  checked_at: '2026-11-29T06:37:21+00:00'
+  status: stored
+  sha256: 8dabbb973fdc81c4980f8f60104afd2ac587f548a22b3126f5cfb07c2b2612b0
+  bytes: 2513874
+  startup: main.py
+  members: 14
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include A, D, DOWN, ESCAPE, LEFT, Q, RIGHT, S, UP, W. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - main.py:1087
+    - main.py:1090
+    - main.py:1093
+    - main.py:1095
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 8dabbb973fdc81c4980f8f60104afd2ac587f548a22b3126f5cfb07c2b2612b0
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 155
+  method: embedded-pyxapp
+  source_url: https://ninja-cop.github.io/Hanafuda-Pon/
+  source_sha256: af2963c5b32ae86d69f487156fefa067cb522a7fa9becfb1cfb53b65f5496001
+  entry_url: https://ninja-cop.github.io/Hanafuda-Pon/
+  checked_at: '2026-11-29T06:37:21+00:00'
+  status: stored
+  sha256: 19bb328b0e00a01a6e880482c7269c05f87e883faa81e7aaa6d3726a2a74953f
+  bytes: 31178
+  startup: hanafudaPon.py
+  members: 4
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - hanafudaPon.py:192
+    - hanafudaPon.py:223
+    - hanafudaPon.py:224
+    - hanafudaPon.py:236
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 19bb328b0e00a01a6e880482c7269c05f87e883faa81e7aaa6d3726a2a74953f
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 154
+  method: embedded-pyxapp
+  source_url: https://son-link.github.io/games/towercraft/
+  source_sha256: 4d7bcc1c22bb2a7c26c653598811c2a4142da72198d7ffd72dda32054e908f8c
+  entry_url: https://son-link.github.io/games/towercraft/
+  checked_at: '2026-11-29T06:37:21+00:00'
+  status: stored
+  sha256: 45de0fd42e6a1b5eac47790675c62f803ea2ff829c7e61bdb9300063caced824
+  bytes: 12972
+  startup: towercraft.py
+  members: 8
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - towercraft.py:498
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 45de0fd42e6a1b5eac47790675c62f803ea2ff829c7e61bdb9300063caced824
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 153
+  status: unresolved
+  attempts:
+  - url: https://moq.dojin.com/pyxelgames.html
+    result: no downloadable app or unambiguous source found
+  checked_at: '2026-11-29T06:47:14+00:00'
+- id: 152
+  method: embedded-pyxapp
+  source_url: https://ninja-cop.github.io/Hanafuda-Tetris/
+  source_sha256: 2f8961f3e9a77d86b83e100721fc805773cf6e2a22a4044a2de519a3cb64eaf7
+  entry_url: https://ninja-cop.github.io/Hanafuda-Tetris/
+  checked_at: '2026-11-29T06:37:21+00:00'
+  status: stored
+  sha256: 450c0eba618e7ba760981ec07a1fd93ed02e50b16de4a1b3614542a263eaf832
+  bytes: 26926
+  startup: main.py
+  members: 5
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - main.py:234
+    - main.py:346
+    - main.py:349
+    - main.py:354
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 450c0eba618e7ba760981ec07a1fd93ed02e50b16de4a1b3614542a263eaf832
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 151
+  method: embedded-pyxapp
+  source_url: https://hotatecurry.github.io/fakedogmentaryq/fakedog.html
+  source_sha256: 52945861a5341c96444ce576301d61c94d60064ce96627ac744c3b4204328457
+  entry_url: https://hotatecurry.github.io/fakedogmentaryq/fakedog.html
+  checked_at: '2026-11-29T06:37:21+00:00'
+  status: stored
+  sha256: 6facedc28561b5e95ee00f7730f1b90650783302fb852422b9ae6fd4cc6e776f
+  bytes: 33280
+  startup: fake_dogmentary_q.py
+  members: 12
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - fake_dogmentary_q.py:74
+    - fake_dogmentary_q.py:78
+    - fake_dogmentary_q.py:108
+    - fake_dogmentary_q.py:109
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 6facedc28561b5e95ee00f7730f1b90650783302fb852422b9ae6fd4cc6e776f
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 150
+  method: download
+  source_url: https://raw.githubusercontent.com/jay-kumogata/PyxelChip8/main/pyxel/breakout/breakout.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=jay-kumogata/PyxelChip8/main/pyxel/breakout/breakout
+  checked_at: '2026-11-29T06:37:21+00:00'
+  status: stored
+  sha256: 8a8080489cb5908210374f2d096842ad154236d172dc165393a6c8f191422ed8
+  bytes: 2708
+  startup: breakout.py
+  members: 2
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include A, D, LEFT, RIGHT. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - breakout.py:89
+    - breakout.py:91
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 8a8080489cb5908210374f2d096842ad154236d172dc165393a6c8f191422ed8
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 149
+  method: embedded-pyxapp
+  source_url: https://html-classic.itch.zone/html/13867333/index.html?v=1782912022
+  source_sha256: 0301e1d72832284919be8d493a69cfbcbe0f18cbafebe3560967920d8de4119f
+  entry_url: https://leo-imbert.itch.io/graffiti-cleanup-rush
+  checked_at: '2026-11-29T06:37:22+00:00'
+  status: stored
+  sha256: 6bac5d9b523cd85ba90f0e8d71dd6642979dedbc1818de73ee54670601dd4b61
+  bytes: 19751
+  startup: main.py
+  members: 3
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - main.py:227
+    - main.py:233
+    - main.py:236
+    - main.py:242
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 6bac5d9b523cd85ba90f0e8d71dd6642979dedbc1818de73ee54670601dd4b61
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 148
+  method: download
+  source_url: https://raw.githubusercontent.com/jay-kumogata/PyxelChip8/main/pyxel/mastermind/mastermind.pyxapp
+  source_packages:
+  - numpy
+  entry_url: https://kitao.dev/pyxel/launcher/?play=jay-kumogata/PyxelChip8/main/pyxel/mastermind/mastermind&packages=numpy
+  checked_at: '2026-11-29T06:37:22+00:00'
+  status: stored
+  sha256: 66fe622708f21dd1bbf5818514dd60674c27cf673682170943edc3671585f30e
+  bytes: 3582
+  startup: mastermind.py
+  members: 3
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include 1, 2, 3, 4, 5, 6, RETURN. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - mastermind.py:70
+    - mastermind.py:71
+    - mastermind.py:72
+    - mastermind.py:73
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages:
+    - numpy
+    sha256: 66fe622708f21dd1bbf5818514dd60674c27cf673682170943edc3671585f30e
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 147
+  source_url: https://codeload.github.com/c-hui/popstar/zip/main
+  source_sha256: 4d2fdf7812e8abef3cd8e65847d09ae173fcac0142fc5541a06fb436f3ed23be
+  source_commit: 5237ffe4f15c8b116945c6c468cb17ad20db0475
+  method: source-package
+  source_startup: popstar.py
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?run=c-hui/popstar/main/popstar
+  checked_at: '2026-11-29T06:37:23+00:00'
+  status: stored
+  sha256: f2a1f2792f38a468fe7aa1f15c2f0ef5549063b50af8a204009d63598ee17fec
+  bytes: 12671
+  startup: __archive_start__.py
+  members: 15
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - popstar.py:24
+    - mode.py:72
+    - mode.py:83
+    - round.py:182
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: f2a1f2792f38a468fe7aa1f15c2f0ef5549063b50af8a204009d63598ee17fec
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 146
+  source_url: https://codeload.github.com/gomatama5/Pyxel_Mandelbrot/zip/HEAD
+  source_sha256: 40afa8e1c6f71a6614a632b2ab0e2fdaf31e858cdda0178733f5fc048b48ff08
+  source_commit: 304c8c341d780f6ba6022c416b2e946d2db7359b
+  method: source-package
+  source_startup: pyxel_mandelbrot.py
+  entry_url: https://github.com/gomatama5/Pyxel_Mandelbrot
+  checked_at: '2026-11-29T06:37:42+00:00'
+  status: stored
+  sha256: 11eccce012945cf72b5cca3ffff806e9467457daaf14bf01a0dd1de57940665a
+  bytes: 31437869
+  startup: __archive_start__.py
+  members: 40
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: Zoom/navigation includes mouse-right and controller-axis/shoulder controls outside the virtual controller.
+    evidence:
+    - pyxel_mandelbrot.py:102
+    - pyxel_mandelbrot.py:105
+    - pyxel_mandelbrot.py:147
+    - pyxel_mandelbrot.py:150
+  browser:
+    status: failed
+    runtime: 3.0.5
+    packages:
+    - numpy
+    sha256: 11eccce012945cf72b5cca3ffff806e9467457daaf14bf01a0dd1de57940665a
+    checked_at: '2026-11-29T07:27:31+00:00'
+    note: 'ModuleNotFoundError: No module named ''numba'''
+- id: 145
+  source_url: https://codeload.github.com/gomatama5/Jump_Jump_Bouncing_Ball/zip/HEAD
+  source_sha256: 6ba4aa68329fb50598fdb5846314adefd6c6d763de0469223cf7d09feb714e2f
+  source_commit: 27bc69a40c8aa087aa5c2e4d3b2a3aa324c38c35
+  method: source-package
+  source_startup: jjbb.py
+  entry_url: https://gomatama5.github.io/Jump_Jump_Bouncing_Ball/jjbb.html
+  checked_at: '2026-11-29T06:37:23+00:00'
+  status: stored
+  sha256: 48f31a2b40725cc0619d83c563248bb2788396e7c8b7b0d3baaedb07f5b9d3dc
+  bytes: 283610
+  startup: __archive_start__.py
+  members: 12
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: Restart/next-level use shoulder buttons, which the virtual controller does not expose.
+    evidence:
+    - jjbb.py:151
+    - jjbb.py:153
+    - jjbb.py:157
+    - jjbb.py:162
+  browser:
+    status: failed
+    runtime: 3.0.5
+    packages: []
+    sha256: 48f31a2b40725cc0619d83c563248bb2788396e7c8b7b0d3baaedb07f5b9d3dc
+    checked_at: '2026-11-29T07:27:31+00:00'
+    note: 'ModuleNotFoundError: No module named ''pymunk'''
+- id: 144
+  method: download
+  source_url: https://raw.githubusercontent.com/ku-ron/pyxel_minigames/main/main/numberlink/numberlink_v3_0.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=ku-ron/pyxel_minigames/main/main/numberlink/numberlink_v3_0&gamepad=enabled
+  checked_at: '2026-11-29T06:37:23+00:00'
+  status: stored
+  sha256: 55b55d2e36603ee4d454dbdc0172858b522296754e7f0508b131bce74ee1e52b
+  bytes: 291188
+  startup: main.py
+  members: 759
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - main.py:150
+    - game_controller.py:86
+    - game_controller.py:108
+    - game_controller.py:118
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 55b55d2e36603ee4d454dbdc0172858b522296754e7f0508b131bce74ee1e52b
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 143
+  method: embedded-pyxapp
+  source_url: https://sanbunnoichi1962.web.fc2.com/pyxel/gemx.html
+  source_sha256: 07ef380e7607be773d841df390e8b93740c4b2f798bb8ef89c6f5b99cef61bda
+  entry_url: https://sanbunnoichi1962.web.fc2.com/pyxel/gemx.html
+  checked_at: '2026-11-29T06:47:15+00:00'
+  status: stored
+  sha256: 714d47864cfb6d96a6dbc29c728ecfea8e8f04fe36f87343dcdac670c3b34099
+  bytes: 45042
+  startup: gemx_1221.py
+  members: 5
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - gemx_1221.py:1954
+    - gemx_1221.py:1960
+    - gemx_1221.py:1966
+    - gemx_1221.py:1972
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 714d47864cfb6d96a6dbc29c728ecfea8e8f04fe36f87343dcdac670c3b34099
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 142
+  status: unresolved
+  attempts:
+  - url: https://github.com/kitao/pyxel/issues/609#issuecomment-2706271105
+    result: no downloadable app or unambiguous source found
+  checked_at: '2026-11-29T06:47:17+00:00'
+- id: 141
+  method: embedded-pyxapp
+  source_url: https://html-classic.itch.zone/html/13025352/index.html?v=1782759433
+  source_sha256: 40731e73476dc7a3b3293177abd98646165eb3fca9cdd68dacdb938840855c9a
+  entry_url: https://sitf.itch.io/stalkerbar
+  checked_at: '2026-11-29T06:37:30+00:00'
+  status: stored
+  sha256: 4deeadc1cbef6a3abd70e802210685af18b11182cd873010c8bcad02ec66cc0b
+  bytes: 11967783
+  startup: main.py
+  members: 167
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - workshop_item.py:70
+    - workshop_item.py:74
+    - map_objects.py:184
+    - map_objects.py:188
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages:
+    - pygame-ce
+    sha256: 4deeadc1cbef6a3abd70e802210685af18b11182cd873010c8bcad02ec66cc0b
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 140
+  method: download
+  source_url: https://raw.githubusercontent.com/BouKiCHi/mahjong/main/pyxapp/web01.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=BouKiCHi/mahjong/main/pyxapp/web01
+  checked_at: '2026-11-29T06:37:28+00:00'
+  status: stored
+  sha256: f1118f67e8576c1e58ee44548aeb21aedb2593c6c1582f5848609c9f3781447b
+  bytes: 11508
+  startup: mahjong_web.py
+  members: 7
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - mahjong_web.py:97
+    - mahjong_web.py:98
+    - mahjong_web.py:99
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: f1118f67e8576c1e58ee44548aeb21aedb2593c6c1582f5848609c9f3781447b
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 139
+  source_url: https://codeload.github.com/jay-kumogata/RetroGames/zip/main
+  source_sha256: db32972a4f3d030239c5f252cbcaff6e5e42c3c78658585a63a0e1e7f058c78e
+  source_commit: 6b191b75bc3590ee0f6863c277f9fe73cd76c262
+  method: source-package
+  source_startup: pyxel/asteroids/Asteroids.py
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?run=jay-kumogata/RetroGames/main/pyxel/asteroids/Asteroids
+  checked_at: '2026-11-29T06:37:31+00:00'
+  status: stored
+  sha256: eb621108520b67dcdc8b4133b2f1c2ba8b11496f37d951750bd8a730af2ca921
+  bytes: 3753281
+  startup: __archive_start__.py
+  members: 348
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include LEFT, RETURN, RIGHT, SPACE. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - pyxel/asteroids/Asteroids.py:77
+    - pyxel/asteroids/Asteroids.py:99
+    - pyxel/asteroids/Ship.py:18
+    - pyxel/asteroids/Ship.py:20
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: eb621108520b67dcdc8b4133b2f1c2ba8b11496f37d951750bd8a730af2ca921
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 138
+  method: embedded-pyxapp
+  source_url: https://html-classic.itch.zone/html/12819143/index.html?v=1782829408
+  source_sha256: 1354e33770e90e71cdd0f57ac2a0731d73c297e7a6f21e142bd55074dc56352a
+  entry_url: https://stone-dot.itch.io/seagulls-fishing
+  checked_at: '2026-11-29T06:37:31+00:00'
+  status: stored
+  sha256: d1b5fd0bec088e2f455dedec149ca430ee8f2a2102e2680b5798ed6574202da4
+  bytes: 336186
+  startup: kamome_complete.py
+  members: 6
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - kamome_complete.py:63
+    - kamome_complete.py:333
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: d1b5fd0bec088e2f455dedec149ca430ee8f2a2102e2680b5798ed6574202da4
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 137
+  source_url: https://codeload.github.com/samurai-apps/pyxel-games/zip/main
+  source_sha256: 440f64d76e7df0445653927d7ad04441b31e2bf656319dcd15c725109d2f37cd
+  source_commit: 37952767f8f911a93b3c689270381b980b2ae4e3
+  method: source-package
+  source_startup: src/91_typing_practice.py
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?run=samurai-apps/pyxel-games/main/src/91_typing_practice
+  checked_at: '2026-11-29T06:37:31+00:00'
+  status: stored
+  sha256: a117a01b0a8be344be36f703b22a1b40379598925ed05cac50e8c98211172fcb
+  bytes: 218005
+  startup: __archive_start__.py
+  members: 15
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include 1, 2, BACKSPACE, RETURN, SHIFT, SPACE. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - src/91_typing_practice.py:273
+    - src/91_typing_practice.py:276
+    - src/91_typing_practice.py:296
+    - src/91_typing_practice.py:309
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: a117a01b0a8be344be36f703b22a1b40379598925ed05cac50e8c98211172fcb
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 136
+  method: download
+  source_url: https://raw.githubusercontent.com/kitao/pyxel/main/python/pyxel/examples/apps/laser-jetman.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=kitao/pyxel/main/python/pyxel/examples/apps/laser-jetman&gamepad=enabled
+  checked_at: '2026-11-29T06:37:31+00:00'
+  status: stored
+  sha256: 9b7af2ed093f35702816c22690fdd06136238bfdfdff5e011c4f206b28a883e0
+  bytes: 32667
+  startup: src/main.py
+  members: 43
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - src/input.py:27
+    - src/input.py:28
+    - src/input.py:29
+    - src/input.py:30
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 9b7af2ed093f35702816c22690fdd06136238bfdfdff5e011c4f206b28a883e0
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 135
+  method: download
+  source_url: https://raw.githubusercontent.com/nadi726/Rocket-Flight/master/dist/rocket-flight.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=nadi726/Rocket-Flight/master/dist/rocket-flight
+  checked_at: '2026-11-29T06:37:31+00:00'
+  status: stored
+  sha256: 97faebf861ab6fd6b8d40d890d378af3c68a4b903183e7df7a2b6128dfba3345
+  bytes: 2473345
+  startup: main.py
+  members: 29
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - src/core/main.py:84
+    - src/core/main.py:158
+    - src/core/main.py:161
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 97faebf861ab6fd6b8d40d890d378af3c68a4b903183e7df7a2b6128dfba3345
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 134
+  method: embedded-pyxapp
+  source_url: https://html-classic.itch.zone/html/16920151/index.html?v=1782844689
+  source_sha256: 27cf47365bb7bf1453293d528d6236fe516889fe21baae4eb51f580fde6b893b
+  entry_url: https://son-link.itch.io/entropipes
+  checked_at: '2026-11-29T06:37:36+00:00'
+  status: stored
+  sha256: ff6efebd2a5874edf26590920949b34f822705614a89439e9105cd576603f8f0
+  bytes: 13656861
+  startup: entropipes.py
+  members: 20
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - entropipes.py:763
+    - entropipes.py:768
+    - entropipes.py:773
+    - entropipes.py:778
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: ff6efebd2a5874edf26590920949b34f822705614a89439e9105cd576603f8f0
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 133
+  source_url: https://codeload.github.com/tiquer17/pyxel/zip/HEAD
+  source_sha256: 2816f190bf4fc803f3a258812480f156aa254ff6394770448e71147ecc6cd825
+  source_commit: 3fb2fd12d7d7048e40c3e5b063be0f926a93ae97
+  method: source-package
+  source_startup: freecell/freecell_oo.py
+  entry_url: https://tiquer17.github.io/pyxel/freecell/
+  checked_at: '2026-11-29T06:37:32+00:00'
+  status: stored
+  sha256: 251bc35770daa45c57e06a3934a4baa8906473d2451035b83c17a6ec60b0e023
+  bytes: 28239
+  startup: __archive_start__.py
+  members: 15
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - freecell/freecell_oo.py:110
+    - freecell/freecell_oo.py:111
+    - freecell/freecell_oo.py:141
+    - freecell/freecell_oo.py:142
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 251bc35770daa45c57e06a3934a4baa8906473d2451035b83c17a6ec60b0e023
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 132
+  source_url: https://codeload.github.com/jay-kumogata/RetroGames/zip/main
+  source_sha256: db32972a4f3d030239c5f252cbcaff6e5e42c3c78658585a63a0e1e7f058c78e
+  source_commit: 6b191b75bc3590ee0f6863c277f9fe73cd76c262
+  method: source-package
+  source_startup: pyxel/autorace/autorace.py
+  source_packages:
+  - numpy
+  entry_url: https://kitao.dev/pyxel/launcher/?run=jay-kumogata/RetroGames/main/pyxel/autorace/autorace&packages=numpy
+  checked_at: '2026-11-29T06:37:32+00:00'
+  status: stored
+  sha256: af1c226052cf9caa223cf48ccda61f9a63f7ba1ebe4846efe984c5c374a04b2b
+  bytes: 3753277
+  startup: __archive_start__.py
+  members: 348
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include LEFT, RIGHT, S. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - pyxel/autorace/autorace.py:41
+    - pyxel/autorace/autorace.py:43
+    - pyxel/autorace/autorace.py:70
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages:
+    - numpy
+    sha256: af1c226052cf9caa223cf48ccda61f9a63f7ba1ebe4846efe984c5c374a04b2b
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 131
+  method: download
+  source_url: https://raw.githubusercontent.com/hnsol/pyxel-hadegame/main/pyxelhg.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=hnsol/pyxel-hadegame/main/pyxelhg
+  checked_at: '2026-11-29T06:37:32+00:00'
+  status: stored
+  sha256: 950a49e3c442ab1889c1abf860981e1976686a8ab56364f7d05a222f82c6908f
+  bytes: 337663
+  startup: main.py
+  members: 20
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - main.py:890
+    - main.py:891
+    - main.py:918
+    - main.py:1007
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 950a49e3c442ab1889c1abf860981e1976686a8ab56364f7d05a222f82c6908f
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 130
+  method: embedded-pyxapp
+  source_url: https://sanzentyo.github.io/3D_Maze/
+  source_sha256: 487021fc0d747a52355cddf201af0f5393d86bffc7893de50d50523e698decf5
+  entry_url: https://sanzentyo.github.io/3D_Maze/
+  checked_at: '2026-11-29T06:37:32+00:00'
+  status: stored
+  sha256: 91f19bec95255fededf79e1289d9a2bdcec756f0694c013a4cad2a7f4ffc2890
+  bytes: 37173
+  startup: App_for_html.py
+  members: 16
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include A, B, CTRL, D, DOWN, F, LEFT, M, Q, R. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - global_state.py:28
+    - global_state.py:31
+    - global_state.py:35
+    - global_state.py:40
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages:
+    - numpy
+    sha256: 91f19bec95255fededf79e1289d9a2bdcec756f0694c013a4cad2a7f4ffc2890
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 129
+  source_url: https://codeload.github.com/jay-kumogata/PyxelChip8/zip/HEAD
+  source_sha256: f9908f711fc0ac7fecbc39267592254f31493a88c076d9ff44a288c8fbb7429f
+  source_commit: ba2cd344813d4569276a1aa6aaa74751dba85ab1
+  method: source-package
+  source_startup: src/PyxelChip8.py
+  startup_selection: reviewed
+  entry_url: https://github.com/jay-kumogata/PyxelChip8
+  checked_at: '2026-11-29T06:45:33+00:00'
+  status: stored
+  sha256: 3d36dab0371c0e367669234cadc34c32bbe04d1a892c72bc33b33872de48989e
+  bytes: 1455848
+  startup: __archive_start__.py
+  members: 262
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include 1, 2, 3, 4, A, C, D, DOWN, E, F. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - src/PyxelChip8.py:80
+    - src/PyxelChip8.py:82
+    - src/PyxelChip8.py:84
+    - src/PyxelChip8.py:86
+  browser:
+    status: failed
+    runtime: 3.0.5
+    packages: []
+    sha256: 3d36dab0371c0e367669234cadc34c32bbe04d1a892c72bc33b33872de48989e
+    checked_at: '2026-11-29T07:27:31+00:00'
+    note: 'Exception: Failed to read file ''PyxelChip8.pyxres'''
+  legacy_browser:
+    status: failed
+    runtime: 2.9.9
+    sha256: 3d36dab0371c0e367669234cadc34c32bbe04d1a892c72bc33b33872de48989e
+    checked_at: '2026-11-29T07:32:19+00:00'
+    note: SystemExit
+- id: 128
+  method: embedded-pyxapp
+  source_url: https://sanbunnoichi1962.web.fc2.com/pyxel/pds.html
+  source_sha256: f1cc3a6a5198867257ede682265428bf07376283efe8b6c9d063048b1d3063f5
+  entry_url: https://sanbunnoichi1962.web.fc2.com/pyxel/pds.html
+  checked_at: '2026-11-29T06:47:17+00:00'
+  status: stored
+  sha256: ea7015fb177a69cd19e9f225ddcc7403319ebe192212244ced727b486587b079
+  bytes: 14523
+  startup: smartball_0117_3.py
+  members: 3
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - smartball_0117_3.py:1265
+    - smartball_0117_3.py:1271
+    - smartball_0117_3.py:1277
+    - smartball_0117_3.py:1283
+  browser:
+    status: failed
+    runtime: 3.0.5
+    packages: []
+    sha256: ea7015fb177a69cd19e9f225ddcc7403319ebe192212244ced727b486587b079
+    checked_at: '2026-11-29T07:27:31+00:00'
+    note: 'ModuleNotFoundError: No module named ''pymunk'''
+  external_mobile: true
+- id: 127
+  source_url: https://codeload.github.com/tiquer17/pyxel/zip/main
+  source_sha256: 7f5e9b651db22de113471d680fd224e91317cb7ec81ea649df3865be0977ffb3
+  source_commit: 3fb2fd12d7d7048e40c3e5b063be0f926a93ae97
+  method: source-package
+  source_startup: minesweeper/minesweeper.py
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?run=tiquer17/pyxel/main/minesweeper/minesweeper
+  checked_at: '2026-11-29T06:37:36+00:00'
+  status: stored
+  sha256: 7d793f611bb91d7ff86dac115142343e2c110f10b6ec545cb217b27b35f417d9
+  bytes: 28240
+  startup: __archive_start__.py
+  members: 15
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include DOWN, LEFT, Q, R, RIGHT. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - minesweeper/minesweeper.py:90
+    - minesweeper/minesweeper.py:92
+    - minesweeper/minesweeper.py:108
+    - minesweeper/minesweeper.py:115
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 7d793f611bb91d7ff86dac115142343e2c110f10b6ec545cb217b27b35f417d9
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 126
+  status: unresolved
+  attempts:
+  - url: https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/pyxelrogue
+    result: no downloadable app or unambiguous source found
+  - url: https://github.com/jay-kumogata/RetroGames/tree/main/pyxel/pyxelrogue
+    result: startup script needs manual selection
+  checked_at: '2026-11-29T06:47:19+00:00'
+- id: 125
+  method: download
+  source_url: https://raw.githubusercontent.com/naoto714714/pyxel-mogumogu-panic/main/app.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=naoto714714/pyxel-mogumogu-panic/main/app&gamepad=enabled
+  checked_at: '2026-11-29T06:37:36+00:00'
+  status: stored
+  sha256: ce49f116de9733659dfbaccb77efafe03c7ec07f6b863115cf792d263d9ca116
+  bytes: 4827
+  startup: main.py
+  members: 5
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - main.py:54
+    - main.py:64
+    - main.py:66
+    - main.py:68
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: ce49f116de9733659dfbaccb77efafe03c7ec07f6b863115cf792d263d9ca116
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 124
+  source_url: https://codeload.github.com/jay-kumogata/Pyxel2D/zip/main
+  source_sha256: 42878893b726b81b7c8fe4ebcd3efeaa8ad4b0240e7db4f4329def4352eeb1fd
+  source_commit: e2c3cf7b0587193dcdcbd7b1b3ea5bc9349135ad
+  method: source-package
+  source_startup: Demo.py
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?run=jay-kumogata/Pyxel2D/main/Demo
+  checked_at: '2026-11-29T06:37:38+00:00'
+  status: stored
+  sha256: 26f530e72fa07c1fa8c6df2b6ea7014c37e26827dfae1f6740ad2938e1b69961
+  bytes: 5156778
+  startup: __archive_start__.py
+  members: 21
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: The supplied app relies on desktop-oriented input or external/native integration.
+    evidence:
+    - Demo.py:1
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 26f530e72fa07c1fa8c6df2b6ea7014c37e26827dfae1f6740ad2938e1b69961
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 123
+  method: download
+  source_url: https://raw.githubusercontent.com/qzk4078/columusume_public/main/columusume.pyxapp
+  source_packages:
+  - numpy
+  entry_url: https://kitao.dev/pyxel/launcher/?play=qzk4078/columusume_public/main/columusume&packages=numpy&gamepad=enabled
+  checked_at: '2026-11-29T06:37:36+00:00'
+  status: stored
+  sha256: 13c3bf8aec571c54d004990a194e9d0bdfb2585c9ae2a573358de93229382c9e
+  bytes: 129794
+  startup: app.py
+  members: 85
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - title_scene.py:115
+    - title_scene.py:116
+    - title_scene.py:117
+    - title_scene.py:118
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages:
+    - numpy
+    sha256: 13c3bf8aec571c54d004990a194e9d0bdfb2585c9ae2a573358de93229382c9e
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 122
+  method: embedded-pyxapp
+  source_url: https://sanbunnoichi1962.web.fc2.com/pyxel/pdp.js
+  source_sha256: c8a0b5405e5244d2d6c6a6b0dbf36d5826654536e670a75fedfbb4a8bc293394
+  entry_url: https://sanbunnoichi1962.web.fc2.com/pyxel/pdp.html
+  checked_at: '2026-11-29T06:47:18+00:00'
+  status: stored
+  sha256: 2411a9fb3caaf25980a6711f72d8e9d71da39d8d5b0d3bc55dbba9554d0fb9f1
+  bytes: 23295
+  startup: pymunk_de_pinball.py
+  members: 3
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - pymunk_de_pinball.py:3268
+    - pymunk_de_pinball.py:3274
+    - pymunk_de_pinball.py:3280
+    - pymunk_de_pinball.py:3286
+  browser:
+    status: failed
+    runtime: 3.0.5
+    packages: []
+    sha256: 2411a9fb3caaf25980a6711f72d8e9d71da39d8d5b0d3bc55dbba9554d0fb9f1
+    checked_at: '2026-11-29T07:27:31+00:00'
+    note: 'ModuleNotFoundError: No module named ''pymunk'''
+  external_mobile: true
+- id: 121
+  method: embedded-pyxapp
+  source_url: https://html-classic.itch.zone/html/12416583-1155281/index.html?v=1782802712
+  source_sha256: 64d15a958e12768ef44069f5e54ce2143e256041cadf5aa475b5ba3ef0d1ec0a
+  entry_url: https://sqddy.itch.io/falling-is-learning
+  checked_at: '2026-11-29T06:37:38+00:00'
+  status: stored
+  sha256: 6de16718b6c6d15957e8c76d787316aa915204d51380fdecf7eab8536b82b845
+  bytes: 38516
+  startup: main.py
+  members: 12
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include DOWN, LEFT, RIGHT, SPACE, UP. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - main.py:216
+    - main.py:221
+    - main.py:226
+    - main.py:231
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 6de16718b6c6d15957e8c76d787316aa915204d51380fdecf7eab8536b82b845
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 120
+  method: download
+  source_url: https://raw.githubusercontent.com/hulk89/pyxelvania/main/pyxelvania.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=hulk89/pyxelvania/main/pyxelvania&gamepad=enabled
+  checked_at: '2026-11-29T06:37:38+00:00'
+  status: stored
+  sha256: 30a98959b51948ab9cc9092a43748166d6ecaf09e3539e52ca33dfe03d7a040d
+  bytes: 445892
+  startup: main.py
+  members: 18
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - srcs/player.py:31
+    - srcs/player.py:35
+    - srcs/player.py:39
+    - srcs/player.py:43
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 30a98959b51948ab9cc9092a43748166d6ecaf09e3539e52ca33dfe03d7a040d
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 119
+  method: embedded-pyxapp
+  source_url: https://ashura.tsapps.net/ashura.html
+  source_sha256: 9f3314b923f92e5c38b0632238c931b50c809b8f4b83beb737c0e1899399d256
+  entry_url: https://ashura.tsapps.net/boot.php
+  checked_at: '2026-11-29T06:37:38+00:00'
+  status: stored
+  sha256: 6f8e7be51e0d147dac16f0e54d0f00e820c09a277c625cad10f906d400e0e466
+  bytes: 194137
+  startup: gamemain.py
+  members: 19
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - gamemain.py:333
+    - gamemain.py:402
+    - gamemain.py:482
+    - gamemain.py:490
+  browser:
+    status: failed
+    runtime: 3.0.5
+    packages:
+    - requests
+    sha256: 6f8e7be51e0d147dac16f0e54d0f00e820c09a277c625cad10f906d400e0e466
+    checked_at: '2026-11-29T07:27:31+00:00'
+    note: 'requests.exceptions.ConnectionError: (''Connection aborted.'', HTTPException("Failed to execute ''send'' on ''XMLHttpRequest'': Failed to load ''https://ashura.tsapps.net/svld.php''."))'
+  external_mobile: true
+- id: 118
+  status: unresolved
+  attempts: []
+  checked_at: '2026-11-29T06:47:17+00:00'
+  reason: no public play or project URL in catalog
+- id: 117
+  status: unresolved
+  attempts: []
+  checked_at: '2026-11-29T06:47:17+00:00'
+  reason: no public play or project URL in catalog
+- id: 116
+  method: embedded-pyxapp
+  source_url: https://html-classic.itch.zone/html/12302942/index.html?v=1782601925
+  source_sha256: 8c2e80802754476e69eba63fe5b567606f5fd14c41486c1f96a742a5ae4ce502
+  entry_url: https://yyuta342.itch.io/push
+  checked_at: '2026-11-29T06:37:40+00:00'
+  status: stored
+  sha256: c42fd8fb5f472bcd96223929e21b47f9b8490a3c9f15823b386abab72fa2bbc8
+  bytes: 6160527
+  startup: main.py
+  members: 41
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include 1, 2, 3, 4, E, I, S, SHIFT. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - main.py:129
+    - s_play.py:118
+    - s_play.py:119
+    - block_frame.py:46
+  browser:
+    status: failed
+    runtime: 3.0.5
+    packages: []
+    sha256: c42fd8fb5f472bcd96223929e21b47f9b8490a3c9f15823b386abab72fa2bbc8
+    checked_at: '2026-11-29T07:27:31+00:00'
+    note: 'TypeError: the JSON object must be str, bytes or bytearray, not JsNull'
+- id: 115
+  method: download
+  source_url: https://raw.githubusercontent.com/aged99oow/second/refs/heads/main/SecondBest.pyxapp
+  entry_url: https://github.com/aged99oow/second
+  checked_at: '2026-11-29T06:37:42+00:00'
+  status: stored
+  sha256: a3cc4143cb07592b13f23a6115dd7244d6e62d2886132e6bf85145c98ad76129
+  bytes: 8055
+  startup: SecondBest.py
+  members: 3
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - SecondBest.py:200
+    - SecondBest.py:202
+    - SecondBest.py:207
+    - SecondBest.py:209
+  browser:
+    status: started
+    runtime: 2.9.9
+    packages: []
+    sha256: a3cc4143cb07592b13f23a6115dd7244d6e62d2886132e6bf85145c98ad76129
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+  legacy_browser:
+    status: started
+    runtime: 2.9.9
+    sha256: a3cc4143cb07592b13f23a6115dd7244d6e62d2886132e6bf85145c98ad76129
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+- id: 114
+  method: embedded-pyxapp
+  source_url: https://sanbunnoichi1962.web.fc2.com/pyxel/pb.html
+  source_sha256: eb4fba90c28b65d4007f00d7f0db5fc46ca072ecd4c04aeb92d0f4fb9af7274a
+  entry_url: https://sanbunnoichi1962.web.fc2.com/pyxel/pb.html
+  checked_at: '2026-11-29T06:47:23+00:00'
+  status: stored
+  sha256: 57b6153aa15b39556778642e3129b30618b8ad8e949caf1c0430615cd4036e91
+  bytes: 372548
+  startup: pb_0303.py
+  members: 11
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - pb_0303.py:5857
+    - pb_0303.py:5863
+    - pb_0303.py:5869
+    - pb_0303.py:5875
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 57b6153aa15b39556778642e3129b30618b8ad8e949caf1c0430615cd4036e91
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 113
+  method: embedded-pyxapp
+  source_url: https://s3bw.github.io/seafish/
+  source_sha256: 6302d175ef7d0f00ee581206d6721901439deee8304208c781f4cfaf0c9e3313
+  entry_url: https://s3bw.github.io/seafish
+  checked_at: '2026-11-29T06:37:42+00:00'
+  status: stored
+  sha256: da397c7dded36585f0a7e52cde47df68bc20ceef7ac580073204b815aca1d360
+  bytes: 14224
+  startup: main.py
+  members: 15
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - main.py:77
+    - main.py:78
+    - main.py:126
+    - draw.py:55
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: da397c7dded36585f0a7e52cde47df68bc20ceef7ac580073204b815aca1d360
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 112
+  source_url: https://codeload.github.com/helpcomputer/bubbles/zip/main
+  source_sha256: 88b3fad4ee3b2a4b382e93227987007886557faf69ff67b6ad65cf17eb29731d
+  source_commit: 60938f772ae6686db2e340684be25711bf351997
+  method: source-package
+  source_startup: src/main.py
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?run=helpcomputer/bubbles/main/src/main&gamepad=enabled
+  checked_at: '2026-11-29T06:37:43+00:00'
+  status: stored
+  sha256: 2e9e97e1477d41f05d4a7cde834e1d2fd37cab650d43f1704f813fa9c0c6bd02
+  bytes: 901887
+  startup: __archive_start__.py
+  members: 20
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - src/vars.py:26
+    - src/vars.py:28
+    - src/vars.py:31
+    - src/vars.py:33
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 2e9e97e1477d41f05d4a7cde834e1d2fd37cab650d43f1704f813fa9c0c6bd02
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 111
+  method: download
+  source_url: https://raw.githubusercontent.com/kadoyan/sarananda/main/sarananda.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=kadoyan/sarananda/main/sarananda&gamepad=enabled
+  checked_at: '2026-11-29T06:37:43+00:00'
+  status: stored
+  sha256: f8e490fe9e62ca8a86c4ddbda78d61566abe9b089a8851e704f859b4611587cf
+  bytes: 276432
+  startup: sarananda.py
+  members: 36
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - lib/type_writer.py:49
+    - lib/game_over.py:30
+    - lib/ending.py:57
+    - lib/key_input.py:7
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: f8e490fe9e62ca8a86c4ddbda78d61566abe9b089a8851e704f859b4611587cf
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 110
+  method: embedded-pyxapp
+  source_url: https://sanbunnoichi1962.web.fc2.com/pyxel/bb.html
+  source_sha256: a3a921bd8bdf53eff9c7db1b20574e85cd292fcd5e6d0dbcb2bd9bd035e28d72
+  entry_url: https://sanbunnoichi1962.web.fc2.com/pyxel/bb.html
+  checked_at: '2026-11-29T06:47:19+00:00'
+  status: stored
+  sha256: 4f45b087ca6bc0c9d7b6b1fd6369eb0f55440e3b9d75305074592bd57e9fdf76
+  bytes: 35273
+  startup: bb_1003.py
+  members: 5
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include LEFT, RIGHT. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - bb_1003.py:901
+    - bb_1003.py:2206
+    - bb_1003.py:2211
+    - bb_1003.py:3132
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 4f45b087ca6bc0c9d7b6b1fd6369eb0f55440e3b9d75305074592bd57e9fdf76
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 109
+  method: download
+  source_url: https://raw.githubusercontent.com/IgarashisanT/TryYourFlashMemory/refs/heads/main/TryYourFlashMemory.pyxapp
+  entry_url: https://github.com/IgarashisanT/TryYourFlashMemory
+  checked_at: '2026-11-29T06:37:46+00:00'
+  status: stored
+  sha256: 5666fd7b6ef44894633ca6cea52c9ab249c2f355979c3e32cc56925ea8246829
+  bytes: 123842
+  startup: main.py
+  members: 37
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - lib/input.py:29
+    - lib/input.py:32
+    - lib/input.py:36
+    - lib/input.py:39
+  browser:
+    status: started
+    runtime: 2.9.9
+    packages: []
+    sha256: 5666fd7b6ef44894633ca6cea52c9ab249c2f355979c3e32cc56925ea8246829
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+  legacy_browser:
+    status: started
+    runtime: 2.9.9
+    sha256: 5666fd7b6ef44894633ca6cea52c9ab249c2f355979c3e32cc56925ea8246829
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+- id: 108
+  method: download
+  source_url: https://raw.githubusercontent.com/son-link/ticoban-pyxel/main/ticoban-pyxel.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=son-link/ticoban-pyxel/main/ticoban-pyxel&gamepad=enabled
+  checked_at: '2026-11-29T06:37:43+00:00'
+  status: stored
+  sha256: 4880e65e2dc3f75f99463100fd703586a3ebedcc0cd664c611c99c2585635ae4
+  bytes: 6048
+  startup: ticoban.py
+  members: 8
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - ticoban.py:71
+    - ticoban.py:79
+    - ticoban.py:87
+    - ticoban.py:92
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 4880e65e2dc3f75f99463100fd703586a3ebedcc0cd664c611c99c2585635ae4
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 107
+  method: download
+  source_url: https://raw.githubusercontent.com/aged99oow/zelda/main/MiniZelda.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=aged99oow/zelda/main/MiniZelda&gamepad=enabled
+  checked_at: '2026-11-29T06:37:43+00:00'
+  status: stored
+  sha256: 0481284a3925bceb5e97b25974215e5709805795cee614739ce88df88d4fead2
+  bytes: 50825
+  startup: MiniZelda.py
+  members: 4
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - MiniZelda.py:142
+    - MiniZelda.py:144
+    - MiniZelda.py:146
+    - MiniZelda.py:148
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 0481284a3925bceb5e97b25974215e5709805795cee614739ce88df88d4fead2
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 106
+  method: download
+  source_url: https://raw.githubusercontent.com/sanbunno-ichi/fracanim/refs/heads/main/pt.pyxapp
+  entry_url: https://github.com/sanbunno-ichi/fracanim#mandelzoom
+  checked_at: '2026-11-29T06:37:46+00:00'
+  status: stored
+  sha256: 5f90ca2e38caf4fe9fb1ff5476285de88f97c33ee5aab7c7e6efe12dd852eeff
+  bytes: 7697
+  startup: pyxel_PT_0320.py
+  members: 4
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: Zoom-out is KEY_C only; the virtual controller has no equivalent.
+    evidence:
+    - pyxel_PT_0320.py:331
+    - pyxel_PT_0320.py:452
+  browser:
+    status: failed
+    runtime: 3.0.5
+    packages:
+    - numpy
+    sha256: 5f90ca2e38caf4fe9fb1ff5476285de88f97c33ee5aab7c7e6efe12dd852eeff
+    checked_at: '2026-11-29T07:27:31+00:00'
+    note: 'ModuleNotFoundError: No module named ''numba'''
+- id: 105
+  status: unresolved
+  attempts:
+  - url: https://www.dee-okinawa.com/koneta/2024/01/sougach.html
+    result: no downloadable app or unambiguous source found
+  checked_at: '2026-11-29T06:47:19+00:00'
+- id: 104
+  status: unresolved
+  attempts:
+  - url: https://sanbunnoichi1962.web.fc2.com/pyxel/pyxelmj.html
+    result: no downloadable app or unambiguous source found
+  - url: https://github.com/sanbunno-ichi/pyxelmj
+    result: no downloadable app or unambiguous source found
+  - url: https://github.com/sanbunno-ichi/pyxelmj
+    result: no Pyxel Python startup found
+  checked_at: '2026-11-29T06:47:20+00:00'
+  external_mobile: true
+- id: 103
+  method: download
+  source_url: https://raw.githubusercontent.com/jay-kumogata/RetroGames/main/pyxel/aclm/aclm.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=jay-kumogata/RetroGames/main/pyxel/aclm/aclm
+  checked_at: '2026-11-29T06:37:45+00:00'
+  status: stored
+  sha256: 866dfc590387e6f2719d7e6bdf02c9c9a9717665e2cb3b928d51dd2defa0f880
+  bytes: 1412
+  startup: aclm.py
+  members: 2
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include LEFT, RIGHT, SPACE. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - aclm.py:44
+    - aclm.py:46
+    - aclm.py:138
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 866dfc590387e6f2719d7e6bdf02c9c9a9717665e2cb3b928d51dd2defa0f880
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 102
+  method: download
+  source_url: https://raw.githubusercontent.com/jay-kumogata/RetroGames/main/pyxel/pinball/Pinball.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=jay-kumogata/RetroGames/main/pyxel/pinball/Pinball
+  checked_at: '2026-11-29T06:37:45+00:00'
+  status: stored
+  sha256: c9c775882510aef8a001ce6e83d3b163e3de2e6ddafa0d3be2eb2e3695740328
+  bytes: 3207
+  startup: Pinball.py
+  members: 3
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include LEFT, RIGHT, SPACE. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - Pinball.py:99
+    - Pinball.py:104
+    - Pinball.py:233
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: c9c775882510aef8a001ce6e83d3b163e3de2e6ddafa0d3be2eb2e3695740328
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 101
+  status: unresolved
+  attempts:
+  - url: https://www.youtube.com/watch?v=I1tEa5poHl0
+    result: no downloadable app or unambiguous source found
+  checked_at: '2026-11-29T06:47:20+00:00'
+- id: 100
+  method: download
+  source_url: https://raw.githubusercontent.com/juliangroen/cellular-automata/main/cellular_automata.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=juliangroen/cellular-automata/main/cellular_automata&gamepad=enabled
+  checked_at: '2026-11-29T06:37:46+00:00'
+  status: stored
+  sha256: a5359f591af100be280c372340b13b91ed7f1487aa9bc60b2ea3601af7c9b9da
+  bytes: 4550
+  startup: cellular_automata.py
+  members: 5
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - cellular_automata.py:174
+    - cellular_automata.py:177
+    - cellular_automata.py:180
+    - cellular_automata.py:183
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: a5359f591af100be280c372340b13b91ed7f1487aa9bc60b2ea3601af7c9b9da
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 99
+  method: embedded-pyxapp
+  source_url: https://koidemizu.github.io/game/hieroglyph/hieroglyph.html
+  source_sha256: 27737ff03591600e6e4566015bcdb1e2c806d588bdba4b25cbf935b997d000d1
+  entry_url: https://koidemizu.github.io/game/hieroglyph/hieroglyph.html
+  checked_at: '2026-11-29T06:37:46+00:00'
+  status: stored
+  sha256: ab95c20cedba45da2e2da6b6f577e70fab992fcffe7ff40510cfca9d309c2b32
+  bytes: 390025
+  startup: main.py
+  members: 9
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - main.py:84
+    - main.py:86
+    - main.py:92
+    - main.py:97
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: ab95c20cedba45da2e2da6b6f577e70fab992fcffe7ff40510cfca9d309c2b32
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 98
+  method: embedded-pyxapp
+  source_url: https://sanbunnoichi1962.web.fc2.com/pyxel/inv.html
+  source_sha256: 1568aca77d407e73d1b1bf698ecb5fff6a2b60ce1218103e185029a674f186c5
+  entry_url: https://sanbunnoichi1962.web.fc2.com/pyxel/inv.html
+  checked_at: '2026-11-29T06:47:21+00:00'
+  status: stored
+  sha256: 3554437806684a5551fbf8f5111bca28370a24598ff8b8a66c6d52a01af9ec26
+  bytes: 24691
+  startup: inv_20260812.py
+  members: 3
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - inv_20260812.py:3300
+    - inv_20260812.py:3308
+    - inv_20260812.py:3319
+    - inv_20260812.py:3611
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 3554437806684a5551fbf8f5111bca28370a24598ff8b8a66c6d52a01af9ec26
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 97
+  method: download
+  source_url: https://raw.githubusercontent.com/FelipePM01/CarmaJunino/main/CarmaJunino.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=FelipePM01/CarmaJunino/main/CarmaJunino&gamepad=enabled
+  checked_at: '2026-11-29T06:37:46+00:00'
+  status: stored
+  sha256: 836c82170c161a08e9606a950e448c301cbc71728d700732a405e35b6938ac9e
+  bytes: 13577
+  startup: Game.py
+  members: 4
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: Movement reads analog LEFTX/LEFTY axes; the virtual D-pad does not provide them.
+    evidence:
+    - Game.py:130
+    - Game.py:139
+    - Game.py:163
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 836c82170c161a08e9606a950e448c301cbc71728d700732a405e35b6938ac9e
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 96
+  method: download
+  source_url: https://raw.githubusercontent.com/aged99oow/typing/main/MiniTyping.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=aged99oow/typing/main/MiniTyping
+  checked_at: '2026-11-29T06:37:46+00:00'
+  status: stored
+  sha256: 22136af49d650bbc3e63a4e12596d8ee05ee9da2261402e73f6c022dc4258baa
+  bytes: 121880
+  startup: MiniTyping.py
+  members: 5
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include ALT, CTRL, KP_ENTER, RETURN, SHIFT, SPACE, TAB. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - MiniTyping.py:263
+    - MiniTyping.py:265
+    - MiniTyping.py:270
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 22136af49d650bbc3e63a4e12596d8ee05ee9da2261402e73f6c022dc4258baa
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 95
+  method: download
+  source_url: https://raw.githubusercontent.com/Hiekichi/Poker/main/Poker.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=Hiekichi/Poker/main/Poker&gamepad=enabled
+  checked_at: '2026-11-29T06:37:46+00:00'
+  status: stored
+  sha256: b293cb8552d390cd13e93bd5f589a78d92b8ffb2dc10ae2cc656323875f78757
+  bytes: 46896
+  startup: Poker240.py
+  members: 7
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - Poker240.py:4
+    - Poker240.py:5
+    - Poker240.py:7
+    - Poker240.py:8
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: b293cb8552d390cd13e93bd5f589a78d92b8ffb2dc10ae2cc656323875f78757
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 94
+  method: download
+  source_url: https://raw.githubusercontent.com/Hiekichi/Attacker/main/Attacker.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=Hiekichi/Attacker/main/Attacker&gamepad=enabled
+  checked_at: '2026-11-29T06:37:46+00:00'
+  status: stored
+  sha256: b3e137f2f72b894de41b5bcc7e37c8fb6b8d26563e581940e861a215d9aa3078
+  bytes: 8967
+  startup: Attacker120.py
+  members: 3
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - Attacker120.py:12
+    - Attacker120.py:13
+    - Attacker120.py:15
+    - Attacker120.py:16
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: b3e137f2f72b894de41b5bcc7e37c8fb6b8d26563e581940e861a215d9aa3078
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 93
+  method: download
+  source_url: https://raw.githubusercontent.com/Hiekichi/StellarBlazer/main/StellarBlazer.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=Hiekichi/StellarBlazer/main/StellarBlazer&gamepad=enabled
+  checked_at: '2026-11-29T06:37:46+00:00'
+  status: stored
+  sha256: 53bc246dd35a97f2d7d5f5a1603c651f2da83699765e39ce40b6d1e541ea4467
+  bytes: 27297
+  startup: StellarBlazer240.py
+  members: 3
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - StellarBlazer240.py:5
+    - StellarBlazer240.py:6
+    - StellarBlazer240.py:7
+    - StellarBlazer240.py:8
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 53bc246dd35a97f2d7d5f5a1603c651f2da83699765e39ce40b6d1e541ea4467
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 92
+  method: download
+  source_url: https://raw.githubusercontent.com/kitao/pyxel/main/python/pyxel/examples/apps/vortexion.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=kitao/pyxel/main/python/pyxel/examples/apps/vortexion&gamepad=enabled
+  checked_at: '2026-11-29T06:37:46+00:00'
+  status: stored
+  sha256: c55db2124104aeb5065f0730b5501d699dd7fdfbd00a220ce232e1f5efc8d1c6
+  bytes: 47972
+  startup: src/main.py
+  members: 59
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - src/input.py:28
+    - src/input.py:31
+    - src/input.py:35
+    - src/input.py:38
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: c55db2124104aeb5065f0730b5501d699dd7fdfbd00a220ce232e1f5efc8d1c6
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 91
+  method: download
+  source_url: https://raw.githubusercontent.com/Hiekichi/ChottoCopter/main/ChottoCopter.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=Hiekichi/ChottoCopter/main/ChottoCopter&gamepad=enabled
+  checked_at: '2026-11-29T06:37:46+00:00'
+  status: stored
+  sha256: 06936d26a0b69f5e4cadd9b11f6786e5dc177195d4b74e74fffee2ac55a86aa7
+  bytes: 12502
+  startup: ChottoCopter240.py
+  members: 3
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: Horizontal movement reads analog LEFTX, not virtual D-pad buttons.
+    evidence:
+    - ChottoCopter240.py:583
+    - ChottoCopter240.py:584
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 06936d26a0b69f5e4cadd9b11f6786e5dc177195d4b74e74fffee2ac55a86aa7
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 90
+  method: download
+  source_url: https://raw.githubusercontent.com/Hiekichi/CheeperDepth/main/CheaperDepth.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=Hiekichi/CheeperDepth/main/CheaperDepth&gamepad=enabled
+  checked_at: '2026-11-29T06:37:46+00:00'
+  status: stored
+  sha256: 04a87fd05eedbc621c355970e7d0649470abbf02bfe9c987350d56a2c6245c92
+  bytes: 12889
+  startup: CheaperDepth240.py
+  members: 4
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - CheaperDepth240.py:10
+    - CheaperDepth240.py:11
+    - CheaperDepth240.py:12
+    - CheaperDepth240.py:13
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 04a87fd05eedbc621c355970e7d0649470abbf02bfe9c987350d56a2c6245c92
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 89
+  method: download
+  source_url: https://raw.githubusercontent.com/Hiekichi/Kanixian/main/Kanixian.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=Hiekichi/Kanixian/main/Kanixian&gamepad=enabled
+  checked_at: '2026-11-29T06:37:47+00:00'
+  status: stored
+  sha256: bc5b0620dad4b205effc237e17c58fc443f03734c7e87fd67a1ebe510677a278
+  bytes: 13153
+  startup: Kanixian240.py
+  members: 5
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - Kanixian240.py:11
+    - Kanixian240.py:12
+    - Kanixian240.py:13
+    - Kanixian240.py:14
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: bc5b0620dad4b205effc237e17c58fc443f03734c7e87fd67a1ebe510677a278
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 88
+  method: download
+  source_url: https://raw.githubusercontent.com/Hiekichi/BakudanKunPy/main/BakudanKun.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=Hiekichi/BakudanKunPy/main/BakudanKun&gamepad=enabled
+  checked_at: '2026-11-29T06:37:47+00:00'
+  status: stored
+  sha256: 76a786ea4dc43d37709ebfc7aac693260fcf4ffd0ee2ca3327088cde500c8f93
+  bytes: 23231
+  startup: BakudanKun240.py
+  members: 5
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - BakudanKun240.py:24
+    - BakudanKun240.py:25
+    - BakudanKun240.py:27
+    - BakudanKun240.py:28
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 76a786ea4dc43d37709ebfc7aac693260fcf4ffd0ee2ca3327088cde500c8f93
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 87
+  source_url: https://codeload.github.com/sichaozhang1112/LF3DP/zip/main
+  source_sha256: 1b91dc434a07b947c9aef10e4087d33a89f905dfa7f01ecd7093734652ebbaf0
+  source_commit: d7f46e82c47367310ecf56e9e228522800a10dc3
+  method: source-package
+  source_startup: lf3dp_vb2.py
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?run=sichaozhang1112/LF3DP/main/lf3dp_vb2
+  checked_at: '2026-11-29T06:37:47+00:00'
+  status: stored
+  sha256: c4dd7c63405f69fe162f7a9e159d05ad622454b3d3526870e5f6a0938b560ccb
+  bytes: 102163
+  startup: __archive_start__.py
+  members: 5
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include A, C, D, H, R, S, W. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - lf3dp_vb2.py:386
+    - lf3dp_vb2.py:388
+    - lf3dp_vb2.py:393
+    - lf3dp_vb2.py:395
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: c4dd7c63405f69fe162f7a9e159d05ad622454b3d3526870e5f6a0938b560ccb
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 86
+  method: download
+  source_url: https://raw.githubusercontent.com/Hiekichi/MazeWalkGame/main/MazeWalk.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=Hiekichi/MazeWalkGame/main/MazeWalk&gamepad=enabled
+  checked_at: '2026-11-29T06:37:47+00:00'
+  status: stored
+  sha256: 4cece19d18774c0005fa4e7af81c73b46e2f1bd185f5bf267c9d5f9bdd1e4dc1
+  bytes: 4792
+  startup: MazeWalkGame180.py
+  members: 3
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - MazeWalkGame180.py:10
+    - MazeWalkGame180.py:11
+    - MazeWalkGame180.py:12
+    - MazeWalkGame180.py:13
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 4cece19d18774c0005fa4e7af81c73b46e2f1bd185f5bf267c9d5f9bdd1e4dc1
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 85
+  source_url: https://codeload.github.com/sirococoa/obakeHunt/zip/HEAD
+  source_sha256: 014b890ab3b6ce9eefcdcc4c8b2c5f783c63f42a88075cc3d2ad15f95634a93b
+  source_commit: cb1e17bba184ae6408f01b34d7de8fc9a37251bb
+  method: source-package
+  source_startup: main.py
+  entry_url: https://github.com/sirococoa/obakeHunt
+  checked_at: '2026-11-29T06:37:47+00:00'
+  status: stored
+  sha256: b46a27255412ddc6ebb0bdf2f1676eb484010024435e104dd5dfd94604f69343
+  bytes: 21672
+  startup: __archive_start__.py
+  members: 22
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include R. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - main.py:1276
+  browser:
+    status: failed
+    runtime: 3.0.5
+    packages: []
+    sha256: b46a27255412ddc6ebb0bdf2f1676eb484010024435e104dd5dfd94604f69343
+    checked_at: '2026-11-29T07:27:31+00:00'
+    note: 'AttributeError: webcamRunning'
+- id: 84
+  method: download
+  source_url: https://raw.githubusercontent.com/aged99oow/ostle/refs/heads/main/Ostle.pyxapp
+  entry_url: https://github.com/aged99oow/ostle
+  checked_at: '2026-11-29T06:37:49+00:00'
+  status: stored
+  sha256: 10548e7300f5d69657fa8ea88066bde6e4ad183844bfea6e09a88927fe7d9f7a
+  bytes: 13240
+  startup: Ostle.py
+  members: 4
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: Autoplay exit requires the right mouse button; human moves alone have touch paths.
+    evidence:
+    - Ostle.py:319
+    - Ostle.py:321
+  browser:
+    status: started
+    runtime: 2.9.9
+    packages: []
+    sha256: 10548e7300f5d69657fa8ea88066bde6e4ad183844bfea6e09a88927fe7d9f7a
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+  legacy_browser:
+    status: started
+    runtime: 2.9.9
+    sha256: 10548e7300f5d69657fa8ea88066bde6e4ad183844bfea6e09a88927fe7d9f7a
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+- id: 83
+  method: download
+  source_url: https://raw.githubusercontent.com/aged99oow/dice/refs/heads/main/Dice.pyxapp
+  entry_url: https://github.com/aged99oow/dice
+  checked_at: '2026-11-29T06:37:49+00:00'
+  status: stored
+  sha256: 0afa75bec191cc879534dfff49ce041bf1b17c398916964cb9c02d1c8ef5245a
+  bytes: 6994
+  startup: Dice.py
+  members: 3
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: The alternate rule set requires Shift/right-click at the title.
+    evidence:
+    - Dice.py:177
+    - Dice.py:180
+  browser:
+    status: started
+    runtime: 2.9.9
+    packages: []
+    sha256: 0afa75bec191cc879534dfff49ce041bf1b17c398916964cb9c02d1c8ef5245a
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+  legacy_browser:
+    status: started
+    runtime: 2.9.9
+    sha256: 0afa75bec191cc879534dfff49ce041bf1b17c398916964cb9c02d1c8ef5245a
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+- id: 82
+  status: unresolved
+  attempts:
+  - url: https://play.google.com/store/apps/details?id=com.shiromofufactory.sangokuhistoria
+    result: no downloadable app or unambiguous source found
+  checked_at: '2026-11-29T06:47:21+00:00'
+- id: 81
+  method: embedded-pyxapp
+  source_url: https://dauet.github.io/ld/LodeRunner.html
+  source_sha256: fcb4e0ad22c7a5bf01cec450ff37742886367937d31869ae8928ea68e381c702
+  entry_url: https://dauet.github.io/ld/
+  checked_at: '2026-11-29T06:44:29+00:00'
+  status: stored
+  sha256: fc33bea958ffc58552191df442970a3aeb9f1e36281d97d2a50a652ccbdcef65
+  bytes: 41058
+  startup: main.py
+  members: 21
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: Menu/selection requires START/GUIDE; the compatible 2.9.9 virtual controller does not expose them.
+    evidence:
+    - Peripheral.py:24
+    - Peripheral.py:27
+    - Peripheral.py:30
+    - Peripheral.py:31
+  browser:
+    status: failed
+    runtime: 3.0.5
+    packages: []
+    sha256: fc33bea958ffc58552191df442970a3aeb9f1e36281d97d2a50a652ccbdcef65
+    checked_at: '2026-11-29T07:27:31+00:00'
+    note: 'AttributeError: ''JsNull'' object has no attribute ''lower'''
+- id: 80
+  method: embedded-pyxapp
+  source_url: https://edward.delaporte.us/examples/pyxel/doodlebug.html
+  source_sha256: ec0c22a2acec468e0206c78646c101e3ba49cdb081930c4047f14386f8b2ab76
+  entry_url: https://edward.delaporte.us/examples/pyxel/doodlebug.html
+  checked_at: '2026-11-29T06:37:48+00:00'
+  status: stored
+  sha256: 6612224adcab45cc48adf76e4d33417a8b9a5ff55bf00a7ce31a8d0380c41b5d
+  bytes: 1678
+  startup: doodlebug.py
+  members: 3
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - doodlebug.py:30
+    - doodlebug.py:35
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 6612224adcab45cc48adf76e4d33417a8b9a5ff55bf00a7ce31a8d0380c41b5d
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 79
+  method: embedded-pyxapp
+  source_url: https://html.itch.zone/html/9056177/index.html?v=1785606365
+  source_sha256: 19015edfca469ad51dd65f0fa7a6d0b1273d5d6913c5f16d2d9e408f4ee659a0
+  entry_url: https://takaneichinose.itch.io/shroomy-shroom
+  checked_at: '2026-11-29T06:37:48+00:00'
+  status: stored
+  sha256: 9da2ffc4333170e442386c1f3fa6473f5f71c222e7a5851f8b7a04dd89476e2c
+  bytes: 73671
+  startup: shroomy_shroom.py
+  members: 41
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - scenes/game_scene.py:111
+    - lib/platformer.py:78
+    - lib/platformer.py:79
+    - lib/platformer.py:125
+  browser:
+    status: started
+    runtime: 2.9.9
+    packages: []
+    sha256: 9da2ffc4333170e442386c1f3fa6473f5f71c222e7a5851f8b7a04dd89476e2c
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 11
+  legacy_browser:
+    status: started
+    runtime: 2.9.9
+    sha256: 9da2ffc4333170e442386c1f3fa6473f5f71c222e7a5851f8b7a04dd89476e2c
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 11
+- id: 78
+  method: download
+  source_url: https://raw.githubusercontent.com/aged99oow/rpg/refs/heads/main/MiniRPG.pyxapp
+  entry_url: https://github.com/aged99oow/rpg
+  checked_at: '2026-11-29T06:37:50+00:00'
+  status: stored
+  sha256: f522043483ecf5ca9c307fc3f0d7d3b97721153482e5270098671cad5ee9fcec
+  bytes: 28206
+  startup: MiniRPG.py
+  members: 4
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - MiniRPG.py:571
+    - MiniRPG.py:572
+    - MiniRPG.py:574
+  browser:
+    status: started
+    runtime: 2.9.9
+    packages: []
+    sha256: f522043483ecf5ca9c307fc3f0d7d3b97721153482e5270098671cad5ee9fcec
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+  legacy_browser:
+    status: started
+    runtime: 2.9.9
+    sha256: f522043483ecf5ca9c307fc3f0d7d3b97721153482e5270098671cad5ee9fcec
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+- id: 77
+  method: download
+  source_url: https://raw.githubusercontent.com/aged99oow/pittan/refs/heads/main/MiniPittan.pyxapp
+  entry_url: https://github.com/aged99oow/pittan
+  checked_at: '2026-11-29T06:37:51+00:00'
+  status: stored
+  sha256: 2cd0c2b65d84f2328cd4d193c1ee167d86b83dd1c3dd239272d7eaf87fc87b38
+  bytes: 44819
+  startup: MiniPittan.py
+  members: 5
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - MiniPittan.py:335
+    - MiniPittan.py:336
+    - MiniPittan.py:340
+    - MiniPittan.py:341
+  browser:
+    status: started
+    runtime: 2.9.9
+    packages: []
+    sha256: 2cd0c2b65d84f2328cd4d193c1ee167d86b83dd1c3dd239272d7eaf87fc87b38
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+  legacy_browser:
+    status: started
+    runtime: 2.9.9
+    sha256: 2cd0c2b65d84f2328cd4d193c1ee167d86b83dd1c3dd239272d7eaf87fc87b38
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+- id: 76
+  source_url: https://codeload.github.com/ilya-ssh/PyxelRoadDemo/zip/master
+  source_sha256: fc5bcc85534fd614c5e0713bc48ef7ab0680f9dbfd3a54c45b5f85b72286e840
+  source_commit: 68262d0eda903fd228c54a63a9ac9b64a38ebfdf
+  method: source-package
+  source_startup: main.py
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?run=ilya-ssh/PyxelRoadDemo/master/main
+  checked_at: '2026-11-29T06:37:49+00:00'
+  status: stored
+  sha256: f826043c2f4083068f5d374c63041421eb0249f350402fe3db02037fedf625d5
+  bytes: 10552
+  startup: __archive_start__.py
+  members: 7
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include A, D, DOWN, S, TAB, UP, W. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - main.py:177
+    - main.py:182
+    - main.py:184
+    - main.py:187
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: f826043c2f4083068f5d374c63041421eb0249f350402fe3db02037fedf625d5
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 75
+  source_url: https://codeload.github.com/jay-kumogata/Chip8Mini/zip/HEAD
+  source_sha256: 26347bb39618c6e729f99a6bb98a15257b243ce19c319d755054d80ec6c10031
+  source_commit: 90775939c48e9212d9ea296fcfd084c831f4a90b
+  method: source-package
+  source_startup: src/Chip8Mini.py
+  entry_url: https://github.com/jay-kumogata/Chip8Mini
+  checked_at: '2026-11-29T06:37:50+00:00'
+  status: stored
+  sha256: 1e4b0a321fc0aac1c53f96d5f6caa7f9c341ca85e3462710cd245a778b6bab93
+  bytes: 71235
+  startup: __archive_start__.py
+  members: 28
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include 1, 2, 3, 4, A, C, D, E, F, Q. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - src/Chip8Mini.py:92
+    - src/Chip8Mini.py:94
+    - src/Chip8Mini.py:96
+    - src/Chip8Mini.py:98
+  browser:
+    status: failed
+    runtime: 3.0.5
+    packages: []
+    sha256: 1e4b0a321fc0aac1c53f96d5f6caa7f9c341ca85e3462710cd245a778b6bab93
+    checked_at: '2026-11-29T07:27:31+00:00'
+    note: 'Exception: Failed to read file ''Neon.pyxres'''
+  legacy_browser:
+    status: failed
+    runtime: 2.9.9
+    sha256: 1e4b0a321fc0aac1c53f96d5f6caa7f9c341ca85e3462710cd245a778b6bab93
+    checked_at: '2026-11-29T07:32:19+00:00'
+    note: SystemExit
+- id: 74
+  method: download
+  source_url: https://raw.githubusercontent.com/aged99oow/panel/refs/heads/main/Panelund.pyxapp
+  entry_url: https://github.com/aged99oow/panel
+  checked_at: '2026-11-29T06:37:51+00:00'
+  status: stored
+  sha256: 736a971839fa54b06b4e7528382ce6344adfe302a48c9fdb806302eb3c7c2408
+  bytes: 8170
+  startup: Panelund.py
+  members: 3
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: Selection cancellation and autoplay exit require the right mouse button.
+    evidence:
+    - Panelund.py:227
+    - Panelund.py:339
+  browser:
+    status: started
+    runtime: 2.9.9
+    packages: []
+    sha256: 736a971839fa54b06b4e7528382ce6344adfe302a48c9fdb806302eb3c7c2408
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+  legacy_browser:
+    status: started
+    runtime: 2.9.9
+    sha256: 736a971839fa54b06b4e7528382ce6344adfe302a48c9fdb806302eb3c7c2408
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+- id: 73
+  method: download
+  source_url: https://raw.githubusercontent.com/aged99oow/othello/refs/heads/main/Othellomino.pyxapp
+  entry_url: https://github.com/aged99oow/othello
+  checked_at: '2026-11-29T06:37:52+00:00'
+  status: stored
+  sha256: 5048a80feed1bccc1bf9062bbfec597f201363fe7a13fc890754e5f61ff99531
+  bytes: 5139
+  startup: Othellomino.py
+  members: 3
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: Piece manipulation includes right-button dragging without a complete single-touch alternative.
+    evidence:
+    - Othellomino.py:313
+  browser:
+    status: started
+    runtime: 2.9.9
+    packages: []
+    sha256: 5048a80feed1bccc1bf9062bbfec597f201363fe7a13fc890754e5f61ff99531
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+  legacy_browser:
+    status: started
+    runtime: 2.9.9
+    sha256: 5048a80feed1bccc1bf9062bbfec597f201363fe7a13fc890754e5f61ff99531
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+- id: 72
+  source_url: https://codeload.github.com/jay-kumogata/PyGmc4/zip/HEAD
+  source_sha256: a3aa47f7675e4420ed337b02839152ec03e758aded5ebf2579e407d0cd7bd0a9
+  source_commit: 5de5d7c647eeab1dc56273579abae7c792a0c2a5
+  method: source-package
+  source_startup: src/PyGmc4.py
+  entry_url: https://github.com/jay-kumogata/PyGmc4
+  checked_at: '2026-11-29T06:37:51+00:00'
+  status: stored
+  sha256: 10448fb1afdcc3c01d4d5b33c1ce37bc47ff52d83e9daf2d14004b25045fff3f
+  bytes: 70519
+  startup: __archive_start__.py
+  members: 18
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include 1, 2, 3, 4, A, C, D, E, F, Q. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - src/PyGmc4.py:139
+    - src/PyGmc4.py:142
+    - src/PyGmc4.py:145
+    - src/PyGmc4.py:148
+  browser:
+    status: failed
+    runtime: 3.0.5
+    packages: []
+    sha256: 10448fb1afdcc3c01d4d5b33c1ce37bc47ff52d83e9daf2d14004b25045fff3f
+    checked_at: '2026-11-29T07:27:31+00:00'
+    note: 'Exception: Failed to read file ''PyGmc4.pyxres'''
+  legacy_browser:
+    status: failed
+    runtime: 2.9.9
+    sha256: 10448fb1afdcc3c01d4d5b33c1ce37bc47ff52d83e9daf2d14004b25045fff3f
+    checked_at: '2026-11-29T07:32:19+00:00'
+    note: SystemExit
+- id: 71
+  status: unresolved
+  attempts:
+  - url: https://github.com/bhunao/minispace_pyxel
+    result: no downloadable app or unambiguous source found
+  - url: https://github.com/bhunao/minispace_pyxel
+    result: ValueError
+  checked_at: '2026-11-29T06:47:42+00:00'
+- id: 70
+  method: download
+  source_url: https://raw.githubusercontent.com/aged99oow/mario/main/MiniMario.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=aged99oow/mario/main/MiniMario&gamepad=enabled
+  checked_at: '2026-11-29T06:37:51+00:00'
+  status: stored
+  sha256: 225720f9069eebc8d2b12fe7ec4e560216551a43b3362bcb7e176a565de6f84c
+  bytes: 24703
+  startup: MiniMario.py
+  members: 3
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - MiniMario.py:296
+    - MiniMario.py:297
+    - MiniMario.py:317
+    - MiniMario.py:329
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 225720f9069eebc8d2b12fe7ec4e560216551a43b3362bcb7e176a565de6f84c
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 69
+  method: download
+  source_url: https://raw.githubusercontent.com/aged99oow/mahjong/refs/heads/main/MiniMahjong.pyxapp
+  entry_url: https://github.com/aged99oow/mahjong
+  checked_at: '2026-11-29T06:37:54+00:00'
+  status: stored
+  sha256: 94e73580874b7c1b040756b0e8b93f16f793f43c9819a6766bcc28aec489299d
+  bytes: 11153
+  startup: MiniMahjong.py
+  members: 4
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - MiniMahjong.py:291
+    - MiniMahjong.py:295
+    - MiniMahjong.py:304
+    - MiniMahjong.py:305
+  browser:
+    status: started
+    runtime: 2.9.9
+    packages: []
+    sha256: 94e73580874b7c1b040756b0e8b93f16f793f43c9819a6766bcc28aec489299d
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+  legacy_browser:
+    status: started
+    runtime: 2.9.9
+    sha256: 94e73580874b7c1b040756b0e8b93f16f793f43c9819a6766bcc28aec489299d
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+- id: 68
+  method: download
+  source_url: https://raw.githubusercontent.com/aged99oow/shogi/refs/heads/main/MiniShogi.pyxapp
+  entry_url: https://github.com/aged99oow/shogi
+  checked_at: '2026-11-29T06:37:54+00:00'
+  status: stored
+  sha256: 5dc2704a03c999502c5403add598ad4b536df51cf9cb0cf57e6128b819c4f0ff
+  bytes: 16423
+  startup: MiniShogi.py
+  members: 4
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: Piece cancellation and some controls use the right mouse button.
+    evidence:
+    - MiniShogi.py:362
+    - MiniShogi.py:370
+    - MiniShogi.py:455
+    - MiniShogi.py:665
+  browser:
+    status: started
+    runtime: 2.9.9
+    packages: []
+    sha256: 5dc2704a03c999502c5403add598ad4b536df51cf9cb0cf57e6128b819c4f0ff
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 11
+  legacy_browser:
+    status: started
+    runtime: 2.9.9
+    sha256: 5dc2704a03c999502c5403add598ad4b536df51cf9cb0cf57e6128b819c4f0ff
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 11
+- id: 67
+  status: unresolved
+  attempts: []
+  checked_at: '2026-11-29T06:47:21+00:00'
+  reason: no public play or project URL in catalog
+- id: 66
+  method: download
+  source_url: https://raw.githubusercontent.com/shiromofufactory/8bit-bgm-generator/master/8bit-bgm-gen.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=shiromofufactory/8bit-bgm-generator/master/8bit-bgm-gen
+  checked_at: '2026-11-29T06:37:52+00:00'
+  status: stored
+  sha256: a9ed67ac09ee44c3d5388a2cdd92543516790dd794f0d609bb6233252aaccb1c
+  bytes: 122544
+  startup: generator.py
+  members: 10
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - generator.py:71
+    - generator.py:72
+    - generator.py:271
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: a9ed67ac09ee44c3d5388a2cdd92543516790dd794f0d609bb6233252aaccb1c
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 65
+  method: download
+  source_url: https://raw.githubusercontent.com/konstantinklepikov/kektris/main/example/kektris.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=konstantinklepikov/kektris/main/example/kektris
+  checked_at: '2026-11-29T06:37:52+00:00'
+  status: stored
+  sha256: 5eb617f9b7fcae0a80e5adac67c912220dd4158288ebb4063501f9f3c08ec776
+  bytes: 10304
+  startup: kektris.py
+  members: 6
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include DOWN, G, LEFT, M, P, R, RIGHT, UP, X, Z. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - kektris.py:92
+    - kektris.py:96
+    - kektris.py:102
+    - kektris.py:110
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 5eb617f9b7fcae0a80e5adac67c912220dd4158288ebb4063501f9f3c08ec776
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 64
+  method: download
+  source_url: https://koidemizu.github.io/game/shoot/shoot.pyxapp
+  entry_url: https://koidemizu.github.io/post/action-shooting/
+  checked_at: '2026-11-29T06:47:22+00:00'
+  status: stored
+  sha256: 5c1b15e274246c41a40d4eb9d1251139f1802a3e9c1d870d6ec7ba7ae7cdbac4
+  bytes: 25244
+  startup: main.py
+  members: 17
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - main.py:149
+    - main.py:150
+    - main.py:151
+    - main.py:152
+  browser:
+    status: started
+    runtime: 2.9.9
+    packages: []
+    sha256: 5c1b15e274246c41a40d4eb9d1251139f1802a3e9c1d870d6ec7ba7ae7cdbac4
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+  legacy_browser:
+    status: started
+    runtime: 2.9.9
+    sha256: 5c1b15e274246c41a40d4eb9d1251139f1802a3e9c1d870d6ec7ba7ae7cdbac4
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+- id: 63
+  status: unresolved
+  attempts:
+  - url: https://github.com/helpcomputer
+    result: no downloadable app or unambiguous source found
+  checked_at: '2026-11-29T06:47:23+00:00'
+- id: 62
+  method: download
+  source_url: https://raw.githubusercontent.com/rococomico/Pyxel_games/main/hopping_hiyoko/hopping_hiyoko.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=rococomico/Pyxel_games/main/hopping_hiyoko/hopping_hiyoko&gamepad=enabled
+  checked_at: '2026-11-29T06:37:53+00:00'
+  status: stored
+  sha256: f452944d8ce0889cfa5cdcf46331500b9694e455fea883aae1728b36b0ee024a
+  bytes: 6307
+  startup: hopping_hiyoko.py
+  members: 3
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - hopping_hiyoko.py:56
+    - hopping_hiyoko.py:61
+    - hopping_hiyoko.py:67
+    - hopping_hiyoko.py:68
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: f452944d8ce0889cfa5cdcf46331500b9694e455fea883aae1728b36b0ee024a
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 61
+  method: download
+  source_url: https://raw.githubusercontent.com/Fraser-Greenlee/baba-is-you/refs/heads/main/baba-is-you-game.pyxapp
+  entry_url: https://github.com/Fraser-Greenlee/baba-is-you
+  checked_at: '2026-11-29T06:37:56+00:00'
+  status: stored
+  sha256: d747853b014425e8034623328153daed7d24cc39b2b6880694a96f58ab6aed12
+  bytes: 47071
+  startup: play.py
+  members: 10
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - baba/main.py:291
+    - baba/main.py:293
+    - baba/main.py:295
+    - baba/main.py:297
+  browser:
+    status: started
+    runtime: 2.9.9
+    packages: []
+    sha256: d747853b014425e8034623328153daed7d24cc39b2b6880694a96f58ab6aed12
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+  legacy_browser:
+    status: started
+    runtime: 2.9.9
+    sha256: d747853b014425e8034623328153daed7d24cc39b2b6880694a96f58ab6aed12
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+- id: 60
+  status: unresolved
+  attempts:
+  - url: https://pyxel-dq1.web.app/?gamepad=enabled
+    result: no downloadable app or unambiguous source found
+  checked_at: '2026-11-29T06:47:22+00:00'
+- id: 59
+  method: standalone-source
+  source_url: https://emergency-button.com/app.py
+  source_sha256: 8ad92e8d5a74b55236c7770339fbf97d66b61c0d33233f17ac56df5807d7fd0f
+  resources:
+  - path: assets/my_resource.pyxres
+    source_url: https://emergency-button.com/assets/my_resource.pyxres
+    sha256: a5e11ca035c6ad0f56dec9db1b22cc90b043950bc8745bfe45226f2fe4e45c93
+  entry_url: https://emergency-button.com/play.html
+  checked_at: '2026-11-29T06:47:23+00:00'
+  status: stored
+  sha256: b6169b7288a0096e1e3210f4c47a2ad970146545c6566092a5c7baf7ca3c909d
+  bytes: 6468
+  startup: __archive_start__.py
+  members: 4
+  source_startup: main.py
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - main.py:225
+    - main.py:226
+    - main.py:229
+    - main.py:296
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: b6169b7288a0096e1e3210f4c47a2ad970146545c6566092a5c7baf7ca3c909d
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 58
+  method: download
+  source_url: https://raw.githubusercontent.com/sejiseji/pyxel-sushi/refs/heads/main/sushishooter.pyxapp
+  entry_url: https://github.com/sejiseji/pyxel-sushi
+  checked_at: '2026-11-29T06:38:02+00:00'
+  status: stored
+  sha256: 83c5e809e8aa9506d30b1a0211a45ac09325ded161f246bf06d663af08c9ccef
+  bytes: 5618318
+  startup: sushishooter.py
+  members: 1270
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - sushishooter.py:344
+    - sushishooter.py:354
+    - sushishooter.py:375
+    - sushishooter.py:378
+  browser:
+    status: failed
+    runtime: 3.0.5
+    packages:
+    - numpy
+    sha256: 83c5e809e8aa9506d30b1a0211a45ac09325ded161f246bf06d663af08c9ccef
+    checked_at: '2026-11-29T07:27:31+00:00'
+    note: 'ImportError: Error importing numpy: you should not try to import numpy from'
+- id: 57
+  source_url: https://codeload.github.com/badrain-games/fancon/zip/HEAD
+  source_sha256: 54c8179b25dab287915066ece0056cdc1edad86c3df4908a5cf41225afcf1fc2
+  source_commit: f7b3af14b3250bde3fb0846325c8d14858ed7070
+  method: repository-pyxapp
+  member: release/floppydog-1_0_0.pyxapp
+  entry_url: https://github.com/badrain-games/fancon/
+  checked_at: '2026-11-29T06:45:36+00:00'
+  status: stored
+  sha256: 1a42621d473f12333377b05d6f28ab9fd7d96cf2ccb04ba3ca85328b6fecbc66
+  bytes: 6993
+  startup: flappydog.py
+  members: 4
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Pointer/touch paths cover normal play and its menus/retry; no virtual controller is needed.
+    evidence:
+    - flappydog.py:75
+    - flappydog.py:79
+    - flappydog.py:154
+  browser:
+    status: started
+    runtime: 2.9.9
+    packages: []
+    sha256: 1a42621d473f12333377b05d6f28ab9fd7d96cf2ccb04ba3ca85328b6fecbc66
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 11
+  legacy_browser:
+    status: started
+    runtime: 2.9.9
+    sha256: 1a42621d473f12333377b05d6f28ab9fd7d96cf2ccb04ba3ca85328b6fecbc66
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 11
+- id: 56
+  source_url: https://codeload.github.com/jonnyroutley/robot-game/zip/HEAD
+  source_sha256: 2ebc87917da99d718fcebeb7aa83ba9ed4550b3517a3122fe0883037505e60d4
+  source_commit: ddd1d44261fcd88026697a4244ffc2d8600ca21b
+  method: repository-pyxapp
+  member: robo_pizza/robo_pizza.pyxapp
+  entry_url: https://github.com/jonnyroutley/robot-game
+  checked_at: '2026-11-29T06:37:57+00:00'
+  status: stored
+  sha256: 1671cc72270eb47d5132298e64b38dc3694e2c41b91616ee217db8afca68c0df
+  bytes: 19975
+  startup: robo_pizza.py
+  members: 7
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include LEFT, Q, RIGHT, SPACE. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - robo_pizza.py:91
+    - robo_pizza.py:119
+    - robo_pizza.py:123
+    - robo_pizza.py:127
+  browser:
+    status: started
+    runtime: 2.9.9
+    packages: []
+    sha256: 1671cc72270eb47d5132298e64b38dc3694e2c41b91616ee217db8afca68c0df
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+  legacy_browser:
+    status: started
+    runtime: 2.9.9
+    sha256: 1671cc72270eb47d5132298e64b38dc3694e2c41b91616ee217db8afca68c0df
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+- id: 55
+  status: unresolved
+  attempts:
+  - url: https://aliskda.itch.io/moscownights
+    result: no downloadable app or unambiguous source found
+  checked_at: '2026-11-29T06:47:24+00:00'
+- id: 54
+  status: unresolved
+  attempts:
+  - url: https://store.steampowered.com/app/2154790/SEKISAI_puzzle_action/
+    result: no downloadable app or unambiguous source found
+  checked_at: '2026-11-29T06:47:23+00:00'
+- id: 53
+  source_url: https://codeload.github.com/mehrdad-mixtape/Tetris_Pyxel/zip/HEAD
+  source_sha256: 680fa5a09b925fa1106062d7cc750dd340a369603b88a2c996da8c99e5bba26c
+  omitted_symlinks:
+  - build/assets
+  - build/levels
+  - build/libs
+  - build/piece
+  - build/settings
+  source_commit: 2cd07a37a7482735571893bf49db18308db33c2b
+  method: source-package
+  source_startup: pyxelTetris.py
+  entry_url: https://github.com/mehrdad-mixtape/Tetris_Pyxel/
+  checked_at: '2026-11-29T06:41:54+00:00'
+  status: stored
+  sha256: 2548dd30a7f56c8040e86ee0c179c76ab6db2be81672ae2d28bb7199e863e05d
+  bytes: 1643044
+  startup: __archive_start__.py
+  members: 14
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include BACKSPACE, DOWN, LEFT, M, RETURN, RIGHT, UP, X, Z. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - pyxelTetris.py:830
+    - pyxelTetris.py:855
+    - pyxelTetris.py:858
+    - pyxelTetris.py:862
+  browser:
+    status: started
+    runtime: 2.9.9
+    packages: []
+    sha256: 2548dd30a7f56c8040e86ee0c179c76ab6db2be81672ae2d28bb7199e863e05d
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+  legacy_browser:
+    status: started
+    runtime: 2.9.9
+    sha256: 2548dd30a7f56c8040e86ee0c179c76ab6db2be81672ae2d28bb7199e863e05d
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+- id: 52
+  status: unresolved
+  attempts:
+  - url: https://cereale.itch.io/pyxel-rogue
+    result: no downloadable app or unambiguous source found
+  checked_at: '2026-11-29T06:47:24+00:00'
+- id: 51
+  method: embedded-pyxapp
+  source_url: https://html-classic.itch.zone/html/6885994/index.html?v=1782873169
+  source_sha256: 5a19f46a515c2c877b75b2b05e8d5d933cde1e740b02bb0b3c2ee4678e9d391e
+  entry_url: https://cereale.itch.io/tu-tu-tuweeeep
+  checked_at: '2026-11-29T06:38:01+00:00'
+  status: stored
+  sha256: 8f2c246058bb69fbbe88512829971bf4ef7163606dff808ca2dd08c3b47d20f4
+  bytes: 11833044
+  startup: main.py
+  members: 13
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include LEFT, O, P, R, RETURN, RIGHT, SPACE. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - main.py:40
+    - main.py:43
+    - main.py:68
+    - main.py:75
+  browser:
+    status: started
+    runtime: 2.9.9
+    packages: []
+    sha256: 8f2c246058bb69fbbe88512829971bf4ef7163606dff808ca2dd08c3b47d20f4
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 11
+  legacy_browser:
+    status: started
+    runtime: 2.9.9
+    sha256: 8f2c246058bb69fbbe88512829971bf4ef7163606dff808ca2dd08c3b47d20f4
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 11
+- id: 50
+  source_url: https://codeload.github.com/takaneichinose/pyxel_bit_maze/zip/HEAD
+  source_sha256: fe0baef0d11cf4e3b91b1d29c531adc1d47044035f44ba0c733866019c7a00dd
+  source_commit: 9addcf71a8bfdb28930a1d48d7c23a009a4a5e23
+  method: repository-pyxapp
+  member: pyxapp/bit_maze.pyxapp
+  entry_url: https://github.com/takaneichinose/pyxel_bit_maze
+  checked_at: '2026-11-29T06:37:59+00:00'
+  status: stored
+  sha256: 8cbfd62c027c363df1d165c88109b3a258f74d49255284806ccd891e8c739c16
+  bytes: 34010
+  startup: ./bit_maze.py
+  members: 27
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - scenes/game_scene.py:61
+    - scenes/game_scene.py:86
+    - scenes/game_scene.py:87
+    - scenes/game_scene.py:88
+  browser:
+    status: started
+    runtime: 2.9.9
+    packages: []
+    sha256: 8cbfd62c027c363df1d165c88109b3a258f74d49255284806ccd891e8c739c16
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+  legacy_browser:
+    status: started
+    runtime: 2.9.9
+    sha256: 8cbfd62c027c363df1d165c88109b3a258f74d49255284806ccd891e8c739c16
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+- id: 49
+  status: unresolved
+  attempts: []
+  checked_at: '2026-11-29T06:47:23+00:00'
+  reason: no public play or project URL in catalog
+- id: 48
+  source_url: https://codeload.github.com/yuiio/last-space-fighter/zip/HEAD
+  source_sha256: 9703088f34f9c37c5c7fd06e9cfbed3e3d4a94f447eeed66528a0d0c62318f4a
+  source_commit: 06cc26395579ad3a73a3136732c751444430bef4
+  method: source-package
+  source_startup: src/shooter.py
+  entry_url: https://github.com/yuiio/last-space-fighter
+  checked_at: '2026-11-29T06:44:30+00:00'
+  status: stored
+  sha256: 7b7e83dbe6acb8913506076abaf42a7c2c3f7100bba9763fed0c18050e99885f
+  bytes: 3108873
+  startup: __archive_start__.py
+  members: 27
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include DOWN, LEFT, P, Q, RIGHT, UP, X. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - src/shooter.py:30
+    - src/shooter.py:32
+    - src/gamestates.py:75
+    - src/gamestates.py:267
+  browser:
+    status: failed
+    runtime: 3.0.5
+    packages: []
+    sha256: 7b7e83dbe6acb8913506076abaf42a7c2c3f7100bba9763fed0c18050e99885f
+    checked_at: '2026-11-29T07:27:31+00:00'
+    note: 'ModuleNotFoundError: No module named ''dbm'''
+- id: 47
+  source_url: https://codeload.github.com/kra53n/pytouch/zip/HEAD
+  source_sha256: caa26c4e76d56649980c9e91795de7617d180a12bf0d9c9289e556a409e988bd
+  source_commit: 3c6cfb9ae3d78b29209579fea893d4f1227246ed
+  method: source-package
+  source_startup: pytouch/main.py
+  startup_selection: reviewed
+  entry_url: https://github.com/kra53n/pytouch
+  checked_at: '2026-11-29T06:45:33+00:00'
+  status: stored
+  sha256: 9afb57bd8b03aaec777e8b82ed912be80f1282fa2a8ee12b11dd7d7862953e82
+  bytes: 10138
+  startup: __archive_start__.py
+  members: 15
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include ESCAPE, SPACE. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - pytouch/main.py:47
+    - pytouch/main.py:66
+  browser:
+    status: started
+    runtime: 2.9.9
+    packages:
+    - pyyaml
+    sha256: 9afb57bd8b03aaec777e8b82ed912be80f1282fa2a8ee12b11dd7d7862953e82
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+  legacy_browser:
+    status: started
+    runtime: 2.9.9
+    sha256: 9afb57bd8b03aaec777e8b82ed912be80f1282fa2a8ee12b11dd7d7862953e82
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+- id: 46
+  source_url: https://codeload.github.com/superzooper3/GrowyGardens/zip/HEAD
+  source_sha256: 53c6edf2896069348e82809aed992eaf63d3b537f0441d8140cf0c607601a724
+  source_commit: 32c9581ca1633ac1b765cb38114a251a21d3d525
+  method: source-package
+  source_startup: GrowyGardens.py
+  entry_url: https://superzooper3.github.io/GrowyGardens/
+  checked_at: '2026-11-29T06:38:02+00:00'
+  status: stored
+  sha256: 30da94915fb2d5716888eabdbf9a08c3da99d50930893994207167be117223eb
+  bytes: 20715
+  startup: __archive_start__.py
+  members: 8
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: The supplied app relies on desktop-oriented input or external/native integration.
+    evidence:
+    - GrowyGardens.py:1
+  browser:
+    status: started
+    runtime: 2.9.9
+    packages: []
+    sha256: 30da94915fb2d5716888eabdbf9a08c3da99d50930893994207167be117223eb
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+  legacy_browser:
+    status: started
+    runtime: 2.9.9
+    sha256: 30da94915fb2d5716888eabdbf9a08c3da99d50930893994207167be117223eb
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+- id: 45
+  source_url: https://codeload.github.com/lemon24/platformer/zip/master
+  source_sha256: 4f19c2d114fefdcdfdc5474f5d9ec01a43e66aecab9c50b31007bd28e5040c64
+  source_commit: d5c105b0666df56171ff4a2983801314806efcff
+  method: source-package
+  source_startup: test.py
+  entry_url: https://github.com/lemon24/platformer/blob/master/test.py
+  checked_at: '2026-11-29T06:38:03+00:00'
+  status: stored
+  sha256: f2a69e91f088bb4c759af5c27eb313dbe991263e3d0cb5cceea4fc7f2af1b383
+  bytes: 45983
+  startup: __archive_start__.py
+  members: 7
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include C, Q, X, Z. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - test.py:300
+    - test.py:302
+    - test.py:305
+    - test.py:307
+  browser:
+    status: failed
+    runtime: 3.0.5
+    packages:
+    - click
+    sha256: f2a69e91f088bb4c759af5c27eb313dbe991263e3d0cb5cceea4fc7f2af1b383
+    checked_at: '2026-11-29T07:27:31+00:00'
+    note: 'AttributeError: module ''pyxel'' has no attribute ''KEY_CONTROL''. Did you mean: ''KEY_CTRL''?'
+  legacy_browser:
+    status: failed
+    runtime: 2.9.9
+    sha256: f2a69e91f088bb4c759af5c27eb313dbe991263e3d0cb5cceea4fc7f2af1b383
+    checked_at: '2026-11-29T07:32:19+00:00'
+    note: 'AttributeError: module ''pyxel'' has no attribute ''KEY_CONTROL''. Did you mean: ''KEY_CTRL''?'
+- id: 44
+  status: unresolved
+  attempts:
+  - url: https://github.com/jay-kumogata/RetroGames
+    result: no downloadable app or unambiguous source found
+  - url: https://github.com/jay-kumogata/RetroGames
+    result: startup script needs manual selection
+  checked_at: '2026-11-29T06:47:25+00:00'
+- id: 43
+  status: unresolved
+  attempts: []
+  checked_at: '2026-11-29T06:47:24+00:00'
+  reason: no public play or project URL in catalog
+- id: 42
+  source_url: https://codeload.github.com/ameuret/screenMeltDoom/zip/HEAD
+  source_sha256: 4a446167694fcb991630c72a0f4335efed05c114c245f9435b32d397b7d353ef
+  source_commit: 523aa08ee47bee9368eecc98f1bed988cec51663
+  method: source-package
+  source_startup: main.py
+  entry_url: https://github.com/ameuret/screenMeltDoom
+  checked_at: '2026-11-29T06:38:03+00:00'
+  status: stored
+  sha256: bb52c0e47accfd61d8f4cebf696927263270a03abdef180290e944a20849babe
+  bytes: 251774
+  startup: __archive_start__.py
+  members: 10
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include BACKSPACE. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - main.py:50
+  browser:
+    status: failed
+    runtime: 3.0.5
+    packages: []
+    sha256: bb52c0e47accfd61d8f4cebf696927263270a03abdef180290e944a20849babe
+    checked_at: '2026-11-29T07:27:31+00:00'
+    note: 'ModuleNotFoundError: No module named ''pytweening'''
+- id: 41
+  source_url: https://codeload.github.com/3w36zj6/Tetris/zip/HEAD
+  source_sha256: 500cfe980159b9b48f487402b1d4eac6d955814fb7716582ea8a0a3a310fb01b
+  source_commit: b9dbb58184df9d35b6efe3d70d06b67cb714ad76
+  method: source-package
+  source_startup: tetris.py
+  entry_url: https://github.com/3w36zj6/Tetris
+  checked_at: '2026-11-29T06:38:04+00:00'
+  status: stored
+  sha256: eb5257d3bddf501fecf67b44d4168995896f68ddbdd5eb9708e76a9b92b24d91
+  bytes: 4035
+  startup: __archive_start__.py
+  members: 7
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include DOWN, LEFT, Q, R, RIGHT, SHIFT, SPACE, UP. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - tetris.py:74
+    - tetris.py:85
+    - tetris.py:88
+    - tetris.py:146
+  browser:
+    status: started
+    runtime: 2.9.9
+    packages:
+    - numpy
+    sha256: eb5257d3bddf501fecf67b44d4168995896f68ddbdd5eb9708e76a9b92b24d91
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+  legacy_browser:
+    status: started
+    runtime: 2.9.9
+    sha256: eb5257d3bddf501fecf67b44d4168995896f68ddbdd5eb9708e76a9b92b24d91
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+- id: 40
+  source_url: https://codeload.github.com/HarryPeach/PyxelSand2/zip/HEAD
+  source_sha256: ee715f96096558ab4c7acb36474ae2eb3a5dca74a5a5ebe6be167713eb06b042
+  source_commit: 1b994aabc2c7fc2a9e0923c2a6e4df1f98039afe
+  startup_module: sand_game
+  method: source-package
+  source_startup: sand_game/__main__.py
+  startup_selection: reviewed
+  entry_url: https://github.com/HarryPeach/PyxelSand2
+  checked_at: '2026-11-29T06:45:35+00:00'
+  status: stored
+  sha256: 9a9d360e2e263f56d25e9c906139aa71b3817af24871e1827c5cfefe5c15c681
+  bytes: 35698
+  startup: __archive_start__.py
+  members: 27
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include SPACE. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - sand_game/__main__.py:118
+  browser:
+    status: failed
+    runtime: 3.0.5
+    packages: []
+    sha256: 9a9d360e2e263f56d25e9c906139aa71b3817af24871e1827c5cfefe5c15c681
+    checked_at: '2026-11-29T07:27:31+00:00'
+    note: 'ModuleNotFoundError: No module named ''single_version'''
+- id: 39
+  source_url: https://codeload.github.com/timfi/pyxel_games/zip/HEAD
+  source_sha256: dda7de9c1bd240060571970683ac39a4be0d81f5862cb6341eed73c9ec54c1fe
+  source_commit: 3df9d7e1f3d5436d2051db3f5783bdeab916c054
+  method: source-package
+  source_startup: src/mazes.py
+  startup_selection: reviewed
+  entry_url: https://github.com/timfi/pyxel_games
+  checked_at: '2026-11-29T06:45:34+00:00'
+  status: stored
+  sha256: b82c494d5015127d5fac3f24fe3d5e17e941a5e54dae66974a1729f7ef4c954e
+  bytes: 17025
+  startup: __archive_start__.py
+  members: 14
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include SPACE. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - src/mazes.py:160
+  browser:
+    status: failed
+    runtime: 3.0.5
+    packages: []
+    sha256: b82c494d5015127d5fac3f24fe3d5e17e941a5e54dae66974a1729f7ef4c954e
+    checked_at: '2026-11-29T07:27:31+00:00'
+    note: 'AttributeError: module ''pyxel'' has no attribute ''DEFAULT_PALETTE'''
+  legacy_browser:
+    status: failed
+    runtime: 2.9.9
+    sha256: b82c494d5015127d5fac3f24fe3d5e17e941a5e54dae66974a1729f7ef4c954e
+    checked_at: '2026-11-29T07:32:19+00:00'
+    note: 'AttributeError: module ''pyxel'' has no attribute ''DEFAULT_PALETTE'''
+- id: 38
+  source_url: https://codeload.github.com/timfi/pyxel_games/zip/HEAD
+  source_sha256: dda7de9c1bd240060571970683ac39a4be0d81f5862cb6341eed73c9ec54c1fe
+  source_commit: 3df9d7e1f3d5436d2051db3f5783bdeab916c054
+  method: source-package
+  source_startup: src/sudoku_solver.py
+  startup_selection: reviewed
+  entry_url: https://github.com/timfi/pyxel_games
+  checked_at: '2026-11-29T06:45:34+00:00'
+  status: stored
+  sha256: 42f5eaf0b605311117e314ec438260eee05a8df3f54909d8d530542931491c79
+  bytes: 17029
+  startup: __archive_start__.py
+  members: 14
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include A, BACKSPACE, D, DOWN, ENTER, KP_, M, S, SPACE, UP. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - src/sudoku_solver.py:434
+    - src/sudoku_solver.py:442
+    - src/sudoku_solver.py:454
+    - src/sudoku_solver.py:455
+  browser:
+    status: failed
+    runtime: 3.0.5
+    packages: []
+    sha256: 42f5eaf0b605311117e314ec438260eee05a8df3f54909d8d530542931491c79
+    checked_at: '2026-11-29T07:27:31+00:00'
+    note: 'AttributeError: module ''pyxel'' has no attribute ''DEFAULT_PALETTE'''
+  legacy_browser:
+    status: failed
+    runtime: 2.9.9
+    sha256: 42f5eaf0b605311117e314ec438260eee05a8df3f54909d8d530542931491c79
+    checked_at: '2026-11-29T07:32:19+00:00'
+    note: 'AttributeError: module ''pyxel'' has no attribute ''DEFAULT_PALETTE'''
+- id: 37
+  source_url: https://codeload.github.com/gediminasz/games/zip/HEAD
+  source_sha256: 77087c39ae03ba38c20b8275283010d1fba1c93d5dcdfc68f0f69f060ddef066
+  source_commit: 31b046602c363a2716900cf65975ee7f3a338a72
+  method: source-package
+  source_startup: hybrid/hybrid.py
+  startup_selection: reviewed
+  entry_url: https://github.com/gediminasz/games
+  checked_at: '2026-11-29T06:45:35+00:00'
+  status: stored
+  sha256: 844261d5692f362fdf19ba6ddf3bfb6e29571361b0f99ef681c493565caf7c24
+  bytes: 4217152
+  startup: __archive_start__.py
+  members: 46
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include DOWN, LEFT, Q, RIGHT, SPACE, TAB, UP. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - hybrid/scenes/start.py:8
+    - hybrid/scenes/puzzle_select.py:15
+    - hybrid/scenes/puzzle_select.py:22
+    - hybrid/scenes/puzzle_select.py:25
+  browser:
+    status: failed
+    runtime: 3.0.5
+    packages: []
+    sha256: 844261d5692f362fdf19ba6ddf3bfb6e29571361b0f99ef681c493565caf7c24
+    checked_at: '2026-11-29T07:27:31+00:00'
+    note: 'ModuleNotFoundError: No module named ''pyxel_extensions'''
+- id: 36
+  source_url: https://codeload.github.com/gediminasz/games/zip/HEAD
+  source_sha256: 77087c39ae03ba38c20b8275283010d1fba1c93d5dcdfc68f0f69f060ddef066
+  source_commit: 31b046602c363a2716900cf65975ee7f3a338a72
+  method: source-package
+  source_startup: onset/onset.py
+  startup_selection: reviewed
+  entry_url: https://github.com/gediminasz/games
+  checked_at: '2026-11-29T06:45:35+00:00'
+  status: stored
+  sha256: 5521cb14467de88fd158b01352f2e9301c9881fac29e6a1d3f0338a78409512a
+  bytes: 4217152
+  startup: __archive_start__.py
+  members: 46
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include SPACE. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - onset/scenes/gameplay.py:41
+  browser:
+    status: failed
+    runtime: 3.0.5
+    packages: []
+    sha256: 5521cb14467de88fd158b01352f2e9301c9881fac29e6a1d3f0338a78409512a
+    checked_at: '2026-11-29T07:27:31+00:00'
+    note: 'ModuleNotFoundError: No module named ''pygame'''
+- id: 35
+  source_url: https://codeload.github.com/gediminasz/games/zip/HEAD
+  source_sha256: 77087c39ae03ba38c20b8275283010d1fba1c93d5dcdfc68f0f69f060ddef066
+  source_commit: 31b046602c363a2716900cf65975ee7f3a338a72
+  method: source-package
+  source_startup: typo/typo.py
+  startup_selection: reviewed
+  entry_url: https://github.com/gediminasz/games
+  checked_at: '2026-11-29T06:45:35+00:00'
+  status: stored
+  sha256: 709447443b004bc2f5e8686ed0f6bb40aeed8edd1941e11ccdf3533a28cb05bf
+  bytes: 4217152
+  startup: __archive_start__.py
+  members: 46
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include Q, SPACE. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - typo/scenes/start.py:12
+    - typo/scenes/start.py:14
+  browser:
+    status: failed
+    runtime: 3.0.5
+    packages: []
+    sha256: 709447443b004bc2f5e8686ed0f6bb40aeed8edd1941e11ccdf3533a28cb05bf
+    checked_at: '2026-11-29T07:27:31+00:00'
+    note: 'ModuleNotFoundError: No module named ''pyxel_extensions'''
+- id: 34
+  status: unresolved
+  attempts: []
+  checked_at: '2026-11-29T06:47:24+00:00'
+  reason: no public play or project URL in catalog
+- id: 33
+  status: unresolved
+  attempts:
+  - url: https://gamedev.ru/flame/forum/?id=252482
+    result: no downloadable app or unambiguous source found
+  checked_at: '2026-11-29T06:47:26+00:00'
+- id: 32
+  status: unresolved
+  attempts:
+  - url: https://gamedev.ru/flame/forum/?id=245207
+    result: no downloadable app or unambiguous source found
+  checked_at: '2026-11-29T06:47:26+00:00'
+- id: 31
+  status: unresolved
+  attempts:
+  - url: https://gamedev.ru/flame/forum/?id=248258
+    result: no downloadable app or unambiguous source found
+  checked_at: '2026-11-29T06:47:27+00:00'
+- id: 30
+  source_url: https://codeload.github.com/k-o-matic/fictionx/zip/HEAD
+  source_sha256: fd30307fefd00ea80d7991b3ebac1cf9439847822a613c46ed2b886ca2301b9d
+  source_commit: b06e030f499f60cc206b9029130d3336ee200636
+  method: source-package
+  source_startup: edit_waves.py
+  entry_url: https://github.com/k-o-matic/fictionx
+  checked_at: '2026-11-29T06:38:18+00:00'
+  status: stored
+  sha256: 46a81e79554a0ff54caf3a2752dac87724083f2b22469485592eae65c1d509db
+  bytes: 31160
+  startup: __archive_start__.py
+  members: 23
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include A, CTRL, D, DOWN, H, LEFT, Q, R, RETURN, RIGHT. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - edit_waves.py:92
+    - edit_waves.py:156
+    - edit_waves.py:362
+    - edit_waves.py:365
+  browser:
+    status: started
+    runtime: 2.9.9
+    packages: []
+    sha256: 46a81e79554a0ff54caf3a2752dac87724083f2b22469485592eae65c1d509db
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 11
+  legacy_browser:
+    status: started
+    runtime: 2.9.9
+    sha256: 46a81e79554a0ff54caf3a2752dac87724083f2b22469485592eae65c1d509db
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 11
+- id: 29
+  source_url: https://codeload.github.com/deckarep/pyxel-chip8/zip/HEAD
+  source_sha256: 51c4fbc57912e6a401dd2d72402a93bfacaca75048842a1bb9d25e110bf742d1
+  source_commit: a2b12ae60b251afea4a0661b252aec2bf075355f
+  method: source-package
+  source_startup: chip8.py
+  entry_url: https://github.com/deckarep/pyxel-chip8
+  checked_at: '2026-11-29T06:38:19+00:00'
+  status: stored
+  sha256: 9cb32f1b28de313dc9b546e1d2bc57d02d5741e98143fbc23d394fc53d050fdf
+  bytes: 23403
+  startup: __archive_start__.py
+  members: 39
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include RETURN. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - chip8.py:148
+  browser:
+    status: failed
+    runtime: 3.0.5
+    packages: []
+    sha256: 9cb32f1b28de313dc9b546e1d2bc57d02d5741e98143fbc23d394fc53d050fdf
+    checked_at: '2026-11-29T07:27:31+00:00'
+    note: 'page.waitForFunction: Timeout 20000ms exceeded.'
+- id: 28
+  status: unresolved
+  attempts:
+  - url: https://zoltek-s.itch.io/oji
+    result: no downloadable app or unambiguous source found
+  checked_at: '2026-11-29T06:47:26+00:00'
+- id: 27
+  status: unresolved
+  attempts:
+  - url: https://gamedev.ru/flame/forum/?id=246559
+    result: no downloadable app or unambiguous source found
+  checked_at: '2026-11-29T06:47:27+00:00'
+- id: 26
+  status: unresolved
+  attempts: []
+  checked_at: '2026-11-29T06:47:26+00:00'
+  reason: no public play or project URL in catalog
+- id: 25
+  status: unresolved
+  attempts: []
+  checked_at: '2026-11-29T06:47:26+00:00'
+  reason: no public play or project URL in catalog
+- id: 24
+  status: unresolved
+  attempts: []
+  checked_at: '2026-11-29T06:47:26+00:00'
+  reason: no public play or project URL in catalog
+- id: 23
+  status: unresolved
+  attempts: []
+  checked_at: '2026-11-29T06:47:26+00:00'
+  reason: no public play or project URL in catalog
+- id: 22
+  source_url: https://codeload.github.com/kfurtak1024/bansoko/zip/master
+  source_sha256: 6b187042e22b5df82702e73cb0745f5478999778a7ce37206629ca737b1c8238
+  source_commit: 04b91fdfb567fbf043dc9474f35ae9ab321d7e91
+  method: source-package
+  source_startup: bansoko/__main__.py
+  source_packages:
+  - jsonschema
+  entry_url: https://kitao.dev/pyxel/launcher/?run=kfurtak1024/bansoko/master/bansoko/__main__&packages=jsonschema&gamepad=enabled
+  checked_at: '2026-11-29T06:38:27+00:00'
+  status: stored
+  sha256: 16d96f44bbde29981a072b938c953c70a6ae8b25e0e6e107601826f8d5282b17
+  bytes: 321214
+  startup: __archive_start__.py
+  members: 194
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - bansoko/gui/input.py:35
+    - bansoko/gui/input.py:36
+    - bansoko/gui/input.py:37
+    - bansoko/gui/input.py:38
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages:
+    - jsonschema
+    sha256: 16d96f44bbde29981a072b938c953c70a6ae8b25e0e6e107601826f8d5282b17
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 21
+  status: unresolved
+  attempts:
+  - url: https://koidemizu.itch.io/keikogyugo
+    result: no downloadable app or unambiguous source found
+  checked_at: '2026-11-29T06:47:27+00:00'
+- id: 20
+  source_url: https://codeload.github.com/danmacnaughtan/pyxel-raycast/zip/master
+  source_sha256: 3745dc4af0d78c70934b16a4fd615438594b1928af729955dd4058cce76f6208
+  source_commit: 33cf99bb08235bfb26d1914b41a02de55dc4eb9b
+  method: source-package
+  source_startup: main.py
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?run=danmacnaughtan/pyxel-raycast/master/main
+  checked_at: '2026-11-29T06:38:28+00:00'
+  status: stored
+  sha256: cd4cb823d0d2c76df643b46f74f3fcc6437c55843cc06efd752a2afc8c2ed5eb
+  bytes: 2574596
+  startup: __archive_start__.py
+  members: 7
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include 1, 2, 3, 4, 5, 6, 7, 8, A, C. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - main.py:73
+    - main.py:77
+    - main.py:79
+    - main.py:86
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: cd4cb823d0d2c76df643b46f74f3fcc6437c55843cc06efd752a2afc8c2ed5eb
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 19
+  status: unresolved
+  attempts:
+  - url: https://koidemizu.itch.io/regicide
+    result: no downloadable app or unambiguous source found
+  checked_at: '2026-11-29T06:47:27+00:00'
+- id: 18
+  source_url: https://codeload.github.com/3w36zj6/NyanCat/zip/HEAD
+  source_sha256: 62f0d72b465676ab50171ece94b8a65aaf2a7b4ed8fb4fa40c8456db4b904272
+  source_commit: a434ea188b772a9ed972d595cd76fecb1532c6e0
+  method: source-package
+  source_startup: nyancat.py
+  entry_url: https://github.com/3w36zj6/NyanCat
+  checked_at: '2026-11-29T06:38:28+00:00'
+  status: stored
+  sha256: 87762f9a4074be72bade244aff5e026ce4a832850e67e428c0fa5bbafc5064b1
+  bytes: 5900
+  startup: __archive_start__.py
+  members: 6
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include DOWN, E, LEFT, R, RIGHT, S, SPACE, UP. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - nyancat.py:21
+    - nyancat.py:24
+    - nyancat.py:29
+    - nyancat.py:32
+  browser:
+    status: failed
+    runtime: 3.0.5
+    packages: []
+    sha256: 87762f9a4074be72bade244aff5e026ce4a832850e67e428c0fa5bbafc5064b1
+    checked_at: '2026-11-29T07:27:31+00:00'
+    note: 'TypeError: init() got an unexpected keyword argument ''caption'''
+  legacy_browser:
+    status: failed
+    runtime: 2.9.9
+    sha256: 87762f9a4074be72bade244aff5e026ce4a832850e67e428c0fa5bbafc5064b1
+    checked_at: '2026-11-29T07:32:19+00:00'
+    note: 'TypeError: init() got an unexpected keyword argument ''caption'''
+- id: 17
+  source_url: https://codeload.github.com/aburi6800/Python-OnyxOfBlack/zip/HEAD
+  source_sha256: c574d7db65d333ec0343db7b23de4e365894f380f62e7463a2e70237758056f9
+  source_commit: d58217162db7e0f4eb7a68ecbe19de0d35f7321f
+  method: source-package
+  source_startup: source/3dmazepyxel.py
+  startup_selection: reviewed
+  entry_url: https://github.com/aburi6800/Python-OnyxOfBlack
+  checked_at: '2026-11-29T06:45:35+00:00'
+  status: stored
+  sha256: d8d1bea2f9c9fe2903682eb59ea031b6257df811ac92cb8f01412611771bb33b
+  bytes: 174009
+  startup: __archive_start__.py
+  members: 181
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include 1, 2, 3, 4, 5, A, C, D, DOWN, ENTER. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - source/3dmazepyxel.py:88
+    - source/3dmazepyxel.py:95
+    - source/3dmazepyxel.py:101
+    - source/module/systemStates/stateTitle.py:183
+  browser:
+    status: failed
+    runtime: 3.0.5
+    packages: []
+    sha256: d8d1bea2f9c9fe2903682eb59ea031b6257df811ac92cb8f01412611771bb33b
+    checked_at: '2026-11-29T07:27:31+00:00'
+    note: 'ModuleNotFoundError: No module named ''overrides'''
+- id: 16
+  method: download
+  source_url: https://raw.githubusercontent.com/5h00T/mini_shooting/master/app/mini_shooting.pyxapp
+  source_packages:
+  - numpy
+  entry_url: https://kitao.dev/pyxel/launcher/?play=5h00T/mini_shooting/master/app/mini_shooting&packages=numpy
+  checked_at: '2026-11-29T06:38:28+00:00'
+  status: stored
+  sha256: 0441b88dc74df70d96e999d438b97efbcb1dcaaa23aae8003685db4cfb43fb74
+  bytes: 31966
+  startup: main.py
+  members: 55
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include DOWN, LEFT, LSHIFT, Q, RIGHT, UP, X, Z. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - mission/mission.py:32
+    - player.py:36
+    - player.py:50
+    - player.py:54
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages:
+    - numpy
+    sha256: 0441b88dc74df70d96e999d438b97efbcb1dcaaa23aae8003685db4cfb43fb74
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 15
+  method: download
+  source_url: https://raw.githubusercontent.com/kitao/pyxel/main/python/pyxel/examples/apps/megaball.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=kitao/pyxel/main/python/pyxel/examples/apps/megaball&gamepad=enabled
+  checked_at: '2026-11-29T06:38:28+00:00'
+  status: stored
+  sha256: 69b44f5ec79ef75a68c6d13559d189f967d98e0844c07bf32df273bc11b9c778
+  bytes: 30056
+  startup: megaball/main.py
+  members: 25
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include A, D, DOWN, F1, F2, K, L, LEFT, RETURN, RIGHT. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - megaball/input.py:24
+    - megaball/input.py:25
+    - megaball/input.py:30
+    - megaball/input.py:31
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 69b44f5ec79ef75a68c6d13559d189f967d98e0844c07bf32df273bc11b9c778
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 11
+- id: 14
+  source_url: https://codeload.github.com/dannyso16/Maze/zip/HEAD
+  source_sha256: 2972a6ac4905b76a7418b041586c6cbf962de9f01333a68598f04aba9dfc8c1f
+  source_commit: b6bd217fdd78b4e366192bf8793e7315f645cf77
+  method: source-package
+  source_startup: main.py
+  entry_url: https://github.com/dannyso16/Maze
+  checked_at: '2026-11-29T06:38:29+00:00'
+  status: stored
+  sha256: 06bee87031b934fc3de3a95c9e2224dca2622be111f438450fb8471b0e487796
+  bytes: 69156
+  startup: __archive_start__.py
+  members: 8
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include DOWN, LEFT, RIGHT, UP. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - main.py:150
+    - main.py:152
+    - main.py:154
+    - main.py:156
+  browser:
+    status: started
+    runtime: 2.9.9
+    packages: []
+    sha256: 06bee87031b934fc3de3a95c9e2224dca2622be111f438450fb8471b0e487796
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 11
+  legacy_browser:
+    status: started
+    runtime: 2.9.9
+    sha256: 06bee87031b934fc3de3a95c9e2224dca2622be111f438450fb8471b0e487796
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 11
+- id: 13
+  status: unresolved
+  attempts:
+  - url: https://pypi.org/project/pynasour/
+    result: no downloadable app or unambiguous source found
+  checked_at: '2026-11-29T06:47:27+00:00'
+- id: 12
+  source_url: https://codeload.github.com/CoBinee/akalabeth-pyxel/zip/HEAD
+  source_sha256: caf86107dbb77df1ef777292904f1c7248c7b264ea927d56b62474d4281947e5
+  source_commit: 29ba8b3f2eafc5a9b3c21ce6c94142f92ad8ce47
+  method: repository-pyxapp
+  member: package/akalabeth.pyxapp
+  entry_url: https://github.com/CoBinee/akalabeth-pyxel
+  checked_at: '2026-11-29T06:38:30+00:00'
+  status: stored
+  sha256: a156d904ceaccd9c1b4575af9862c69a34b91e3902954c532b5ad298a3699d2b
+  bytes: 51849
+  startup: akar.py
+  members: 10
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: The supplied app relies on desktop-oriented input or external/native integration.
+    evidence:
+    - akar.py:1
+  browser:
+    status: started
+    runtime: 2.9.9
+    packages: []
+    sha256: a156d904ceaccd9c1b4575af9862c69a34b91e3902954c532b5ad298a3699d2b
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+  legacy_browser:
+    status: started
+    runtime: 2.9.9
+    sha256: a156d904ceaccd9c1b4575af9862c69a34b91e3902954c532b5ad298a3699d2b
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 10
+- id: 11
+  status: unresolved
+  attempts:
+  - url: https://github.com/CoBinee/tinytrek-pyxel
+    result: no downloadable app or unambiguous source found
+  - url: https://github.com/CoBinee/tinytrek-pyxel
+    result: startup script needs manual selection
+  checked_at: '2026-11-29T06:47:28+00:00'
+- id: 10
+  source_url: https://codeload.github.com/CoBinee/sfz-pyxel/zip/HEAD
+  source_sha256: 1a98fc7c05b01d7b1e6bab1b34d08d71402eaa0888ab38fd5a8b02c9ce245e05
+  source_commit: 84ed76e3bbaa0760d5c691dc10e496c6a51fb42b
+  method: repository-pyxapp
+  member: packages/sfz.pyxapp
+  entry_url: https://github.com/CoBinee/sfz-pyxel
+  checked_at: '2026-11-29T06:38:30+00:00'
+  status: stored
+  sha256: 6e5b13caa8832bfffe5e79ef7072fcff8cac87b9ab1ec71ce32611f19a61e5b2
+  bytes: 36950
+  startup: application.py
+  members: 34
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - system/input.py:31
+    - system/input.py:33
+    - system/input.py:35
+    - system/input.py:37
+  browser:
+    status: started
+    runtime: 2.9.9
+    packages: []
+    sha256: 6e5b13caa8832bfffe5e79ef7072fcff8cac87b9ab1ec71ce32611f19a61e5b2
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 11
+  legacy_browser:
+    status: started
+    runtime: 2.9.9
+    sha256: 6e5b13caa8832bfffe5e79ef7072fcff8cac87b9ab1ec71ce32611f19a61e5b2
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 11
+- id: 9
+  source_url: https://codeload.github.com/CoBinee/umeroose-pyxel/zip/HEAD
+  source_sha256: 3190ce72e43c9fa2b945d2e88c47ea1f628eb70b6edea332299aaafecc82ae33
+  source_commit: 77c92261ac4ccb70b048badbb90ebbb09d8eb76a
+  method: repository-pyxapp
+  member: packages/umeroose.pyxapp
+  entry_url: https://github.com/CoBinee/umeroose-pyxel
+  checked_at: '2026-11-29T06:38:30+00:00'
+  status: stored
+  sha256: efd0dfafcdd7e464f1ebc636e28e7ded14b643964aa7fd200cab244994e23a30
+  bytes: 9379
+  startup: application.py
+  members: 10
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - game.py:279
+    - player.py:129
+    - player.py:134
+    - title.py:99
+  browser:
+    status: started
+    runtime: 2.9.9
+    packages: []
+    sha256: efd0dfafcdd7e464f1ebc636e28e7ded14b643964aa7fd200cab244994e23a30
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 11
+  legacy_browser:
+    status: started
+    runtime: 2.9.9
+    sha256: efd0dfafcdd7e464f1ebc636e28e7ded14b643964aa7fd200cab244994e23a30
+    checked_at: '2026-11-29T07:32:19+00:00'
+    frames: 11
+- id: 8
+  status: unresolved
+  attempts:
+  - url: https://humrochagf.itch.io/pyxel-lander
+    result: no downloadable app or unambiguous source found
+  checked_at: '2026-11-29T06:47:27+00:00'
+- id: 7
+  status: unresolved
+  attempts: []
+  checked_at: '2026-11-29T06:47:27+00:00'
+  reason: no public play or project URL in catalog
+- id: 6
+  status: unresolved
+  attempts: []
+  checked_at: '2026-11-29T06:47:27+00:00'
+  reason: no public play or project URL in catalog
+- id: 5
+  source_url: https://codeload.github.com/DiddiLeija/diddi-and-the-bugs/zip/main
+  source_sha256: 407f5b4ae98d307b3e066209804cccab87d37f0ff83b8084b1cc9fe30314df5b
+  source_commit: 8e7d11efe439b6534e481798386cd3146d4fec9a
+  method: source-package
+  source_startup: main.py
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?run=DiddiLeija/diddi-and-the-bugs/main/main
+  checked_at: '2026-11-29T06:38:30+00:00'
+  status: stored
+  sha256: 8bedff9e9c3c45de55d4c883f3765791098d259f51dedfe61d9270301b9bf148
+  bytes: 22347
+  startup: __archive_start__.py
+  members: 15
+  conversion: Original source and assets preserved; wrapper sets working directory and import paths
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: PC-oriented controls include 1, 2, 3, DOWN, KP_1, KP_2, KP_3, LEFT, M, P. A complete direct-touch/virtual-controller path is not supplied.
+    evidence:
+    - main.py:428
+    - main.py:430
+    - main.py:433
+    - main.py:439
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 8bedff9e9c3c45de55d4c883f3765791098d259f51dedfe61d9270301b9bf148
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10
+- id: 4
+  status: unresolved
+  attempts:
+  - url: https://1oogames.itch.io/lovely-composer
+    result: no downloadable app or unambiguous source found
+  checked_at: '2026-11-29T06:47:27+00:00'
+- id: 3
+  status: unresolved
+  attempts:
+  - url: https://www.freem.ne.jp/win/game/25159
+    result: no downloadable app or unambiguous source found
+  checked_at: '2026-11-29T06:47:28+00:00'
+- id: 2
+  status: unresolved
+  attempts:
+  - url: https://1oogames.itch.io/dungeon-witches
+    result: no downloadable app or unambiguous source found
+  checked_at: '2026-11-29T06:47:28+00:00'
+- id: 1
+  method: download
+  source_url: https://raw.githubusercontent.com/kitao/30SecondsOfDaylight/main/30sec_of_daylight.pyxapp
+  source_packages: []
+  entry_url: https://kitao.dev/pyxel/launcher/?play=kitao/30SecondsOfDaylight/main/30sec_of_daylight&gamepad=enabled
+  checked_at: '2026-11-29T06:38:31+00:00'
+  status: stored
+  sha256: cd04d0138891d9695602dcf2b409068b9623e309b6e885b73ee1eb463bc2f95a
+  bytes: 19824
+  startup: src/main.py
+  members: 24
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: Normal play and menu actions have D-pad/A/B/X/Y mappings usable by the virtual controller.
+    evidence:
+    - src/input.py:21
+    - src/input.py:27
+    - src/input.py:33
+    - src/input.py:39
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: cd04d0138891d9695602dcf2b409068b9623e309b6e885b73ee1eb463bc2f95a
+    checked_at: '2026-11-29T07:27:31+00:00'
+    frames: 10

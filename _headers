@@ -1,8 +1,16 @@
 /pyxel/user-examples*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
+
+/pyxel/user-examples
   Content-Security-Policy: default-src 'none'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://ko-fi.com; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
 
-# Browsers style an image opened on its own with inline styles, which the policy above blocks.
-/pyxel/user-examples/*.gif
-  ! Content-Security-Policy
+/pyxel/user-examples/
+  Content-Security-Policy: default-src 'none'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://ko-fi.com; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+
+/pyxel/user-examples/page/*
+  Content-Security-Policy: default-src 'none'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://ko-fi.com; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+
+# Pyodide needs JavaScript/WebAssembly compilation; allow it only in the player.
+/pyxel/user-examples/play/
+  Content-Security-Policy: default-src 'none'; script-src 'self' 'unsafe-eval' https://kitao.dev https://cdn.jsdelivr.net https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://kitao.dev; img-src 'self' https://kitao.dev data: blob:; connect-src 'self' https://kitao.dev https://cdn.jsdelivr.net https://cloudflareinsights.com; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'

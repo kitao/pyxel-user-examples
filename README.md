@@ -27,8 +27,15 @@ use `npx playwright install --with-deps webkit` to install system dependencies t
 - `npm run deploy:check`: run the checks and a deployment dry run without publishing.
 
 Edit `examples.yml` and the matching `images/<id>.gif` to update a project.
-Set `play` to a working browser game or its playable project page. Prefer a
-working Pyxel app package when available. Add `mobile: true` when players can
-use touch or the on-screen controls throughout the game. Set `site` to the
+Set `play` to the shared player for a verified archived app, or to a working
+browser game or its playable project page. Set `site` to the
 most informative project page. It can share the play URL.
 The build replaces `dist/`; edit the sources, not the generated files.
+
+The [app archive](apps/README.md) stores packages as `apps/<id>.pyxapp`.
+All playback attributes belong in `apps/manifest.yml`: controls, runtime version,
+packages, and verification results. Mobile labels and virtual-gamepad settings
+derive from that data; filenames contain only IDs. The build publishes only apps
+referenced by local Play links, using one shared page (`play/?app=<id>`) and the
+existing versioned Pyxel runtime. Run `python3 scripts/archive_apps.py --check`
+to verify the archive.

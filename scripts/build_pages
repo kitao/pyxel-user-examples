@@ -2,16 +2,22 @@
 """Build the gallery site into dist/."""
 
 import argparse
+import hashlib
+import re
 import shutil
+from urllib.parse import parse_qsl, unquote, urlsplit
 
 import jinja2
 import yaml
+from archive_apps import app_filename, load_manifest
 from catalog import ROOT_DIR, load_entries, read_preview_size
 
 ITEMS_PER_PAGE = 18
 # The Worker serves dist/ from the domain root, and the gallery under this path.
 SITE_DIR = "pyxel/user-examples"
 ASSETS = ("styles.css", "lightbox.js")
+PLAY_PATH = f"/{SITE_DIR}/play/"
+MAX_APP_BYTES = 25 * 1024 * 1024
 
 
 def render_pages(entries, root):
@@ -58,6 +64,89 @@ def source_path(root, name):
     return path
 
 
+def playback(entries, root, records):
+    """Prepare the shared player and its explicitly referenced, verified apps."""
+    selected = []
+    for entry in entries:
+        url = urlsplit(entry.get("play", ""))
+        if url.hostname == "kitao.dev" and unquote(url.path).startswith(
+            PLAY_PATH.rstrip("/")
+        ):
+            if (
+                url.scheme != "https"
+                or url.netloc != "kitao.dev"
+                or url.path != PLAY_PATH
+                or url.fragment
+            ):
+                raise ValueError(f"Entry #{entry['id']}: invalid local Play URL")
+            selected.append((entry, parse_qsl(url.query, keep_blank_values=True)))
+    if not selected:
+        return {}, {}, {}
+
+    source_path(root, "apps/manifest.yml")
+    source_path(root, "templates/play.html")
+    if records is None:
+        raise ValueError("Local Play links require apps/manifest.yml")
+    apps = {}
+    sources = {f"{SITE_DIR}/player.js": source_path(root, "player.js")}
+    for entry, query in selected:
+        entry_id = entry["id"]
+        record = records.get(entry_id, {})
+        if (
+            record.get("status") != "stored"
+            or record.get("controls_reviewed") is not True
+            or record.get("controls") not in {"desktop", "touch", "gamepad"}
+        ):
+            raise ValueError(
+                f"Entry #{entry_id}: archive controls have not been reviewed"
+            )
+        name = app_filename(entry)
+        if query != [("app", str(entry_id))]:
+            raise ValueError(f"Entry #{entry_id}: Play URL must use app={entry_id}")
+        browser = record.get("browser", {})
+        if (
+            browser.get("status") != "started"
+            or browser.get("sha256") != record["sha256"]
+        ):
+            raise ValueError(
+                f"Entry #{entry_id}: archive has no matching browser startup check"
+            )
+        runtime = browser.get("runtime", "")
+        packages = browser.get("packages", [])
+        if not isinstance(runtime, str) or not re.fullmatch(r"\d+\.\d+\.\d+", runtime):
+            raise ValueError(f"Entry #{entry_id}: invalid playback runtime")
+        if not isinstance(packages, list) or any(
+            not isinstance(p, str) or not re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9_.-]*", p)
+            for p in packages
+        ):
+            raise ValueError(f"Entry #{entry_id}: invalid playback packages")
+        source = source_path(root, f"apps/{name}")
+        if source.stat().st_size > MAX_APP_BYTES:
+            raise ValueError(f"Entry #{entry_id}: app exceeds the 25 MiB hosting limit")
+        data = source.read_bytes()
+        if (
+            len(data) != record["bytes"]
+            or hashlib.sha256(data).hexdigest() != record["sha256"]
+        ):
+            raise ValueError(f"Entry #{entry_id}: archive checksum or size mismatch")
+        sources[f"{SITE_DIR}/apps/{name}"] = source
+        apps[str(entry_id)] = {
+            "controls": record["controls"],
+            "title": entry["title"],
+            "runtime": runtime,
+            "packages": packages,
+        }
+
+    environment = jinja2.Environment(
+        loader=jinja2.FileSystemLoader(root / "templates"),
+        autoescape=True,
+        undefined=jinja2.StrictUndefined,
+        keep_trailing_newline=True,
+    )
+    html = environment.get_template("play.html").render(apps=apps)
+    return {"play/index.html": html}, sources, apps
+
+
 def build(target, root):
     """Validate the sources, then replace the contents of target with the site."""
     root = root.resolve()
@@ -65,8 +154,37 @@ def build(target, root):
     for name in ("examples.yml", "templates/page.html"):
         source_path(root, name)
     entries = load_entries(root)
+    manifest = root / "apps/manifest.yml"
+    records = None
+    if manifest.exists() or manifest.is_symlink():
+        source_path(root, "apps/manifest.yml")
+        records = load_manifest(root)
+        if records.keys() != {entry["id"] for entry in entries}:
+            raise ValueError("Manifest IDs do not match examples.yml")
+        if any("mobile" in entry for entry in entries):
+            raise ValueError("Mobile attributes belong in apps/manifest.yml")
+        if any(
+            not isinstance(record.get("external_mobile", False), bool)
+            for record in records.values()
+        ):
+            raise ValueError("external_mobile must be a boolean")
+    play_pages, play_sources, apps = playback(entries, root, records)
+    if records is not None:
+        entries = [
+            dict(
+                entry,
+                mobile=(
+                    apps[str(entry["id"])]["controls"] != "desktop"
+                    if str(entry["id"]) in apps
+                    else records[entry["id"]].get("external_mobile", False)
+                ),
+            )
+            for entry in entries
+        ]
     pages = render_pages(entries, root)
+    pages.update(play_pages)
     sources = {"_headers": source_path(root, "_headers")}
+    sources.update(play_sources)
     for name in (*ASSETS, *(f"images/{entry['id']}.gif" for entry in entries)):
         sources[f"{SITE_DIR}/{name}"] = source_path(root, name)
     # Unlink a symlinked target instead of emptying the directory it points to.

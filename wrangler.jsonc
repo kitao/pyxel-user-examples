@@ -11,12 +11,15 @@
     "watch_dir": [
       "examples.yml",
       "images",
+      "apps",
       "templates",
       "styles.css",
       "lightbox.js",
+      "player.js",
       "_headers",
       "scripts/build_pages",
       "scripts/catalog.py",
+      "scripts/archive_apps.py",
     ],
   },
 }
