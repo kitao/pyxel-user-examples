@@ -1,5 +1,196 @@
 version: 1
 apps:
+- id: 235
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Tap-only normal acquisition/discard/rotate/sort/win path is complete. Tap Start/rule options. Tap through round/game end; source has no required keyboard/right-button step.
+    evidence:
+    - Rikka/Rikka.py:1353
+    - Rikka/Rikka.py:1503
+    - Rikka/Rikka.py:1576
+    - Rikka/Rikka.py:1706
+  status: unresolved
+  attempts:
+  - url: https://github.com/aged99oow/rikka
+    result: No redistribution license found in the reviewed source; the collected app stays in the private archive.
+  external_mobile: true
+- id: 234
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: D-pad steer, A/B boost. A or START starts; START reset. Result waits for normal start control to restart.
+    evidence:
+    - wiredrive.py:192
+    - wiredrive.py:266
+  method: source-package
+  source_url: https://codeload.github.com/harukaappscreate/WIREDRIVE/zip/5bfd9ddfc80b168f5f44a04a476555720c86aecc
+  source_sha256: 310ccbdc78d345d48d4d6b05e5a9e9bac2d577cc6d989e80a4491e05b0b2e778
+  source_commit: 5bfd9ddfc80b168f5f44a04a476555720c86aecc
+  source_startup: wiredrive.py
+  entry_url: https://github.com/harukaappscreate/WIREDRIVE
+  checked_at: '2026-11-30T01:37:21+00:00'
+  status: stored
+  sha256: 248b4bf4fd8496cfddeaf20d67c8faf4025aa797fed1a5e7347f7fee27f968d4
+  bytes: 537569
+  startup: __archive_start__.py
+  members: 12
+  conversion: Original source and resources preserved; wrapper sets working directory and import paths.
+  browser:
+    status: started
+    runtime: 2.9.9
+    packages: []
+    sha256: 248b4bf4fd8496cfddeaf20d67c8faf4025aa797fed1a5e7347f7fee27f968d4
+    checked_at: '2026-11-29T11:56:25.388Z'
+    frames: 154
+- id: 233
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: D-pad movement; Z/A mine, C/X medicine, S/Y shop, X/B ladder. Wrappers normalize every normal key call. Shop D-pad/A confirm, Y/B close. R maps START for reset/retry; title Z maps A. Hidden debug sequences excluded.
+    evidence:
+    - maboroshi.py:38
+    - maboroshi.py:73
+    - maboroshi.py:1625
+    - maboroshi.py:2313
+    - maboroshi.py:2409
+  status: unresolved
+  attempts:
+  - url: https://github.com/joyst7/maboroshi2
+    result: No redistribution license found in the reviewed source; the collected app stays in the private archive.
+  external_mobile: true
+- id: 232
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: J/L move, D/C/A rotate, I/S drop, K/U hold. Enter seat/confirm and Tab skill tree; keyboard tutorial/shop actions. Keyboard Enter/Tab progression and restart flow.
+    evidence:
+    - src/floppy/__main__.py:24
+    - src/floppy/__main__.py:121
+    - src/floppy/__main__.py:173
+  status: unresolved
+  attempts:
+  - url: https://github.com/GatoMonocromatico/floppy
+    result: No redistribution license found in the reviewed source; the collected app stays in the private archive.
+- id: 231
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: 'D-pad left/right/down, Up or A jump, B action; shared button_any wakes character and progresses dialogue. Game dialogue/action uses pad B; no separate complex keyboard-only menu. Not applicable: finished branch intentionally has no in-game restart for any input. Browser reload restarts application.'
+    evidence:
+    - game/main.py:210
+    - game/main.py:397
+  status: unresolved
+  attempts:
+  - url: https://haqu.itch.io/cats-space-quest
+    result: No redistribution license found in the reviewed source; the collected app stays in the private archive.
+- id: 230
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: D-pad and normalized A/B/X/Y cover field, battle, selection, confirm/cancel/menu/reset. D-pad/A/B/X menus; button swap is respected by shared mapping. Hold Y (mapped Q) for 60 frames, about 2 seconds, resets; ordinary death flow uses same shared input.
+    evidence:
+    - main.py:60
+    - main.py:263
+    - main.py:774
+  status: unresolved
+  attempts:
+  - url: https://github.com/shiromofufactory/finardry
+    result: No redistribution license found in the reviewed source; the collected app stays in the private archive.
+  external_mobile: true
+- id: 229
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: WASD move/turn; Space dash. Title/game flow uses the keyboard control model. Game end R retry.
+    evidence:
+    - src/player.py:5
+    - src/player.py:67
+    - src/game.py:136
+  method: source-package
+  source_url: https://codeload.github.com/sugijotaro/seek-the-child-at-kamoike/zip/8338c35d2adc82242d8dbc96d960e641207d832e
+  source_sha256: 4d59c2a781102300cec2e9fade414ded14ff6f049c957b12a76ce2e493fac5d6
+  source_commit: 8338c35d2adc82242d8dbc96d960e641207d832e
+  source_startup: src/main.py
+  entry_url: https://github.com/sugijotaro/seek-the-child-at-kamoike
+  checked_at: '2026-11-30T01:37:21+00:00'
+  status: stored
+  sha256: 254283b9a690027fd33968287959a3027e570ba5e87681a63ec0964fd9bb9d57
+  bytes: 157412
+  startup: __archive_start__.py
+  members: 20
+  conversion: Original source and resources preserved; wrapper sets working directory and import paths.
+  browser:
+    status: started
+    runtime: 2.9.9
+    packages: []
+    sha256: 254283b9a690027fd33968287959a3027e570ba5e87681a63ec0964fd9bb9d57
+    checked_at: '2026-11-29T11:53:05.533Z'
+    frames: 163
+- id: 228
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: Left click toggles X, right click toggles Z; arrows/HJKL plus Z/Y/X/U keyboard controls. Keyboard Return judgment and R/N/D/P commands; mouse judgement only partial. Keyboard R reset / N new puzzle.
+    evidence:
+    - syndrome-out/syndrome_out/app.py:214
+  method: source-package
+  source_url: https://codeload.github.com/stn/SyndromeOut/zip/a1a3c53cdc07f15e472b204eba478ec0420c1a92
+  source_sha256: 86ca74bec965fe0420bf257a4cea24e2e99413ac92248c1faaed8a52baed38d5
+  source_commit: a1a3c53cdc07f15e472b204eba478ec0420c1a92
+  source_startup: syndrome-out/main.py
+  entry_url: https://github.com/stn/SyndromeOut
+  checked_at: '2026-11-30T01:37:21+00:00'
+  status: stored
+  sha256: 5b8bc398b08b1f7a7b5645dc2760407065c08260fdfda75325a32dafbb7ccdec
+  bytes: 3993989
+  startup: __archive_start__.py
+  members: 26
+  conversion: Original source and resources preserved; wrapper sets working directory and import paths.
+  browser:
+    status: started
+    runtime: 2.9.9
+    packages:
+    - numpy
+    sha256: 5b8bc398b08b1f7a7b5645dc2760407065c08260fdfda75325a32dafbb7ccdec
+    checked_at: '2026-11-29T11:52:27.421Z'
+    frames: 91
+- id: 227
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: Keyboard steering/gears/reverse/fire; D-pad and B cover only steering/gears/reverse. Menu D-pad/A/B; pause P/Escape/START. Death R or pad A retries; M or pad B opens menu.
+    evidence:
+    - src/snake_quest/controls.py:40
+    - src/snake_quest/states/menu_common.py:30
+    - src/snake_quest/states/death.py:48
+  method: source-package
+  source_url: https://codeload.github.com/godaup/snake/zip/main
+  source_sha256: acbe0d0076dfe433f0103ceb4af02400d62106501080872ce7c860fb7e780327
+  source_commit: 2725cbc503b68f05f836b5aafbed170b82e501b0
+  source_repository: https://github.com/godaup/snake
+  source_startup: src/snake_quest/__main__.py
+  source_dependencies:
+  - name: omegaconf
+    version: 2.4.0
+    source_url: https://pypi.org/project/omegaconf/2.4.0/
+    sha256: f141a664c777582405e3cc6e0545ecc79429e79f844995b1a6e71c35946a025c
+  entry_url: https://github.com/godaup/snake
+  checked_at: '2026-11-30T01:37:21+00:00'
+  status: stored
+  sha256: 56d30e172968d6e3c70cf132598adfa4927053f7d8296d79bb9448394b3c770b
+  bytes: 3183792
+  startup: __archive_start__.py
+  members: 286
+  conversion: Original game source and assets preserved; OmegaConf 2.4.0 pure-Python wheel and its notices included. PyYAML provided by the standard Pyodide package.
+  browser:
+    status: started
+    runtime: 2.9.9
+    packages:
+    - pyyaml
+    sha256: 56d30e172968d6e3c70cf132598adfa4927053f7d8296d79bb9448394b3c770b
+    checked_at: '2026-11-29T12:15:23.327Z'
+    frames: 106
 - id: 226
   status: unresolved
   attempts:

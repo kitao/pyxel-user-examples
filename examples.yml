@@ -1,3 +1,73 @@
+- id: 235
+  title: 六華（リッカ）
+  play: https://aged99oow.github.io/rikka/
+  site: https://github.com/aged99oow/rikka
+  author: aged99oow
+  contact: https://x.com/aged99
+  desc: Draw, rotate, and discard tiles to complete scoring hands against three opponents
+
+- id: 234
+  title: WIREDRIVE
+  play: https://kitao.dev/pyxel/user-examples/play/?app=234
+  site: https://github.com/harukaappscreate/WIREDRIVE
+  author: haruka_apps
+  contact: https://github.com/harukaappscreate
+  desc: A wireframe racing game with boosts, tight corners, and a three-lap race
+
+- id: 233
+  title: ナポの幻鉱 -MABOROSHI-
+  play: https://joyst7.github.io/maboroshi2/
+  site: https://github.com/joyst7/maboroshi2
+  author: joyst7
+  contact: https://github.com/joyst7
+  desc: Mine minerals, build combos, and upgrade your equipment to reach deeper floors
+
+- id: 232
+  title: FLOPPY
+  site: https://github.com/GatoMonocromatico/floppy
+  author: GatoMonocromatico
+  contact: https://github.com/GatoMonocromatico
+  desc: A 3D falling-block game where you battle opponents and install floppy disks that change the rules
+
+- id: 231
+  title: Cat's Space Quest
+  site: https://haqu.itch.io/cats-space-quest
+  author: haqu
+  contact: https://github.com/haqu
+  desc: A tiny space platformer where a cat changes form to unlock doors and repair a rocket
+
+- id: 230
+  title: Finardry
+  play: https://finardry.web.app/
+  site: https://github.com/shiromofufactory/finardry
+  author: frenchbread
+  contact: https://github.com/shiromofufactory
+  desc: A Wizardry-inspired dungeon RPG with character creation, party building, and turn-based battles
+
+- id: 229
+  title: Seek the Child at Kamoike
+  play: https://kitao.dev/pyxel/user-examples/play/?app=229
+  site: https://github.com/sugijotaro/seek-the-child-at-kamoike
+  author: sugijotaro
+  contact: https://github.com/sugijotaro
+  desc: Explore a 3D park as a parent duck and bring five lost ducklings home
+
+- id: 228
+  title: Syndrome Out
+  play: https://kitao.dev/pyxel/user-examples/play/?app=228
+  site: https://github.com/stn/SyndromeOut
+  author: Akira Ishino
+  contact: https://github.com/stn
+  desc: A Lights Out puzzle based on quantum error correction, where clearing the board may still leave a logical error
+
+- id: 227
+  title: Snake Quest
+  play: https://kitao.dev/pyxel/user-examples/play/?app=227
+  site: https://github.com/godaup/snake
+  author: Patrick Godau
+  contact: https://github.com/godaup
+  desc: A snake adventure with 40 levels, changing rules, and boss battles
+
 - id: 226
   title: PHASE QUIET
   play: https://amix-design.com/tl/tool-g-quiet/
