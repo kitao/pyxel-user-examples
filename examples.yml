@@ -1,3 +1,11 @@
+- id: 236
+  title: PHASE QUIET
+  play: https://amix-design.com/tl/tool-g-quiet/
+  site: https://amix-design.com/tl/tool-g-quiet/about.html
+  author: トミナガハルキ
+  contact: https://amix-design.com/tominaga/
+  desc: A zero-gravity survival horror game where you escape a spaceship while avoiding a creature that hunts by sound
+
 - id: 235
   title: 六華（リッカ）
   play: https://aged99oow.github.io/rikka/
@@ -67,14 +75,6 @@
   author: Patrick Godau
   contact: https://github.com/godaup
   desc: A snake adventure with 40 levels, changing rules, and boss battles
-
-- id: 226
-  title: PHASE QUIET
-  play: https://amix-design.com/tl/tool-g-quiet/
-  site: https://amix-design.com/tl/tool-g-quiet/about.html
-  author: トミナガハルキ
-  contact: https://amix-design.com/tominaga/
-  desc: A zero-gravity survival horror game where you escape a spaceship while avoiding a creature that hunts by sound
 
 - id: 225
   title: Thee Boundary Guardian

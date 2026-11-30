@@ -1,5 +1,10 @@
 version: 1
 apps:
+- id: 236
+  status: unresolved
+  attempts:
+  - url: https://amix-design.com/tl/tool-g-quiet/
+    result: The author prohibits redistribution of the game; use the original hosted player.
 - id: 235
   controls: touch
   controls_reviewed: true
@@ -191,11 +196,6 @@ apps:
     sha256: 56d30e172968d6e3c70cf132598adfa4927053f7d8296d79bb9448394b3c770b
     checked_at: '2026-11-29T12:15:23.327Z'
     frames: 106
-- id: 226
-  status: unresolved
-  attempts:
-  - url: https://amix-design.com/tl/tool-g-quiet/
-    result: The author prohibits redistribution of the game; use the original hosted player.
 - id: 225
   method: embedded-pyxapp
   source_url: https://html-classic.itch.zone/html/19534484/index.html?v=1791012600
