@@ -1,3 +1,11 @@
+- id: 238
+  title: Pattern Maker
+  play: https://okapping.github.io/pattern-maker/
+  site: https://github.com/okapping/pattern-maker
+  author: okapping
+  contact: https://x.com/app_okapping
+  desc: A pattern editor for Pyxel with custom tile sizes, a tiled preview, and image export
+
 - id: 237
   title: バラバラ ロボファイト
   play: https://amix-design.com/tl/tool-g-barabara/

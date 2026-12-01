@@ -1,5 +1,32 @@
 version: 1
 apps:
+- id: 238
+  method: embedded-pyxapp
+  source_url: https://okapping.github.io/pattern-maker/
+  source_sha256: b208328ba00e23632049ad9e0ca8a48b2110c73c1ada88f8c93f3c307aa6225c
+  entry_url: https://okapping.github.io/pattern-maker/
+  checked_at: '2026-12-01T14:01:44+00:00'
+  status: stored
+  sha256: b4e88aa7403eb8059b42c6ebb59663cdb43979b7a69f93839a94b39edd6cde3e
+  bytes: 136911
+  startup: main.py
+  members: 9
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: Mouse creates, draws, previews, saves, and exports patterns. Keyboard shortcuts include Ctrl-click to delete a saved pattern and Ctrl-Z to undo. The author-hosted page is retained for its browser storage and PNG download integration.
+    evidence:
+    - source/screens/title.py:34
+    - source/screens/list.py:158
+    - source/screens/list.py:229
+    - source/screens/editor.py:354
+    - source/screens/editor.py:1787
+  browser:
+    status: started
+    runtime: 2.9.9
+    packages: []
+    sha256: b4e88aa7403eb8059b42c6ebb59663cdb43979b7a69f93839a94b39edd6cde3e
+    frames: 31
 - id: 237
   status: unresolved
   attempts:
