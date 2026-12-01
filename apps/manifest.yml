@@ -1,5 +1,10 @@
 version: 1
 apps:
+- id: 237
+  status: unresolved
+  attempts:
+  - url: https://amix-design.com/tl/tool-g-barabara/
+    result: The author prohibits redistribution of the game; use the original hosted player.
 - id: 236
   status: unresolved
   attempts:
