@@ -1,5 +1,23 @@
 version: 1
 apps:
+- id: 239
+  external_mobile: true
+  controls: gamepad
+  controls_reviewed: true
+  controls_review:
+    note: D-pad moves and crouches; A jumps, B/X attacks, Y fires the hammer, and START pauses. Title, stage-clear, and all-clear screens accept the action buttons; game-over returns to the title automatically. The separate map editor is outside normal play.
+    evidence:
+    - koneko/main.py:162
+    - koneko/main.py:180
+    - koneko/main.py:231
+    - koneko/src/player.py:308
+    - koneko/src/player.py:348
+    - koneko/src/player.py:370
+    - koneko/src/player.py:385
+  status: unresolved
+  attempts:
+  - url: https://cogitoarts.zawaz.com/app/koneko/
+    result: No redistribution license found on the reviewed project page or in the embedded app; use the author-hosted player.
 - id: 238
   method: embedded-pyxapp
   source_url: https://okapping.github.io/pattern-maker/

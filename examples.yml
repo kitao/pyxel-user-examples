@@ -1,3 +1,11 @@
+- id: 239
+  title: Cat's Adventure
+  play: https://cogitoarts.zawaz.com/app/koneko/
+  site: https://cogitoarts.zawaz.com/app/koneko/
+  author: RollingSalmon
+  contact: https://x.com/orechigoku
+  desc: A side-scrolling cat adventure with five stages, boss battles, and collectible power-ups
+
 - id: 238
   title: Pattern Maker
   play: https://okapping.github.io/pattern-maker/
