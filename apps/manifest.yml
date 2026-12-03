@@ -1499,29 +1499,34 @@ apps:
     frames: 11
 - id: 174
   method: embedded-pyxapp
-  source_url: https://html-classic.itch.zone/html/16729706/index.html?v=1782556071
-  source_sha256: 8fb5087ff43c0ef49fb81ac9fb56fdbbfab3fa21508a28d054cf0a94c535a367
+  source_url: https://html-classic.itch.zone/html/21016934/index.html?v=1796192044
+  source_sha256: 6b0baea20b6f239bd237e9cf7f2f0180e18077b09fa6b9c830ffbc36f3ea60d4
   entry_url: https://haruka-apps-games.itch.io/hover-racer
-  checked_at: '2026-11-29T06:37:11+00:00'
+  checked_at: '2026-12-03T22:46:07+00:00'
   status: stored
-  sha256: de5776d98a7505febe56a48dfc2cc9f057e8db604a5c7b2d66699b8063db5b44
-  bytes: 36440
+  sha256: 79def82ac85afb76f8d7f83bd702efa5d35d67be0e75598ba39710f72e2624bd
+  bytes: 24820
   startup: main.py
   members: 9
-  controls: desktop
+  controls: gamepad
   controls_reviewed: true
   controls_review:
-    note: Pause uses KEY_P and its retry uses KEY_R; these are absent from the virtual controller.
+    note: D-pad steers; A/Up accelerates and B/Down brakes. START pauses/resumes; BACK restarts while paused; A/START retries from the result screen. Touch acceleration, pause/resume and restart were verified; result retry was verified with a result-screen fixture. Q/E are optional camera tilt controls.
     evidence:
     - main.py:285
     - main.py:291
+    - main.py:323
+    - main.py:346
+    - main.py:347
+    - main.py:348
+    - main.py:349
   browser:
     status: started
     runtime: 3.0.5
     packages: []
-    sha256: de5776d98a7505febe56a48dfc2cc9f057e8db604a5c7b2d66699b8063db5b44
-    checked_at: '2026-11-29T07:27:31+00:00'
-    frames: 10
+    sha256: 79def82ac85afb76f8d7f83bd702efa5d35d67be0e75598ba39710f72e2624bd
+    checked_at: '2026-12-03T22:46:07+00:00'
+    frames: 248
 - id: 173
   method: embedded-pyxapp
   source_url: https://sanbunnoichi1962.web.fc2.com/pyxel/tempest.html
