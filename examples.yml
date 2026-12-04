@@ -1,3 +1,11 @@
+- id: 240
+  title: PURPLE RABBIT LINE
+  play: https://kitao.dev/pyxel/user-examples/play/?app=240
+  site: https://github.com/daraddara/purple-rabbit-line
+  author: だらだらごろごろ
+  contact: https://github.com/daraddara
+  desc: A 3D snake game where a purple rabbit leads a growing line and jumps over obstacles
+
 - id: 239
   title: Cat's Adventure
   play: https://cogitoarts.zawaz.com/app/koneko/

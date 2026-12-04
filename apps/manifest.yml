@@ -1,5 +1,36 @@
 version: 1
 apps:
+- id: 240
+  source_url: https://codeload.github.com/daraddara/purple-rabbit-line/zip/HEAD
+  source_sha256: 34073c78b4693e17b921872480b880f0a031db52ad316dbab7b904b1c03e7bdb
+  source_commit: ed522e089a38a2e4864f765fee5e07a73153a2ef
+  method: source-package
+  source_startup: main.py
+  entry_url: https://daraddara.github.io/purple-rabbit-line/
+  checked_at: '2026-12-04T09:33:14+00:00'
+  status: stored
+  sha256: 38fb956b3d294c626e616fb655792f6c1cb3351e956a5315e0d866dd7efdfd7f
+  bytes: 122019
+  startup: __archive_start__.py
+  members: 31
+  controls: gamepad
+  controls_reviewed: true
+  browser:
+    status: started
+    runtime: 3.0.5
+    packages: []
+    sha256: 38fb956b3d294c626e616fb655792f6c1cb3351e956a5315e0d866dd7efdfd7f
+    checked_at: '2026-12-04T09:35:56+00:00'
+    frames: 190
+  controls_review:
+    note: D-pad steers, boosts, and brakes. A starts and jumps; A or START returns from game over after its one-second guard and starts again. Touch start, steering, jump, game-over return, and restart were verified. M is an optional keyboard mute shortcut.
+    evidence:
+    - main.py:219
+    - main.py:242
+    - main.py:262
+    - main.py:268
+    - main.py:276
+    - main.py:279
 - id: 239
   external_mobile: true
   controls: gamepad
