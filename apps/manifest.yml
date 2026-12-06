@@ -1,5 +1,22 @@
 version: 1
 apps:
+- id: 241
+  external_mobile: true
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Canvas taps start and retry; four touch columns provide SLOW, JUMP, KICK, and SLIDE. HUD RETRY restarts the day. Touch actions were verified in the official launcher with its virtual gamepad disabled. Result retry and Saturday-ending return were verified using state fixtures. Keyboard shortcuts are optional.
+    evidence:
+    - games/DENKO_DASH/main.py:24
+    - games/DENKO_DASH/main.py:404
+    - games/DENKO_DASH/main.py:411
+    - games/DENKO_DASH/main.py:425
+    - games/DENKO_DASH/main.py:446
+    - games/DENKO_DASH/main.py:459
+  status: unresolved
+  attempts:
+  - url: https://github.com/Layer812/pyxelM5beta/tree/main/games/DENKO_DASH#readme
+    result: No redistribution license found in the reviewed repository; use the official launcher to run the author's source directly.
 - id: 240
   source_url: https://codeload.github.com/daraddara/purple-rabbit-line/zip/HEAD
   source_sha256: 34073c78b4693e17b921872480b880f0a031db52ad316dbab7b904b1c03e7bdb

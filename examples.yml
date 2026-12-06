@@ -1,3 +1,11 @@
+- id: 241
+  title: DENKO DASH!
+  play: https://kitao.dev/pyxel/launcher/?run=Layer812/pyxelM5beta/main/games/DENKO_DASH/main&gamepad=disabled
+  site: https://github.com/Layer812/pyxelM5beta/tree/main/games/DENKO_DASH#readme
+  author: Layer812
+  contact: https://x.com/layer812
+  desc: A five-stage time-attack runner where you dodge monsters and obstacles on the way to school
+
 - id: 240
   title: PURPLE RABBIT LINE
   play: https://kitao.dev/pyxel/user-examples/play/?app=240
