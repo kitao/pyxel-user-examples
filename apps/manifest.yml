@@ -1,5 +1,18 @@
 version: 1
 apps:
+- id: 242
+  status: unresolved
+  reason: Use the author's original app through the official launcher; no local app copy retained.
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: Mouse drag rotates the camera; the wheel zooms. Keyboard controls switch palettes and toggle particles, nebula, auto-orbit, and the HUD. Browser startup, drag rotation, and palette switching were verified. The submission declares phone support, but complete touch controls have not been verified.
+    evidence:
+    - blackhole.py:702
+    - blackhole.py:712
+    - blackhole.py:729
+    - blackhole.py:745
+    - blackhole.py:761
 - id: 241
   external_mobile: true
   controls: touch

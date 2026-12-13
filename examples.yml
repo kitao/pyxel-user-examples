@@ -1,3 +1,11 @@
+- id: 242
+  title: Pyxel Blackhole Viewer
+  play: https://kitao.dev/pyxel/launcher/?play=Warfarin5mg.pyxel_blackhole.blackhole
+  site: https://github.com/Warfarin5mg/pyxel_blackhole
+  author: Warfarin5mg
+  contact: https://github.com/Warfarin5mg
+  desc: Explore a black hole with gravitational lensing, a swirling accretion disk, and three color palettes
+
 - id: 241
   title: DENKO DASH!
   play: https://kitao.dev/pyxel/launcher/?run=Layer812/pyxelM5beta/main/games/DENKO_DASH/main&gamepad=disabled
