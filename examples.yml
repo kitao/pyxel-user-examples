@@ -71,12 +71,12 @@
   desc: A wireframe racing game with boosts, tight corners, and a three-lap race
 
 - id: 233
-  title: ナポの幻鉱 -MABOROSHI-
-  play: https://joyst7.github.io/maboroshi2/
-  site: https://github.com/joyst7/maboroshi2
-  author: joyst7
-  contact: https://github.com/joyst7
-  desc: Mine minerals, build combos, and upgrade your equipment to reach deeper floors
+  title: ほりほりナポ
+  play: https://napodot.itch.io/horihori-napo
+  site: https://napodot.itch.io/horihori-napo
+  author: napodot
+  contact: https://x.com/napodot7
+  desc: Mine ores, upgrade pickaxes at the witch's shop, and break boss rocks to reach the Phantom Stone; playable in Japanese and English
 
 - id: 232
   title: FLOPPY

@@ -163,17 +163,20 @@ apps:
   controls: gamepad
   controls_reviewed: true
   controls_review:
-    note: D-pad movement; Z/A mine, C/X medicine, S/Y shop, X/B ladder. Wrappers normalize every normal key call. Shop D-pad/A confirm, Y/B close. R maps START for reset/retry; title Z maps A. Hidden debug sequences excluded.
+    note: D-pad moves and selects title, language, shop, and pause options. A/Z mines and confirms, B/X pauses or goes back, X/C opens the shop, Y/V uses a potion, START/R pauses, and BACK/M toggles music. Wrappers map all normal key calls to the controller. Japanese/English selection, English gameplay, shop, and pause were verified in the author-hosted player; touch hardware was not retested.
     evidence:
-    - maboroshi.py:38
-    - maboroshi.py:73
-    - maboroshi.py:1625
-    - maboroshi.py:2313
-    - maboroshi.py:2409
+    - maboroshi.py:42
+    - maboroshi.py:69
+    - maboroshi.py:2151
+    - maboroshi.py:2352
+    - maboroshi.py:2489
+    - maboroshi.py:2510
+    - maboroshi.py:2529
+    - maboroshi.py:3266
   status: unresolved
   attempts:
-  - url: https://github.com/joyst7/maboroshi2
-    result: No redistribution license found in the reviewed source; the collected app stays in the private archive.
+  - url: https://napodot.itch.io/horihori-napo
+    result: Use the updated author-hosted player requested in Discussion 764; no local app copy retained.
   external_mobile: true
 - id: 232
   controls: desktop
