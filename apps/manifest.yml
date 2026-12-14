@@ -1,5 +1,24 @@
 version: 1
 apps:
+- id: 243
+  external_mobile: true
+  controls: touch
+  controls_reviewed: true
+  controls_review:
+    note: Canvas taps start, retry, advance stages, dismiss the final-stage guide, and return from the ending. Four screen columns provide kick, jump/release, wire, and reel; the final stage changes them to left, wire, reel, and right. Eligible anchors can be tapped directly. HARD can be toggled on the title screen. Startup, HARD toggle, on-screen input, and retry were verified with pointer input in the official launcher with its virtual gamepad disabled; physical phone and a full playthrough were not tested. Keyboard retry, wire extension, and acceleration are optional shortcuts.
+    evidence:
+    - games/DENKO_SPIN/main.py:415
+    - games/DENKO_SPIN/main.py:421
+    - games/DENKO_SPIN/main.py:424
+    - games/DENKO_SPIN/main.py:707
+    - games/DENKO_SPIN/main.py:714
+    - games/DENKO_SPIN/main.py:719
+    - games/DENKO_SPIN/main.py:724
+    - games/DENKO_SPIN/main.py:772
+  status: unresolved
+  attempts:
+  - url: https://github.com/Layer812/pyxelM5beta/tree/main/games/DENKO_SPIN#readme
+    result: No redistribution license found in the reviewed repository; use the official launcher to run the author's source directly.
 - id: 242
   status: unresolved
   reason: Use the author's original app through the official launcher; no local app copy retained.
