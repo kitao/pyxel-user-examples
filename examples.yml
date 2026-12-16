@@ -1,3 +1,10 @@
+- id: 244
+  title: THE SAUNA
+  site: https://the-sauna.app/
+  author: Ken.T
+  contact: https://x.com/KenT_code3
+  desc: Build and customize a sauna facility, hire staff, and manage temperatures, prices, and finances
+
 - id: 243
   title: DENKO SPIN!
   play: https://kitao.dev/pyxel/launcher/?run=Layer812/pyxelM5beta/main/games/DENKO_SPIN/main&gamepad=disabled

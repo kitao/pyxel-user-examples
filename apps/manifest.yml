@@ -1,5 +1,12 @@
 version: 1
 apps:
+- id: 244
+  status: unresolved
+  attempts:
+  - url: https://the-sauna.app/
+    result: The iPhone app is available for preorder with release scheduled for 2026-12-23. No browser player or public Pyxel package is linked; use the author's project page.
+  - url: https://apps.apple.com/jp/app/id6840727844
+    result: App Store preorder page, not a browser Play URL. The native app was not installed or tested.
 - id: 243
   external_mobile: true
   controls: touch
