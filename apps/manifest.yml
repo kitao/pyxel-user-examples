@@ -1,5 +1,17 @@
 version: 1
 apps:
+- id: 245
+  status: unresolved
+  attempts:
+  - url: https://gist.github.com/ulookme/0a4c8e3c9b7ff5239b36c20ed10e724d
+    result: The author provides Masquerade.py for local play with Python and Pyxel. No browser player, packaged app, or redistribution license was found.
+  controls: desktop
+  controls_reviewed: true
+  controls_review:
+    note: Left and right select a mask, Z tries it on, keeps it, or reveals the answer, and X cancels a fitting. H recalls the opening mask and R resets the game. The published source only checks keyboard input.
+    evidence:
+    - Masquerade.py:80
+    - Masquerade.py:257
 - id: 244
   status: unresolved
   attempts:
